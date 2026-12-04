@@ -446,7 +446,7 @@ TextureImporter:
         x: 256
         y: 260
         width: 32
-        height: 120
+        height: 84
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -637,6 +637,292 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Van_Teal
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 67
+        width: 46
+        height: 82
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17f8fd01dc735e248bcf6b4e343432ee
+      internalID: -1912601429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Van_White
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 67
+        width: 46
+        height: 82
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0c70b617012ea74ebc7ef36eb0970f6
+      internalID: 1924104019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Car_Blue
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 9
+        width: 85
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8766b85ba09fe224db595edf9c9e582d
+      internalID: 1572988450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Car_White
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 9
+        width: 79
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 820d97dbc37420449a2303d66356390c
+      internalID: 1016298015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Car_Brown
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 7
+        width: 85
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89a1223092949114ab46f90c8431f37a
+      internalID: -2044547853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Truck_Box
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 290
+        width: 128
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0478b733abd1f92448fbe2bb94f93dca
+      internalID: -2075337737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Food_Truck
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 226
+        width: 64
+        height: 62
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79593435e568b57449c47bddb0465929
+      internalID: -1529390806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barrier_Gate
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 161
+        width: 75
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31953d0c6f4031f47a1876402c2fbfba
+      internalID: -1257529248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tyres_Stack
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 321
+        width: 27
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b012ec04c07511468a1d2e827a56df1
+      internalID: -1955136312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tyre
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 295
+        width: 21
+        height: 19
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 945230137f298da48916e830f01b18b7
+      internalID: -1902166443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barricade
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 387
+        width: 26
+        height: 28
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 376649cf6f94ab6499026a226ae45522
+      internalID: -749082622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pothole_A
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 338
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 934be0aa35b8d5f48905613f96ca0c7f
+      internalID: 2136628359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pothole_B
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 277
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 191d625579ad7b8449af6db824818890
+      internalID: 1960519708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -652,17 +938,30 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       ATM: -2022630266
+      Barricade: -749082622
+      Barrier_Gate: -1257529248
       Bench: 1158518506
+      Car_Blue: 1572988450
+      Car_Brown: -2044547853
+      Car_White: 1016298015
       Door_GlassDouble: 943693701
       Door_Metal: -1800761904
       Dumpster_Recycle: -70055603
+      Food_Truck: -1529390806
       LampPost: -745753013
       Planter: 1137002879
+      Pothole_A: 2136628359
+      Pothole_B: 1960519708
       ShoppingCart: -2067827018
       Sign_Wait: 1271678056
       TrafficCone: 647585950
       TrashCan: 1836049111
       TrashCan_Black: 2145843181
+      Truck_Box: -2075337737
+      Tyre: -1902166443
+      Tyres_Stack: -1955136312
+      Van_Teal: -1912601429
+      Van_White: 1924104019
       Window_Books: -538242753
       Window_Cracked: 2028773937
       Window_Plain: 489697570

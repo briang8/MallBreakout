@@ -171,7 +171,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   attackRange: 0.75
   attackReach: 0.6
-  attackCooldown: 0.4
+  attackCooldown: 0.32
   attackDamage: 10
   enemyLayer:
     serializedVersion: 2

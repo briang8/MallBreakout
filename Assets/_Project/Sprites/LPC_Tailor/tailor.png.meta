@@ -1,0 +1,3480 @@
+fileFormatVersion: 2
+guid: b9547a250fa1b244f81c6f47c675c517
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6541776360906153971
+    second: tailor_0
+  - first:
+      213: 5053141646186386886
+    second: tailor_1
+  - first:
+      213: -6458045733799914571
+    second: tailor_2
+  - first:
+      213: 3251999609892986373
+    second: tailor_3
+  - first:
+      213: -2780017038473321137
+    second: tailor_4
+  - first:
+      213: 299773964780902638
+    second: tailor_5
+  - first:
+      213: 5502601522700533567
+    second: tailor_6
+  - first:
+      213: 2929204493036049182
+    second: tailor_7
+  - first:
+      213: 3259867939229590615
+    second: tailor_8
+  - first:
+      213: -4493432750872185958
+    second: tailor_9
+  - first:
+      213: -9136706974611078603
+    second: tailor_10
+  - first:
+      213: -7099775274142962746
+    second: tailor_11
+  - first:
+      213: -1301226633642713313
+    second: tailor_12
+  - first:
+      213: 3618589719346187707
+    second: tailor_13
+  - first:
+      213: 3629371818632120984
+    second: tailor_14
+  - first:
+      213: -870384019607509561
+    second: tailor_15
+  - first:
+      213: 1222122688200881464
+    second: tailor_16
+  - first:
+      213: 3766039016755230933
+    second: tailor_17
+  - first:
+      213: 2511498598073578336
+    second: tailor_18
+  - first:
+      213: 6679101774621726364
+    second: tailor_19
+  - first:
+      213: -9145165485901515035
+    second: tailor_20
+  - first:
+      213: 3469886468250858750
+    second: tailor_21
+  - first:
+      213: -5662098098858591183
+    second: tailor_22
+  - first:
+      213: 1286436285753248142
+    second: tailor_23
+  - first:
+      213: -5589938119335635668
+    second: tailor_24
+  - first:
+      213: 370018103737802929
+    second: tailor_25
+  - first:
+      213: 2492831357678680812
+    second: tailor_26
+  - first:
+      213: -7249447171026887792
+    second: tailor_27
+  - first:
+      213: 2929280054052896816
+    second: tailor_28
+  - first:
+      213: 1312627827492681279
+    second: tailor_29
+  - first:
+      213: 2915674211477753126
+    second: tailor_30
+  - first:
+      213: 1817164392701211351
+    second: tailor_31
+  - first:
+      213: -1832672867305482321
+    second: tailor_32
+  - first:
+      213: -689042813875950737
+    second: tailor_33
+  - first:
+      213: -8964259360092535698
+    second: tailor_34
+  - first:
+      213: -5552946353343871521
+    second: tailor_35
+  - first:
+      213: 6463232228379609619
+    second: tailor_36
+  - first:
+      213: -4880915454461139911
+    second: tailor_37
+  - first:
+      213: -457442979465264801
+    second: tailor_38
+  - first:
+      213: 4977791968821784604
+    second: tailor_39
+  - first:
+      213: -3208508490720125198
+    second: tailor_40
+  - first:
+      213: -5217261115455337440
+    second: tailor_41
+  - first:
+      213: -9118883215470275576
+    second: tailor_42
+  - first:
+      213: -5817123993293196064
+    second: tailor_43
+  - first:
+      213: -4245505633888019771
+    second: tailor_44
+  - first:
+      213: 5755509413189055058
+    second: tailor_45
+  - first:
+      213: 9005667627097107530
+    second: tailor_46
+  - first:
+      213: 2758659447484866987
+    second: tailor_47
+  - first:
+      213: -2899952059160883918
+    second: tailor_48
+  - first:
+      213: 4766792776451565529
+    second: tailor_49
+  - first:
+      213: 1242765096246623600
+    second: tailor_50
+  - first:
+      213: 8986920611441391952
+    second: tailor_51
+  - first:
+      213: -8910091790505027546
+    second: tailor_52
+  - first:
+      213: -8684761576797852480
+    second: tailor_53
+  - first:
+      213: 4034922394596222163
+    second: tailor_54
+  - first:
+      213: -4172760526618800816
+    second: tailor_55
+  - first:
+      213: 7930717124376321541
+    second: tailor_56
+  - first:
+      213: -7861569356845049370
+    second: tailor_57
+  - first:
+      213: 4427309908388440858
+    second: tailor_58
+  - first:
+      213: 164265108709604741
+    second: tailor_59
+  - first:
+      213: 6639218973769732874
+    second: tailor_60
+  - first:
+      213: -3134931994138078408
+    second: tailor_61
+  - first:
+      213: -7663832667615637444
+    second: tailor_62
+  - first:
+      213: -837695297151384983
+    second: tailor_63
+  - first:
+      213: -4360718306432508130
+    second: tailor_64
+  - first:
+      213: -1628884841640707615
+    second: tailor_65
+  - first:
+      213: -8928917319565100809
+    second: tailor_66
+  - first:
+      213: -8951771078323167545
+    second: tailor_67
+  - first:
+      213: -8870678371360544335
+    second: tailor_68
+  - first:
+      213: -1156890780087967100
+    second: tailor_69
+  - first:
+      213: -6249675283404469937
+    second: tailor_70
+  - first:
+      213: 7826993937513770398
+    second: tailor_71
+  - first:
+      213: 8459974751685093708
+    second: tailor_72
+  - first:
+      213: -8807039155041433499
+    second: tailor_73
+  - first:
+      213: -8656293312123166806
+    second: tailor_74
+  - first:
+      213: 7528315551248418560
+    second: tailor_75
+  - first:
+      213: -5700061231890223356
+    second: tailor_76
+  - first:
+      213: 1133782703633501657
+    second: tailor_77
+  - first:
+      213: -6308076115107598431
+    second: tailor_78
+  - first:
+      213: 2065758499839058108
+    second: tailor_79
+  - first:
+      213: 4215151075036369874
+    second: tailor_80
+  - first:
+      213: -7282456097343151103
+    second: tailor_81
+  - first:
+      213: 925295319555081497
+    second: tailor_82
+  - first:
+      213: 7232955177940040310
+    second: tailor_83
+  - first:
+      213: 5156712288346927167
+    second: tailor_84
+  - first:
+      213: -3081656099252743075
+    second: tailor_85
+  - first:
+      213: -2729370973966341598
+    second: tailor_86
+  - first:
+      213: 8564405090841004052
+    second: tailor_87
+  - first:
+      213: 643326638240251380
+    second: tailor_88
+  - first:
+      213: 8033064403690241818
+    second: tailor_89
+  - first:
+      213: -7525741303880632416
+    second: tailor_90
+  - first:
+      213: 4570029623183741726
+    second: tailor_91
+  - first:
+      213: -8870987061414848779
+    second: tailor_92
+  - first:
+      213: -7644911574248048365
+    second: tailor_93
+  - first:
+      213: 394506424544963362
+    second: tailor_94
+  - first:
+      213: 8659665101249919545
+    second: tailor_95
+  - first:
+      213: 5442162278466777319
+    second: tailor_96
+  - first:
+      213: -1735973654667068278
+    second: tailor_97
+  - first:
+      213: -4409446463152412961
+    second: tailor_98
+  - first:
+      213: 3545242041698528689
+    second: tailor_99
+  - first:
+      213: -8814535094845902231
+    second: tailor_100
+  - first:
+      213: -8037063980029915878
+    second: tailor_101
+  - first:
+      213: 7704112698960056005
+    second: tailor_102
+  - first:
+      213: 4222635079902835308
+    second: tailor_103
+  - first:
+      213: 5578339093488720351
+    second: tailor_104
+  - first:
+      213: -6132869647373282148
+    second: tailor_105
+  - first:
+      213: -6756795166056117441
+    second: tailor_106
+  - first:
+      213: 2611431865465056938
+    second: tailor_107
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tailor_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 479
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0024204f01f635a0800000000000000
+      internalID: -6541776360906153971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_1
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 479
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c51ca4fd8d502640800000000000000
+      internalID: 5053141646186386886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_2
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 479
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b311ad0f996066a0800000000000000
+      internalID: -6458045733799914571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_3
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 479
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e51655a6c612d20800000000000000
+      internalID: 3251999609892986373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_4
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 479
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45a3409b356b69d0800000000000000
+      internalID: -2780017038473321137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_5
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 479
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee81dab25d2092400800000000000000
+      internalID: 299773964780902638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_6
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 479
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3fb61d4eea2d5c40800000000000000
+      internalID: 5502601522700533567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_7
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 479
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1354e187ff96a820800000000000000
+      internalID: 2929204493036049182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_8
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 455
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754e6748e906d3d20800000000000000
+      internalID: 3259867939229590615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_9
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 449
+        width: 51
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93382668be14a1c0800000000000000
+      internalID: -4493432750872185958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_10
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 449
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53209793a65e33180800000000000000
+      internalID: -9136706974611078603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_11
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 449
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb6b9f1108887d90800000000000000
+      internalID: -7099775274142962746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_12
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 449
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fd279554d11fde0800000000000000
+      internalID: -1301226633642713313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_13
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 449
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd82897d20d73230800000000000000
+      internalID: 3618589719346187707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_14
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 384
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a8167907e1e5230800000000000000
+      internalID: 3629371818632120984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_15
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 384
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c52e1d7856cbe3f0800000000000000
+      internalID: -870384019607509561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_16
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 384
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835b82e1c1ad5f010800000000000000
+      internalID: 1222122688200881464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_17
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 384
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8f4fb4888a34430800000000000000
+      internalID: 3766039016755230933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_18
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 384
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06331102ba2aad220800000000000000
+      internalID: 2511498598073578336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_19
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 385
+        width: 51
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9652073dafe0bc50800000000000000
+      internalID: 6679101774621726364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_20
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 385
+        width: 51
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e67da89178d51180800000000000000
+      internalID: -9145165485901515035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_21
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 385
+        width: 51
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4f60fcb53872030800000000000000
+      internalID: 3469886468250858750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_22
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 356
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c7e1637cf2c61b0800000000000000
+      internalID: -5662098098858591183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_23
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 333
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89ce7e6cf65ad110800000000000000
+      internalID: 1286436285753248142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_24
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 333
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c259590b5ec8c62b0800000000000000
+      internalID: -5589938119335635668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_25
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 333
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b061c14181922500800000000000000
+      internalID: 370018103737802929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_26
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 333
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea746789e0589220800000000000000
+      internalID: 2492831357678680812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_27
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 333
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b5bf8053ac46b90800000000000000
+      internalID: -7249447171026887792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_28
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 333
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030c57d60b4e6a820800000000000000
+      internalID: 2929280054052896816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_29
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 333
+        width: 37
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f367ef3fd04673210800000000000000
+      internalID: 1312627827492681279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_30
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 333
+        width: 37
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d06e75f3e867820800000000000000
+      internalID: 2915674211477753126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_31
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 269
+        width: 37
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2b17d236dd73910800000000000000
+      internalID: 1817164392701211351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_32
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 269
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa792c2bcb90196e0800000000000000
+      internalID: -1832672867305482321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_33
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 269
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b63e326370076f0800000000000000
+      internalID: -689042813875950737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_34
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 269
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64c63f4b9d889380800000000000000
+      internalID: -8964259360092535698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_35
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 269
+        width: 37
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5432066b8ffe2b0800000000000000
+      internalID: -5552946353343871521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_36
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 269
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a4c61d77302b950800000000000000
+      internalID: 6463232228379609619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_37
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 269
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934212e1141834cb0800000000000000
+      internalID: -4880915454461139911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_38
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 269
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f510af7a806d6a9f0800000000000000
+      internalID: -457442979465264801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_39
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 224
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c103a631c6ba41540800000000000000
+      internalID: 4977791968821784604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_40
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 192
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe5dcfe6861973d0800000000000000
+      internalID: -3208508490720125198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_41
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 224
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c83d068a09897b0800000000000000
+      internalID: -5217261115455337440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_42
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 192
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8045f998708337180800000000000000
+      internalID: -9118883215470275576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_43
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 224
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e47b5d6c8c654fa0800000000000000
+      internalID: -5817123993293196064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_44
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 192
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca5f20ae1fe415c0800000000000000
+      internalID: -4245505633888019771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_45
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 224
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252fc8a315dafdf40800000000000000
+      internalID: 5755509413189055058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_46
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 192
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cab562efe8afc70800000000000000
+      internalID: 9005667627097107530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_47
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 224
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba16c97c62ab84620800000000000000
+      internalID: 2758659447484866987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_48
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 192
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d8d0087fc41c7d0800000000000000
+      internalID: -2899952059160883918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_49
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 224
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d72b4e46cc072240800000000000000
+      internalID: 4766792776451565529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_50
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 192
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07db80545403f3110800000000000000
+      internalID: 1242765096246623600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_51
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 191
+        width: 130
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059b99d6ea4f7bc70800000000000000
+      internalID: 8986920611441391952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_52
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 223
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628d2d669bef85480800000000000000
+      internalID: -8910091790505027546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_53
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 191
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cca0081c57897780800000000000000
+      internalID: -8684761576797852480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_54
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 201
+        width: 16
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d42d2a3a8ceef730800000000000000
+      internalID: 4034922394596222163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_55
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 200
+        width: 16
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d4d16c8606716c0800000000000000
+      internalID: -4172760526618800816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_56
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 192
+        width: 17
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ede84b4319f0e60800000000000000
+      internalID: 7930717124376321541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_57
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 201
+        width: 26
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e99724825816e290800000000000000
+      internalID: -7861569356845049370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_58
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 201
+        width: 28
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b6f00a7e6f07d30800000000000000
+      internalID: 4427309908388440858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_59
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 127
+        width: 54
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d70adfe36974200800000000000000
+      internalID: 164265108709604741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_60
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 127
+        width: 54
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0314950b7e332c50800000000000000
+      internalID: 6639218973769732874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_61
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 127
+        width: 54
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833946ef5fb7e74d0800000000000000
+      internalID: -3134931994138078408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_62
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 127
+        width: 54
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c305cb42bc894a590800000000000000
+      internalID: -7663832667615637444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_63
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 132
+        width: 64
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962c647c098ef54f0800000000000000
+      internalID: -837695297151384983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 132
+        width: 64
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f1c8bedcd9b73c0800000000000000
+      internalID: -4360718306432508130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_65
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 100
+        width: 66
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9bcf1edd90569e0800000000000000
+      internalID: -1628884841640707615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_66
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 102
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f83d7a510d161480800000000000000
+      internalID: -8928917319565100809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_67
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 109
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce9eedf1abe4c380800000000000000
+      internalID: -8951771078323167545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_68
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 97
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b96056250505e480800000000000000
+      internalID: -8870678371360544335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_69
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 101
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482aee807f5e1ffe0800000000000000
+      internalID: -1156890780087967100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_70
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 106
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4943232171b449a0800000000000000
+      internalID: -6249675283404469937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_71
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 101
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9de4a854811f9c60800000000000000
+      internalID: 7826993937513770398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_72
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 108
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49a6fab63ed76570800000000000000
+      internalID: 8459974751685093708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_73
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 105
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5688cc8dc8c17c580800000000000000
+      internalID: -8807039155041433499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_74
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 112
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf1f4b781baed780800000000000000
+      internalID: -8656293312123166806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_75
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 112
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007063d6b13f97860800000000000000
+      internalID: 7528315551248418560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_76
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 112
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f2533828055e0b0800000000000000
+      internalID: -5700061231890223356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_77
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 112
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd8e86ac510cbf00800000000000000
+      internalID: 1133782703633501657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_78
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 97
+        width: 40
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afa2e6e1363578a0800000000000000
+      internalID: -6308076115107598431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_79
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 36
+        width: 32
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0a6a6296c0bac10800000000000000
+      internalID: 2065758499839058108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_80
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 36
+        width: 32
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d31626e1993f7a30800000000000000
+      internalID: 4215151075036369874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_81
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 36
+        width: 32
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104eb7973c48fea90800000000000000
+      internalID: -7282456097343151103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_82
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 96
+        width: 64
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9158962d03f47dc00800000000000000
+      internalID: 925295319555081497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_83
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 98
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a3079996e906460800000000000000
+      internalID: 7232955177940040310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_84
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 100
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f307fcb3182509740800000000000000
+      internalID: 5156712288346927167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_85
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 100
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54df14ea12cb35d0800000000000000
+      internalID: -3081656099252743075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_86
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 100
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a697c5f835f1ad0800000000000000
+      internalID: -2729370973966341598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_87
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 100
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4180020dd01ead670800000000000000
+      internalID: 8564405090841004052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_88
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 72
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd3bd24b2e8de800800000000000000
+      internalID: 643326638240251380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_89
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 78
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1fbacf938d2b7f60800000000000000
+      internalID: 8033064403690241818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_90
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 71
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7b5be38223f8790800000000000000
+      internalID: -7525741303880632416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_91
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 76
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1311eeaab10c6f30800000000000000
+      internalID: 4570029623183741726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_92
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 80
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f61845a44ce3e480800000000000000
+      internalID: -8870987061414848779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_93
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 75
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3193cad7d61d7e590800000000000000
+      internalID: -7644911574248048365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_94
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 82
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22bac90c081997500800000000000000
+      internalID: 394506424544963362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_95
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 71
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a39d9578f4d2870800000000000000
+      internalID: 8659665101249919545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_96
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 82
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0fa0a22c1768b40800000000000000
+      internalID: 5442162278466777319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_97
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 79
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8cf12e982598e7e0800000000000000
+      internalID: -1735973654667068278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_98
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 78
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6a2b3ddcf7ec2c0800000000000000
+      internalID: -4409446463152412961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_99
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 69
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bda83a7ada333130800000000000000
+      internalID: 3545242041698528689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_100
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 68
+        width: 64
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962fe7b580b7ca580800000000000000
+      internalID: -8814535094845902231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_101
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1dca3174ec967090800000000000000
+      internalID: -8037063980029915878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_102
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 70
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce071b7ea18aea60800000000000000
+      internalID: 7704112698960056005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_103
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6236b19b30d99a30800000000000000
+      internalID: 4222635079902835308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_104
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 0
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9d118a9dd3a6d40800000000000000
+      internalID: 5578339093488720351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_105
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 0
+        width: 29
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c945a8e8c8ba3eaa0800000000000000
+      internalID: -6132869647373282148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_106
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 0
+        width: 29
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b0623789a0b32a0800000000000000
+      internalID: -6756795166056117441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tailor_107
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 46
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae2e28127bad3420800000000000000
+      internalID: 2611431865465056938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rack_Clothes_A
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 128
+        width: 52
+        height: 61
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c8e6e42a7e6a3044855eaf4247f1576
+      internalID: -1909139687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rack_Clothes_B
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 128
+        width: 52
+        height: 61
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9f0616f04e4f7a4f8188d462ec7174c
+      internalID: 1355261198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rack_Clothes_C
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 128
+        width: 52
+        height: 61
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16325a7bffd3d894f87ececa895d731f
+      internalID: -353594951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rack_Clothes_D
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 128
+        width: 52
+        height: 61
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6411bae1d7aa2ee4686c075636dce16b
+      internalID: -2145177602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mannequin_Front
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 0
+        width: 30
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cde95475c6d768c46a2e28c15896fadc
+      internalID: -1335389653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mannequin_Side
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 0
+        width: 28
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bba94c409dea7654b9419bc2cc11756a
+      internalID: -1062313539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mannequin_Back
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 0
+        width: 27
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87413103041a72b48891dc283b10f434
+      internalID: -1931210877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fabric_Stack_Red
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 334
+        width: 35
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd59824bad72d634e893a2eb2f6b4b10
+      internalID: -2096071230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fabric_Stack_Blue
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 334
+        width: 35
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5061a36f3b6de5b4b99d4fa1d0ee0009
+      internalID: -292180592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fabric_Stack_Purple
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 270
+        width: 35
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d79de783e19b60d42b6ce685247f8e42
+      internalID: 1371102167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fabric_Stack_Beige
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 270
+        width: 35
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 297320c27f45a154cbd178ff8e7affce
+      internalID: 451663209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Table_Tailor
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 133
+        width: 62
+        height: 54
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dca73b1f74379ec47afc948560a5847f
+      internalID: 2074064699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Folded_Red
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 334
+        width: 35
+        height: 13
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d7194cae4dae7243bb869caf307c1f8
+      internalID: 521458443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Folded_Purple
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 270
+        width: 35
+        height: 13
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd64cdde3a000d94e88ae5bda819c39e
+      internalID: 762628262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Folded_Blue
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 334
+        width: 35
+        height: 13
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c61b4e2087a7b00499831a2600dd5491
+      internalID: -114119351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Folded_Beige
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 270
+        width: 35
+        height: 13
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06b5c826574c6c7439a7ccbed4e72238
+      internalID: 889147351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SpoolRack_Wide
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 97
+        width: 63
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd7189d733c321742b7f5d26e309fd4b
+      internalID: -859562872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SpoolRack
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 65
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cded29e6160bef44a9a3b64e88818f6
+      internalID: 723602599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_Shelf_Spools
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 69
+        width: 62
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebbd4f79e0adb9c468d7e2c229ccef8e
+      internalID: -1023624412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Counter_Wood
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 133
+        width: 62
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8648258ab515654e8e2c2189623fe9d
+      internalID: 1484805722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sewing_Table
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 101
+        width: 64
+        height: 77
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 305d753f09fabba4ebf43d545b9de3f2
+      internalID: 2105080388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yarn_Baskets
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 128
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 310f178b8b00af24d92e4f0b1d6bf073
+      internalID: 713567191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fabric_Rolls
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 202
+        width: 55
+        height: 49
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d325026f336e40c4c8b6ff0afe73dc4f
+      internalID: -534515015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d999642dfe980c24285b77d477e5bfba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Counter_Wood: 1484805722
+      Fabric_Rolls: -534515015
+      Fabric_Stack_Beige: 451663209
+      Fabric_Stack_Blue: -292180592
+      Fabric_Stack_Purple: 1371102167
+      Fabric_Stack_Red: -2096071230
+      Folded_Beige: 889147351
+      Folded_Blue: -114119351
+      Folded_Purple: 762628262
+      Folded_Red: 521458443
+      Mannequin_Back: -1931210877
+      Mannequin_Front: -1335389653
+      Mannequin_Side: -1062313539
+      Rack_Clothes_A: -1909139687
+      Rack_Clothes_B: 1355261198
+      Rack_Clothes_C: -353594951
+      Rack_Clothes_D: -2145177602
+      Sewing_Table: 2105080388
+      Table_Tailor: 2074064699
+      Wall_Shelf_Spools: -1023624412
+      Wall_SpoolRack: 723602599
+      Wall_SpoolRack_Wide: -859562872
+      Yarn_Baskets: 713567191
+      tailor_0: -6541776360906153971
+      tailor_1: 5053141646186386886
+      tailor_10: -9136706974611078603
+      tailor_100: -8814535094845902231
+      tailor_101: -8037063980029915878
+      tailor_102: 7704112698960056005
+      tailor_103: 4222635079902835308
+      tailor_104: 5578339093488720351
+      tailor_105: -6132869647373282148
+      tailor_106: -6756795166056117441
+      tailor_107: 2611431865465056938
+      tailor_11: -7099775274142962746
+      tailor_12: -1301226633642713313
+      tailor_13: 3618589719346187707
+      tailor_14: 3629371818632120984
+      tailor_15: -870384019607509561
+      tailor_16: 1222122688200881464
+      tailor_17: 3766039016755230933
+      tailor_18: 2511498598073578336
+      tailor_19: 6679101774621726364
+      tailor_2: -6458045733799914571
+      tailor_20: -9145165485901515035
+      tailor_21: 3469886468250858750
+      tailor_22: -5662098098858591183
+      tailor_23: 1286436285753248142
+      tailor_24: -5589938119335635668
+      tailor_25: 370018103737802929
+      tailor_26: 2492831357678680812
+      tailor_27: -7249447171026887792
+      tailor_28: 2929280054052896816
+      tailor_29: 1312627827492681279
+      tailor_3: 3251999609892986373
+      tailor_30: 2915674211477753126
+      tailor_31: 1817164392701211351
+      tailor_32: -1832672867305482321
+      tailor_33: -689042813875950737
+      tailor_34: -8964259360092535698
+      tailor_35: -5552946353343871521
+      tailor_36: 6463232228379609619
+      tailor_37: -4880915454461139911
+      tailor_38: -457442979465264801
+      tailor_39: 4977791968821784604
+      tailor_4: -2780017038473321137
+      tailor_40: -3208508490720125198
+      tailor_41: -5217261115455337440
+      tailor_42: -9118883215470275576
+      tailor_43: -5817123993293196064
+      tailor_44: -4245505633888019771
+      tailor_45: 5755509413189055058
+      tailor_46: 9005667627097107530
+      tailor_47: 2758659447484866987
+      tailor_48: -2899952059160883918
+      tailor_49: 4766792776451565529
+      tailor_5: 299773964780902638
+      tailor_50: 1242765096246623600
+      tailor_51: 8986920611441391952
+      tailor_52: -8910091790505027546
+      tailor_53: -8684761576797852480
+      tailor_54: 4034922394596222163
+      tailor_55: -4172760526618800816
+      tailor_56: 7930717124376321541
+      tailor_57: -7861569356845049370
+      tailor_58: 4427309908388440858
+      tailor_59: 164265108709604741
+      tailor_6: 5502601522700533567
+      tailor_60: 6639218973769732874
+      tailor_61: -3134931994138078408
+      tailor_62: -7663832667615637444
+      tailor_63: -837695297151384983
+      tailor_64: -4360718306432508130
+      tailor_65: -1628884841640707615
+      tailor_66: -8928917319565100809
+      tailor_67: -8951771078323167545
+      tailor_68: -8870678371360544335
+      tailor_69: -1156890780087967100
+      tailor_7: 2929204493036049182
+      tailor_70: -6249675283404469937
+      tailor_71: 7826993937513770398
+      tailor_72: 8459974751685093708
+      tailor_73: -8807039155041433499
+      tailor_74: -8656293312123166806
+      tailor_75: 7528315551248418560
+      tailor_76: -5700061231890223356
+      tailor_77: 1133782703633501657
+      tailor_78: -6308076115107598431
+      tailor_79: 2065758499839058108
+      tailor_8: 3259867939229590615
+      tailor_80: 4215151075036369874
+      tailor_81: -7282456097343151103
+      tailor_82: 925295319555081497
+      tailor_83: 7232955177940040310
+      tailor_84: 5156712288346927167
+      tailor_85: -3081656099252743075
+      tailor_86: -2729370973966341598
+      tailor_87: 8564405090841004052
+      tailor_88: 643326638240251380
+      tailor_89: 8033064403690241818
+      tailor_9: -4493432750872185958
+      tailor_90: -7525741303880632416
+      tailor_91: 4570029623183741726
+      tailor_92: -8870987061414848779
+      tailor_93: -7644911574248048365
+      tailor_94: 394506424544963362
+      tailor_95: 8659665101249919545
+      tailor_96: 5442162278466777319
+      tailor_97: -1735973654667068278
+      tailor_98: -4409446463152412961
+      tailor_99: 3545242041698528689
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

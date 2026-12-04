@@ -307,6 +307,226 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: HoloConsole
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 224
+        width: 128
+        height: 123
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a721f2553d2e85449b921b2d9de7414c
+      internalID: -1501161315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desk_Monitors
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 373
+        width: 96
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d6415bff7f4ac944a026d2c93113353
+      internalID: 1098256639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Console_Small
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 352
+        width: 113
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b2fdf7757ce7fa48b6e9f689572e58b
+      internalID: -2128389354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ServerUnit
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 463
+        width: 32
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4131ce48ccf06da45a7b331409e7f88d
+      internalID: -1902622663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locker_A
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 352
+        width: 26
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4ee73b33a0ecb8489b06ce6c444a033
+      internalID: 1945614755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locker_B
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 352
+        width: 26
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afd91b683cf1eda42ab912ff9034dad2
+      internalID: 862846106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locker_Door
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 288
+        width: 26
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5d20c66638f1be4c9cb9293302a3f98
+      internalID: -1632119856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelf_Metal
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 288
+        width: 26
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eafedcaace8f9c45bd1b7a175ce733d
+      internalID: 501847638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spotlight
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 259
+        width: 17
+        height: 26
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c372ba60b1a2124296f49d346ea63c3
+      internalID: 2139112257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monitors_Bank
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 386
+        width: 96
+        height: 62
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9889e125a995b13478975eda6ccf4750
+      internalID: 1423267090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -321,7 +541,17 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
+      Console_Small: -2128389354
+      Desk_Monitors: 1098256639
+      HoloConsole: -1501161315
+      Locker_A: 1945614755
+      Locker_B: 862846106
+      Locker_Door: -1632119856
+      Monitors_Bank: 1423267090
+      ServerUnit: -1902622663
+      Shelf_Metal: 501847638
       Sign_ClothStore: -736935254
+      Spotlight: 2139112257
       Table_Long: -591522477
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

@@ -3,38 +3,67 @@ using UnityEngine;
 public class PlayerCombat : MonoBehaviour
 {
     private static readonly int AttackTriggerHash = Animator.StringToHash("AttackTrigger");
+    private static readonly int AttackSpeedHash = Animator.StringToHash("AttackSpeed");
 
     [Tooltip("Radius of the sword hit area.")]
     [SerializeField] private float attackRange = 1f;
     [Tooltip("How far in front of the player (in the facing direction) the hit area is centred.")]
     [SerializeField] private float attackReach = 0.6f;
-    [Tooltip("Minimum time between swings. Matches the slash animation length.")]
-    [SerializeField] private float attackCooldown = 0.4f;
+    [Tooltip("Minimum time between swings.")]
+    [SerializeField] private float attackCooldown = 0.32f;
     [SerializeField] private int attackDamage = 10;
     [SerializeField] private LayerMask enemyLayer;
+
+    [Header("Slash animation")]
+    [Tooltip("Length of the slash clip in seconds. The clip is sped up whenever swings come faster than this.")]
+    [SerializeField] private float slashAnimLength = 0.4167f;
+
+    [Header("Adrenaline (swing boost from chests)")]
+    [SerializeField] private Color boostTint = new Color(1f, 0.8f, 0.4f, 1f);
+    [SerializeField] private float boostPulseSpeed = 8f;
 
     protected Animator animator;
     private PlayerMovement _movement;
     private PlayerHealth _health;
+    private SpriteRenderer _sprite;
     private float _cooldownTimer;
+
+    private float _boostMultiplier = 1f;
+    private float _boostTimer;
+    private float _boostDuration;
+
+    public bool IsBoosted => _boostTimer > 0f;
+    public float BoostRemaining => Mathf.Max(0f, _boostTimer);
+    public float BoostFraction => _boostDuration > 0f ? BoostRemaining / _boostDuration : 0f;
+    private float CurrentCooldown => attackCooldown / (IsBoosted ? _boostMultiplier : 1f);
 
     private void Awake()
     {
         animator = GetComponent<Animator>();
         _movement = GetComponent<PlayerMovement>();
         _health = GetComponent<PlayerHealth>();
+        _sprite = GetComponent<SpriteRenderer>();
+    }
+
+    // Swings come `multiplier` times faster for `seconds`. Opening a chest calls this.
+    public void ApplySwingBoost(float multiplier, float seconds)
+    {
+        _boostMultiplier = Mathf.Max(1f, multiplier);
+        _boostTimer = _boostDuration = seconds;
     }
 
     public void Attack()
     {
         if (_health != null && _health.IsDead) return;
         if (_cooldownTimer > 0f) return;
-        _cooldownTimer = attackCooldown;
+        _cooldownTimer = CurrentCooldown;
 
         // finds anything on the enemy layer inside the swing arc in front of the player and damages it
-        Debug.Log("Attacking!");
-
-        if (animator != null) animator.SetTrigger(AttackTriggerHash);
+        if (animator != null)
+        {
+            animator.SetFloat(AttackSpeedHash, Mathf.Max(1f, slashAnimLength / CurrentCooldown));
+            animator.SetTrigger(AttackTriggerHash);
+        }
 
         Collider2D[] hits = Physics2D.OverlapCircleAll(AttackCenter(), attackRange, enemyLayer);
 
@@ -54,6 +83,24 @@ public class PlayerCombat : MonoBehaviour
         return (Vector2)transform.position + facing * attackReach;
     }
 
+    // Counts the boost down and pulses the player gold while it lasts.
+    private void UpdateBoost()
+    {
+        if (_boostTimer <= 0f) return;
+        _boostTimer -= Time.deltaTime;
+        if (_sprite == null) return;
+
+        if (_boostTimer > 0f)
+        {
+            float k = 0.5f + 0.5f * Mathf.Sin(Time.time * boostPulseSpeed);
+            _sprite.color = Color.Lerp(Color.white, boostTint, 0.3f + 0.4f * k);
+        }
+        else
+        {
+            _sprite.color = Color.white;
+        }
+    }
+
     private void OnDrawGizmosSelected()
     {
         // visual debug circle in Scene view, doesn't affect gameplay
@@ -65,6 +112,7 @@ public class PlayerCombat : MonoBehaviour
     private void Update()
     {
         _cooldownTimer -= Time.deltaTime;
+        UpdateBoost();
 
         if (Input.GetMouseButtonDown(0)) Attack();
 

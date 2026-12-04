@@ -58,8 +58,8 @@ Each level scene has a `LevelDifficulty` object that scales every enemy's health
 | 1. Supermarket | 3 Walkers | x1.0 / x1.0 / x1.0 |
 | 2. Food Court | 3 Walkers, 2 Runners | x1.1 / x1.0 / x1.0 |
 | 3. Clothing Store | 3 Walkers, 2 Runners, 1 Brute | x1.2 / x1.1 / x1.05 |
-| 4. Electronics | 3 Walkers, 3 Runners, 2 Brutes | x1.35 / x1.2 / x1.1 |
-| 5. Parking Roof | 4 Walkers, 3 Runners, 3 Brutes | x1.5 / x1.35 / x1.15 |
+| 4. Tech Store | 3 Walkers, 3 Runners, 2 Brutes | x1.35 / x1.2 / x1.1 |
+| 5. Parking Lot | 4 Walkers, 3 Runners, 3 Brutes | x1.5 / x1.35 / x1.15 |
 
 Each level also has Health Packs to pick up (+25 HP each) and chests to open, each holding a First Aid Kit that restores full health. The exit unlocks once every enemy, collectible and chest in the level is dealt with. `LevelObjectiveTracker` counts them from the scene, so the requirements stay right when a level's layout changes.
 
@@ -73,5 +73,7 @@ Each level also has Health Packs to pick up (+25 HP each) and chests to open, ea
 - Floors: "[LPC] Floors" by bluecarrot16 and others, CC-BY-SA 4.0. https://opengameart.org/content/lpc-floors. Full author list in `Assets/_Project/Sprites/LPC_Tiles/CREDITS-floors.txt`.
 - Walls: "[LPC] Walls" by bluecarrot16 and others, CC-BY-SA 3.0. https://opengameart.org/content/lpc-walls. Full author list in `Assets/_Project/Sprites/LPC_Tiles/CREDITS-walls.txt`.
 - UI: [Neon Circuit Pixel UI (free sample)](https://indietoolsmith.itch.io/neon-circuit-pixel-ui-free-sample) by IndieToolsmith, CC0.
+- Clothing store props: "[LPC] Tailor" by bluecarrot16 and Stephen Challener (Redshrike), commissioned by Pierre Vigier (pvigier). CC-BY 3.0+ / GPL 3.0+. https://opengameart.org/content/lpc-tailor. Credits in `Assets/_Project/Sprites/LPC_Tailor/CREDITS-tailor.txt`.
+- Level title font: [Audiowide](https://fonts.google.com/specimen/Audiowide) by Astigmatic, SIL Open Font License 1.1 (`Assets/_Project/Fonts/Audiowide/OFL.txt`).
 - itch.io
 - Unity Asset Store

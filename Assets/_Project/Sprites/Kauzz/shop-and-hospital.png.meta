@@ -978,6 +978,94 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Desk_PC
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 257
+        width: 58
+        height: 62
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bde935eb2302eb641ad0fbebfba09b9b
+      internalID: -1292240521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desk_Service
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 268
+        width: 60
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8b796ff8a7ee8745848eecc435b0b86
+      internalID: 1613735516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TV_A
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 352
+        width: 26
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aa1cc1af135c2d479b7f64ff6e2a8bd
+      internalID: 1401396707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TV_B
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 352
+        width: 26
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b673c12804429c2419c61fb626eaaf8a
+      internalID: -1550646232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -1006,6 +1094,8 @@ TextureImporter:
       Crate_Food_C: 797968139
       Crates_FoodStack: 1218314430
       Deli_Counter: -449166855
+      Desk_PC: -1292240521
+      Desk_Service: 1613735516
       Freezer_Pizza: -641111431
       Fridge_DrinksA: 1393593503
       Fridge_DrinksB: 1077400156
@@ -1022,6 +1112,8 @@ TextureImporter:
       SignBoard_Offer: 361376222
       Sign_Supermarket: 200134547
       SodaDispenser: -108916439
+      TV_A: 1401396707
+      TV_B: -1550646232
       VendingMachine: 315046203
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

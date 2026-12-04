@@ -15,6 +15,7 @@ public class PlayerMovement : MonoBehaviour
 
     // The direction the player is facing (up/down/left/right), even when standing still.
     public Vector2 Facing => _facing != null ? _facing.Facing : Vector2.down;
+    public Vector2 MoveInput => _moveInput;
     public bool IsDashing => _dashTimeLeft > 0f;
 
     private void Awake()

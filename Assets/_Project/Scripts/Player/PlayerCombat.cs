@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 public class PlayerCombat : MonoBehaviour
 {
@@ -109,12 +110,21 @@ public class PlayerCombat : MonoBehaviour
         Gizmos.DrawWireSphere(AttackCenter(), attackRange);
     }
 
+    // A click on a HUD button (pause, settings...) shouldn't also swing the sword. On phones the
+    // engine turns every tap into a fake mouse click, so taps are ignored there and the on-screen
+    // Attack button calls Attack() directly instead.
+    private static bool ClickIsForUi()
+    {
+        if (UnityEngine.Device.Application.isMobilePlatform) return true;
+        return EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
+    }
+
     private void Update()
     {
         _cooldownTimer -= Time.deltaTime;
         UpdateBoost();
 
-        if (Input.GetMouseButtonDown(0)) Attack();
+        if (Input.GetMouseButtonDown(0) && !ClickIsForUi()) Attack();
 
         // temporary test
         if (Input.GetKeyDown(KeyCode.T))

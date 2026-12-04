@@ -1,13 +1,12 @@
 using UnityEngine;
 
+// Touch joystick and buttons only make sense on a phone or tablet. Checked at runtime so a WebGL
+// build opened in a phone browser still gets them, while desktop browsers, standalone builds and
+// the Editor hide them. Uses UnityEngine.Device so the Device Simulator counts as mobile.
 public class MobileControlsVisibility : MonoBehaviour
 {
     private void Awake()
     {
-// Hide if running in the Unity Editor, or if compiling for Standalone/WebGL builds
-
-#if UNITY_EDITOR || UNITY_STANDALONE || UNITY_WEBGL
-        gameObject.SetActive(false);
-#endif
+        gameObject.SetActive(UnityEngine.Device.Application.isMobilePlatform);
     }
 }

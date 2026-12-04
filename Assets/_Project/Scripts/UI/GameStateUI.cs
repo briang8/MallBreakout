@@ -8,10 +8,29 @@ public class GameStateUI : MonoBehaviour
     [SerializeField] private GameObject pausePanel;
     [SerializeField] private GameObject gameOverPanel;
     [SerializeField] private GameObject levelCompletePanel;
+    [Tooltip("Optional volume settings opened from the pause menu.")]
+    [SerializeField] private GameObject settingsPanel;
+    [Tooltip("Optional line under the Level Complete title, e.g. 'SUPERMARKET CLEARED'.")]
+    [SerializeField] private TMPro.TextMeshProUGUI levelCompleteSubtitle;
     [Tooltip("Seconds between the player dying and the Game Over panel appearing (real time).")]
     [SerializeField] private float gameOverDelay = 1.2f;
 
     private bool _isPaused;
+
+    private void Awake()
+    {
+        // The HUD prefab carries these inside its panels, so every level picks them up without scene wiring.
+        if (settingsPanel == null && pausePanel != null)
+        {
+            SettingsPanel sp = pausePanel.GetComponentInChildren<SettingsPanel>(true);
+            if (sp != null) settingsPanel = sp.gameObject;
+        }
+        if (levelCompleteSubtitle == null && levelCompletePanel != null)
+        {
+            foreach (TMPro.TextMeshProUGUI t in levelCompletePanel.GetComponentsInChildren<TMPro.TextMeshProUGUI>(true))
+                if (t.name == "Subtitle") { levelCompleteSubtitle = t; break; }
+        }
+    }
 
     private void OnEnable()
     {
@@ -27,15 +46,19 @@ public class GameStateUI : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape))
-        {
-            TogglePause();
-        }
+        if (!Input.GetKeyDown(KeyCode.Escape)) return;
+
+        // Esc closes the settings first, then un-pauses.
+        if (settingsPanel != null && settingsPanel.activeSelf) { settingsPanel.SetActive(false); return; }
+        // No pausing on top of the game over or level complete screens.
+        if (gameOverPanel.activeSelf || levelCompletePanel.activeSelf) return;
+        TogglePause();
     }
 
     private void TogglePause()
     {
         _isPaused = !_isPaused;
+        if (!_isPaused && settingsPanel != null) settingsPanel.SetActive(false);
         pausePanel.SetActive(_isPaused);
         Time.timeScale = _isPaused ? 0f : 1f;
     }
@@ -55,6 +78,11 @@ public class GameStateUI : MonoBehaviour
 
     public void ShowLevelComplete()
     {
+        if (levelCompleteSubtitle != null)
+        {
+            string store = CurrentStoreName();
+            levelCompleteSubtitle.text = string.IsNullOrEmpty(store) ? "STORE CLEARED" : store.ToUpperInvariant() + " CLEARED";
+        }
         levelCompletePanel.SetActive(true);
         Time.timeScale = 0f;
     }
@@ -65,6 +93,19 @@ public class GameStateUI : MonoBehaviour
         // When a level is played directly (without Bootstrap) there is no LevelManager; just reload the scene.
         if (LevelManager.Instance != null) LevelManager.Instance.RestartCurrentLevel();
         else UnityEngine.SceneManagement.SceneManager.LoadScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name);
+    }
+
+    public void OnSettingsClicked()
+    {
+        if (settingsPanel != null) settingsPanel.SetActive(true);
+    }
+
+    private static string CurrentStoreName()
+    {
+        string scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;
+        for (int i = 1; i <= LevelManager.LevelCount; i++)
+            if (LevelManager.SceneName(i) == scene) return LevelManager.StoreName(i);
+        return "";
     }
 
     public void OnResumeClicked()

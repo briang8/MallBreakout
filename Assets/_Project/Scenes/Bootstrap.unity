@@ -382,6 +382,8 @@ MonoBehaviour:
   enemyDeathClip: {fileID: 8300000, guid: df943ef2e179f9c489608c7352e351dd, type: 3}
   itemPickupClip: {fileID: 8300000, guid: 3c919031d34b5934991693f5091193e4, type: 3}
   uiClickClip: {fileID: 8300000, guid: 0af97ee7b9d2a954aad02ef5a946b872, type: 3}
+  uiHoverClip: {fileID: 8300000, guid: d410734b80d10e14193ab57849be6810, type: 3}
+  uiHoverVolume: 0.5
   doorOpenClip: {fileID: 8300000, guid: 67a9e25842d498f4eaee932c66f49add, type: 3}
 --- !u!4 &1577150098
 Transform:

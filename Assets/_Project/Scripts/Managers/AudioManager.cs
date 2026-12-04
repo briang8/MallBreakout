@@ -17,6 +17,8 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private AudioClip enemyDeathClip;
     [SerializeField] private AudioClip itemPickupClip;
     [SerializeField] private AudioClip uiClickClip;
+    [SerializeField] private AudioClip uiHoverClip;
+    [SerializeField, Range(0f, 1f)] private float uiHoverVolume = 0.5f;
     [SerializeField] private AudioClip doorOpenClip;
 
     private void Awake()
@@ -74,6 +76,10 @@ public class AudioManager : MonoBehaviour
     public void PlayPlayerHit() => PlaySfx(playerHitClip);
     public void PlayEnemyHit() => PlaySfx(enemyHitClip);
     public void PlayUiClick() => PlaySfx(uiClickClip);
+    public void PlayUiHover()
+    {
+        if (uiHoverClip != null && sfxSource != null) sfxSource.PlayOneShot(uiHoverClip, uiHoverVolume);
+    }
     public void PlayDoorOpen() => PlaySfx(doorOpenClip);
 
     public void SetMusicVolume(float value)

@@ -5,26 +5,36 @@ public class MainMenuUI : MonoBehaviour
 {
     [SerializeField] private GameObject continueButton;
     [SerializeField] private GameObject startConfirmPanel;
+    [SerializeField] private GameObject settingsPanel;
+    [SerializeField] private GameObject creditsPanel;
+    [Tooltip("Hidden in WebGL builds, where a browser tab can't be quit.")]
+    [SerializeField] private GameObject exitButton;
 
     private void Start()
     {
-        // Continue Game only makes sense if there's existing progress;
+        // Continue only makes sense if there's existing progress;
         // hiding it otherwise avoids a dead button confusing the player
         if (continueButton != null)
-        {
-            continueButton.SetActive(SaveManager.Instance.HasAnyProgress());
-        }
+            continueButton.SetActive(SaveManager.Instance != null && SaveManager.Instance.HasAnyProgress());
+
+#if UNITY_WEBGL && !UNITY_EDITOR
+        if (exitButton != null) exitButton.SetActive(false);
+#endif
     }
 
     public void OnStartGameClicked()
     {
-        if (SaveManager.Instance.HasAnyProgress())
+        if (SaveManager.Instance != null && SaveManager.Instance.HasAnyProgress())
         {
             startConfirmPanel.SetActive(true);
         }
-        else
+        else if (LevelManager.Instance != null)
         {
             LevelManager.Instance.LoadHubAt(1);
+        }
+        else
+        {
+            SceneManager.LoadScene(LevelManager.HubScene);
         }
     }
 
@@ -39,19 +49,22 @@ public class MainMenuUI : MonoBehaviour
         SceneManager.LoadScene("LevelSelection");
     }
 
-    [SerializeField] private GameObject settingsPanel;
     public void OnSettingsClicked()
     {
         settingsPanel.SetActive(true);
     }
 
-    public void OnExitClicked()
+    public void OnCreditsClicked()
     {
-    #if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-    #else
-    Application.Quit();
-    #endif
+        if (creditsPanel != null) creditsPanel.SetActive(true);
     }
 
+    public void OnExitClicked()
+    {
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
+        Application.Quit();
+#endif
+    }
 }

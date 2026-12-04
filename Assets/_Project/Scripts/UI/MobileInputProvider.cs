@@ -1,8 +1,8 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-// Minimal on-screen virtual joystick for mobile input. Desktop/WebGL
-// builds ignore this entirely and use keyboard input instead.
+// On-screen virtual joystick for touch input. It only shows on phones and tablets
+// (see MobileControlsVisibility); everywhere else the keyboard drives movement.
 public class MobileInputProvider : MonoBehaviour, IDragHandler, IBeginDragHandler, IPointerUpHandler, IPointerDownHandler
 {
     public static MobileInputProvider Instance { get; private set; }
@@ -20,13 +20,11 @@ public class MobileInputProvider : MonoBehaviour, IDragHandler, IBeginDragHandle
 
     public void OnBeginDrag(PointerEventData eventData)
     {
-        Debug.Log("Joystick: OnBeginDrag firing");
         OnDrag(eventData);
     }
 
     public void OnDrag(PointerEventData eventData)
     {
-        Debug.Log("Joystick: OnDrag firing");
 
         Vector2 direction = eventData.position - (Vector2)joystickBackground.position;
         direction = Vector2.ClampMagnitude(direction, joystickBackground.sizeDelta.x / 2);
@@ -38,7 +36,6 @@ public class MobileInputProvider : MonoBehaviour, IDragHandler, IBeginDragHandle
 
     public void OnPointerDown(PointerEventData eventData)
     {
-        Debug.Log("Joystick: OnPointerDown firing");
         OnDrag(eventData);
     }
 

@@ -36,13 +36,16 @@ public class PlayerMovement : MonoBehaviour
 
         float x, y;
 
-#if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
-        x = MobileInputProvider.Instance != null ? MobileInputProvider.Instance.Horizontal : 0f;
-        y = MobileInputProvider.Instance != null ? MobileInputProvider.Instance.Vertical : 0f;
-#else
         x = Input.GetAxisRaw("Horizontal");
         y = Input.GetAxisRaw("Vertical");
-#endif
+
+        // The touch joystick only exists (and is active) on phones; there it adds to the keyboard axes.
+        var stick = MobileInputProvider.Instance;
+        if (stick != null && stick.isActiveAndEnabled)
+        {
+            x += stick.Horizontal;
+            y += stick.Vertical;
+        }
 
         _moveInput = new Vector2(x, y);
         if (_moveInput.sqrMagnitude > 1f) _moveInput.Normalize();

@@ -378,8 +378,8 @@ MonoBehaviour:
   sfxSource: {fileID: 1577150099}
   backgroundMusic: {fileID: 8300000, guid: ab5bc82c9cf5d0c40842738153063c1b, type: 3}
   playerHitClip: {fileID: 8300000, guid: e5e70c57849897649a343adf46691e38, type: 3}
-  enemyHitClip: {fileID: 8300000, guid: dd01d2825c35dcf4e80941a113aa1d96, type: 3}
-  enemyDeathClip: {fileID: 8300000, guid: df943ef2e179f9c489608c7352e351dd, type: 3}
+  swingClip: {fileID: 8300000, guid: dea9c31b8d3b84d4aab3c026ab279bf7, type: 3}
+  swingVolume: 0.6
   itemPickupClip: {fileID: 8300000, guid: 3c919031d34b5934991693f5091193e4, type: 3}
   uiClickClip: {fileID: 8300000, guid: 0af97ee7b9d2a954aad02ef5a946b872, type: 3}
   uiHoverClip: {fileID: 8300000, guid: d410734b80d10e14193ab57849be6810, type: 3}

@@ -12,6 +12,8 @@ public class GameStateUI : MonoBehaviour
     [SerializeField] private GameObject settingsPanel;
     [Tooltip("Optional line under the Level Complete title, e.g. 'SUPERMARKET CLEARED'.")]
     [SerializeField] private TMPro.TextMeshProUGUI levelCompleteSubtitle;
+    [Tooltip("Victory screen shown instead of Level Complete after the final store. Found automatically if left empty.")]
+    [SerializeField] private GameCompletePanel gameCompletePanel;
     [Tooltip("Seconds between the player dying and the Game Over panel appearing (real time).")]
     [SerializeField] private float gameOverDelay = 1.2f;
 
@@ -25,6 +27,7 @@ public class GameStateUI : MonoBehaviour
             SettingsPanel sp = pausePanel.GetComponentInChildren<SettingsPanel>(true);
             if (sp != null) settingsPanel = sp.gameObject;
         }
+        if (gameCompletePanel == null) gameCompletePanel = FindFirstObjectByType<GameCompletePanel>(FindObjectsInactive.Include);
         if (levelCompleteSubtitle == null && levelCompletePanel != null)
         {
             foreach (TMPro.TextMeshProUGUI t in levelCompletePanel.GetComponentsInChildren<TMPro.TextMeshProUGUI>(true))
@@ -52,6 +55,7 @@ public class GameStateUI : MonoBehaviour
         if (settingsPanel != null && settingsPanel.activeSelf) { settingsPanel.SetActive(false); return; }
         // No pausing on top of the game over or level complete screens.
         if (gameOverPanel.activeSelf || levelCompletePanel.activeSelf) return;
+        if (gameCompletePanel != null && gameCompletePanel.gameObject.activeSelf) return;
         TogglePause();
     }
 
@@ -78,6 +82,13 @@ public class GameStateUI : MonoBehaviour
 
     public void ShowLevelComplete()
     {
+        // The last store ends the game: show the victory screen instead.
+        if (gameCompletePanel != null && IsFinalLevel())
+        {
+            gameCompletePanel.Show();
+            return;
+        }
+
         if (levelCompleteSubtitle != null)
         {
             string store = CurrentStoreName();
@@ -99,6 +110,9 @@ public class GameStateUI : MonoBehaviour
     {
         if (settingsPanel != null) settingsPanel.SetActive(true);
     }
+
+    private static bool IsFinalLevel() =>
+        UnityEngine.SceneManagement.SceneManager.GetActiveScene().name == LevelManager.SceneName(LevelManager.LevelCount);
 
     private static string CurrentStoreName()
     {

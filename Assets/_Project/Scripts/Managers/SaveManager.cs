@@ -89,7 +89,10 @@ public class SaveManager : MonoBehaviour
 
     public void ResetProgress()
     {
+        // A new run wipes progress and stats, but keeps the player's volume settings.
+        GameSettings settings = CurrentSave != null ? CurrentSave.settings : null;
         CurrentSave = CreateNewSaveForReset();
+        if (settings != null) CurrentSave.settings = settings;
         Save();
     }
 

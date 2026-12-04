@@ -985,6 +985,8 @@ GameObject:
   - component: {fileID: 296392743}
   - component: {fileID: 296392742}
   - component: {fileID: 296392741}
+  - component: {fileID: 296392746}
+  - component: {fileID: 296392745}
   m_Layer: 0
   m_Name: FollowCamera
   m_TagString: Untagged
@@ -1101,6 +1103,39 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &296392745
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 296392740}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9e1aab854b8e094b841c06c5ebcb5e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: MallOutbreak::CameraShake
+  noise: {fileID: 296392746}
+  maxAmplitude: 1.4
+  maxFrequency: 3.5
+  recovery: 2.2
+--- !u!114 &296392746
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 296392740}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68bb026fafb42b14791938953eaace77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineBasicMultiChannelPerlin
+  NoiseProfile: {fileID: 11400000, guid: 69ce8388f6785dd4c8c39915efece2f4, type: 2}
+  PivotOffset: {x: 0, y: 0, z: 0}
+  AmplitudeGain: 0
+  FrequencyGain: 1
+  m_NoiseOffsets: {x: 0, y: 0, z: 0}
 --- !u!1001 &315951313
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2598,6 +2633,7 @@ GameObject:
   - component: {fileID: 799242026}
   - component: {fileID: 799242028}
   - component: {fileID: 799242027}
+  - component: {fileID: 799242029}
   m_Layer: 0
   m_Name: Floor
   m_TagString: Untagged
@@ -8238,6 +8274,19 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &799242029
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 799242025}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70ac3ee9f22aa4142b71aa0fe1e48694, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: MallOutbreak::FootstepSurface
+  surface: 2
 --- !u!1001 &799708637
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15504,6 +15553,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 547044441881499652, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
     - target: {fileID: 550291561570755826, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -15584,9 +15637,37 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 839032505156218613, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 839032505156218613, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 839032505156218613, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 839032505156218613, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 839032505156218613, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3186864395301475563, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
       propertyPath: m_Name
       value: Canvas
+      objectReference: {fileID: 0}
+    - target: {fileID: 3271761129515261674, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3271761129515261674, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4255985730239127768, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
       propertyPath: levelName

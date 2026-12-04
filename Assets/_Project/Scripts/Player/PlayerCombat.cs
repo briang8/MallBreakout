@@ -58,6 +58,7 @@ public class PlayerCombat : MonoBehaviour
         if (_health != null && _health.IsDead) return;
         if (_cooldownTimer > 0f) return;
         _cooldownTimer = CurrentCooldown;
+        if (AudioManager.Instance != null) AudioManager.Instance.PlaySwing();
 
         // finds anything on the enemy layer inside the swing arc in front of the player and damages it
         if (animator != null)

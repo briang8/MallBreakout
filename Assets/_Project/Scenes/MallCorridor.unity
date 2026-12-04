@@ -1789,6 +1789,8 @@ GameObject:
   - component: {fileID: 610738525}
   - component: {fileID: 610738524}
   - component: {fileID: 610738523}
+  - component: {fileID: 610738528}
+  - component: {fileID: 610738527}
   m_Layer: 0
   m_Name: FollowCamera
   m_TagString: Untagged
@@ -1905,6 +1907,39 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &610738527
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 610738522}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9e1aab854b8e094b841c06c5ebcb5e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: MallOutbreak::CameraShake
+  noise: {fileID: 610738528}
+  maxAmplitude: 1.4
+  maxFrequency: 3.5
+  recovery: 2.2
+--- !u!114 &610738528
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 610738522}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68bb026fafb42b14791938953eaace77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineBasicMultiChannelPerlin
+  NoiseProfile: {fileID: 11400000, guid: 69ce8388f6785dd4c8c39915efece2f4, type: 2}
+  PivotOffset: {x: 0, y: 0, z: 0}
+  AmplitudeGain: 0
+  FrequencyGain: 1
+  m_NoiseOffsets: {x: 0, y: 0, z: 0}
 --- !u!1001 &715452144
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4823,6 +4858,7 @@ GameObject:
   - component: {fileID: 975692966}
   - component: {fileID: 975692968}
   - component: {fileID: 975692967}
+  - component: {fileID: 975692969}
   m_Layer: 0
   m_Name: Floor
   m_TagString: Untagged
@@ -9379,6 +9415,19 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &975692969
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 975692965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70ac3ee9f22aa4142b71aa0fe1e48694, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: MallOutbreak::FootstepSurface
+  surface: 0
 --- !u!1 &984547307
 GameObject:
   m_ObjectHideFlags: 0

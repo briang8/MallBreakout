@@ -1,8 +1,8 @@
 using UnityEngine;
 
-// Central audio playback point. Gameplay/UI systems never call AudioSource
-// directly — they either fire an event this manager listens for, or call
-// a public method here. Keeps all mixing/volume logic in one place.
+// Central audio playback point for global sounds (music, UI, player hits, pickups). Sounds that
+// belong to a place in the world, like zombie voices and footsteps, play from their own sources
+// but read SfxVolume from here so the settings slider controls them too.
 public class AudioManager : MonoBehaviour
 {
     public static AudioManager Instance { get; private set; }
@@ -13,8 +13,9 @@ public class AudioManager : MonoBehaviour
     [Header("Clips")]
     [SerializeField] private AudioClip backgroundMusic;
     [SerializeField] private AudioClip playerHitClip;
-    [SerializeField] private AudioClip enemyHitClip;
-    [SerializeField] private AudioClip enemyDeathClip;
+    [Tooltip("Sword whoosh played on every swing.")]
+    [SerializeField] private AudioClip swingClip;
+    [SerializeField, Range(0f, 1f)] private float swingVolume = 0.6f;
     [SerializeField] private AudioClip itemPickupClip;
     [SerializeField] private AudioClip uiClickClip;
     [SerializeField] private AudioClip uiHoverClip;
@@ -46,17 +47,14 @@ public class AudioManager : MonoBehaviour
 
     private void OnEnable()
     {
-        EnemyBase.OnEnemyDefeated += HandleEnemyDefeated;
         PlayerInventory.OnItemAdded += HandleItemAdded;
     }
 
     private void OnDisable()
     {
-        EnemyBase.OnEnemyDefeated -= HandleEnemyDefeated;
         PlayerInventory.OnItemAdded -= HandleItemAdded;
     }
 
-    private void HandleEnemyDefeated(EnemyBase enemy) => PlaySfx(enemyDeathClip);
     private void HandleItemAdded(string item) => PlaySfx(itemPickupClip);
 
     public void PlayMusic()
@@ -74,7 +72,14 @@ public class AudioManager : MonoBehaviour
     }
 
     public void PlayPlayerHit() => PlaySfx(playerHitClip);
-    public void PlayEnemyHit() => PlaySfx(enemyHitClip);
+    public void PlaySwing()
+    {
+        if (swingClip == null || sfxSource == null) return;
+        sfxSource.PlayOneShot(swingClip, swingVolume * Random.Range(0.85f, 1f));
+    }
+
+    // Zombie voices and footsteps play from their own sources; they scale by this so the SFX slider still works.
+    public float SfxVolume => sfxSource != null ? sfxSource.volume : 1f;
     public void PlayUiClick() => PlaySfx(uiClickClip);
     public void PlayUiHover()
     {

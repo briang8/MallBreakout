@@ -29,6 +29,13 @@ public class EnemyBase : MonoBehaviour, IDamageable
     protected bool isDead;
 
     public static event Action<EnemyBase> OnEnemyDefeated;
+    // Per-zombie hooks for feedback (flash, blood, voice). Damaged also fires on the killing blow.
+    public event Action<EnemyBase, int> Damaged;
+    public event Action<EnemyBase> Died;
+    public event Action<EnemyBase> Attacked;
+
+    private Vector2 _knockVelocity;
+    private float _knockTime;
     public static readonly List<EnemyBase> ActiveEnemies = new List<EnemyBase>();
 
     protected virtual void Awake()
@@ -59,6 +66,17 @@ public class EnemyBase : MonoBehaviour, IDamageable
     protected virtual void Update()
     {
         if (isDead) return;
+
+        // Being knocked back: slide away (stopping at walls and shelves) and skip thinking for a moment.
+        if (_knockTime > 0f)
+        {
+            _knockTime -= Time.deltaTime;
+            Vector2 next = (Vector2)transform.position + _knockVelocity * Time.deltaTime;
+            if (!IsBlocked(next)) transform.position = next;
+            SetMoveSpeed(0f);
+            return;
+        }
+
         currentState?.Update(this);
     }
 
@@ -79,6 +97,7 @@ public class EnemyBase : MonoBehaviour, IDamageable
     protected void DealDamage(GameObject target)
     {
         if (animator != null) animator.SetTrigger("AttackTrigger");
+        Attacked?.Invoke(this);
         IDamageable damageable = target.GetComponent<IDamageable>();
         damageable?.TakeDamage(attackDamage);
     }
@@ -113,7 +132,6 @@ public class EnemyBase : MonoBehaviour, IDamageable
         currentState?.Exit(this);
         currentState = newState;
         currentState.Enter(this);
-        Debug.Log(gameObject.name + " entered state: " + newState.GetType().Name);
     }
 
     public void TakeDamage(int amount)
@@ -122,9 +140,7 @@ public class EnemyBase : MonoBehaviour, IDamageable
         if (isDead) return;
 
         currentHealth -= amount;
-        Debug.Log(gameObject.name + " took " + amount + " damage, health now: " + currentHealth);
-
-        if (AudioManager.Instance != null) AudioManager.Instance.PlayEnemyHit();
+        Damaged?.Invoke(this, amount);
 
         if (currentHealth <= 0)
         {
@@ -138,7 +154,8 @@ public class EnemyBase : MonoBehaviour, IDamageable
     protected virtual void Die()
     {
         isDead = true;
-        Debug.Log(gameObject.name + " defeated");
+        _knockTime = 0f;
+        Died?.Invoke(this);
 
         SetMoveSpeed(0f);
         if (animator != null) animator.SetBool(IsDeadHash, true);
@@ -150,6 +167,14 @@ public class EnemyBase : MonoBehaviour, IDamageable
         OnEnemyDefeated?.Invoke(this);
         if (SaveManager.Instance != null) SaveManager.Instance.CurrentSave.playerStats.totalEnemiesDefeated++;
         Invoke(nameof(DeactivateAfterDeath), deathCleanupDelay);
+    }
+
+    // Pushes the zombie by 'offset' over 'seconds', easing out.
+    public void Knockback(Vector2 offset, float seconds)
+    {
+        if (isDead || seconds <= 0f) return;
+        _knockTime = seconds;
+        _knockVelocity = offset / seconds;
     }
 
     private void DeactivateAfterDeath()

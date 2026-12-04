@@ -33,15 +33,20 @@ public class Door : MonoBehaviour, IInteractable
     private void Open()
     {
         _isOpen = true;
-        Debug.Log(gameObject.name + " opened");
         Collider2D col = GetComponent<Collider2D>();
         if (col != null) col.enabled = false;
 
-        AudioManager.Instance.PlayDoorOpen();
+        if (AudioManager.Instance != null) AudioManager.Instance.PlayDoorOpen();
 
         if (isLevelExit)
         {
-            LevelManager.Instance.CompleteCurrentLevel();
+            if (LevelManager.Instance != null) LevelManager.Instance.CompleteCurrentLevel();
+            else
+            {
+                // Level opened directly in the Editor (no Bootstrap managers): still show the end panel.
+                GameStateUI ui = Object.FindFirstObjectByType<GameStateUI>();
+                if (ui != null) ui.ShowLevelComplete();
+            }
         }
     }
 

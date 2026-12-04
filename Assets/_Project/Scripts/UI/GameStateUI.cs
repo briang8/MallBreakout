@@ -62,7 +62,9 @@ public class GameStateUI : MonoBehaviour
     public void OnRestartClicked()
     {
         Time.timeScale = 1f;
-        LevelManager.Instance.RestartCurrentLevel();
+        // When a level is played directly (without Bootstrap) there is no LevelManager; just reload the scene.
+        if (LevelManager.Instance != null) LevelManager.Instance.RestartCurrentLevel();
+        else UnityEngine.SceneManagement.SceneManager.LoadScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name);
     }
 
     public void OnResumeClicked()
@@ -79,6 +81,7 @@ public class GameStateUI : MonoBehaviour
     public void OnNextLevelClicked()
     {
         Time.timeScale = 1f;
-        LevelManager.Instance.LoadNextLevel();
+        if (LevelManager.Instance != null) LevelManager.Instance.LoadNextLevel();
+        else Debug.LogWarning("No LevelManager: start from the Bootstrap scene to move between levels.");
     }
 }

@@ -1,17 +1,11 @@
 using UnityEngine;
 
+// Slow, very tough, hits hard and slowly. Stands guard until the player gets close.
+// Stats are set on the prefab in the Inspector.
 public class ZombieBrute : EnemyBase, IAttackable
 {
-    [SerializeField] private int attackDamage = 20;
-    [SerializeField] private float engageRange = 2f; // must be closer than normal detection to provoke Brute
-
-    protected override void Awake()
-    {
-        base.Awake();
-        maxHealth = 100;      // tankiest
-        currentHealth = maxHealth;
-        moveSpeed = 1.2f;     // slowest
-    }
+    [Tooltip("The Brute guards its spot and only chases once the player comes this close.")]
+    [SerializeField] private float engageRange = 3f;
 
     protected override void Start()
     {
@@ -39,8 +33,6 @@ public class ZombieBrute : EnemyBase, IAttackable
     public void PerformAttack(GameObject target)
     {
         Debug.Log(gameObject.name + " slams " + target.name);
-        if (animator != null) animator.SetTrigger("AttackTrigger");
-        IDamageable damageable = target.GetComponent<IDamageable>();
-        damageable?.TakeDamage(attackDamage);
+        DealDamage(target);
     }
 }

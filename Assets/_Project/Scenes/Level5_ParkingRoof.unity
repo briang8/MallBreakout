@@ -209,10 +209,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: ZombieWalker (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 4959145583579181063, guid: 069bf1ca47cc31041a5bd42411054dec, type: 3}
-      propertyPath: attackDamage
-      value: 10
-      objectReference: {fileID: 0}
     - target: {fileID: 5115025179041605300, guid: 069bf1ca47cc31041a5bd42411054dec, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.4
@@ -578,10 +574,6 @@ PrefabInstance:
     - target: {fileID: 1128431097377855097, guid: 59efb3254fe4a7746a4c506cd8d0cd15, type: 3}
       propertyPath: m_Name
       value: 'ZombieBrute '
-      objectReference: {fileID: 0}
-    - target: {fileID: 1297280464127773776, guid: 59efb3254fe4a7746a4c506cd8d0cd15, type: 3}
-      propertyPath: attackDamage
-      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 4145003236777732272, guid: 59efb3254fe4a7746a4c506cd8d0cd15, type: 3}
       propertyPath: m_LocalPosition.x
@@ -963,10 +955,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: ZombieWalker (2)
       objectReference: {fileID: 0}
-    - target: {fileID: 4959145583579181063, guid: 069bf1ca47cc31041a5bd42411054dec, type: 3}
-      propertyPath: attackDamage
-      value: 10
-      objectReference: {fileID: 0}
     - target: {fileID: 5115025179041605300, guid: 069bf1ca47cc31041a5bd42411054dec, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.49
@@ -1102,6 +1090,7 @@ GameObject:
   - component: {fileID: 561900519}
   - component: {fileID: 561900518}
   - component: {fileID: 561900517}
+  - component: {fileID: 561900521}
   m_Layer: 0
   m_Name: Collectible 2
   m_TagString: Untagged
@@ -1121,9 +1110,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 967e2934124b26d46a3b41e780696bd7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  itemId: Ammo
+  itemId: Health Pack
+  healAmount: 25
 --- !u!212 &561900518
 SpriteRenderer:
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1142,6 +1133,8 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -1163,11 +1156,13 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 1
-  m_Sprite: {fileID: -7335088267176562188, guid: 763441adf7fe84945912abc5fe1de2fe, type: 3}
-  m_Color: {r: 0.5019793, g: 0.64681846, b: 0.8037735, a: 1}
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: 0ae805eb6ca9e8c4f8ed86658f7e4ac1, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -1175,8 +1170,7 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
-  m_SpriteSortPoint: 0
+  m_SpriteSortPoint: 1
 --- !u!61 &561900519
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1211,7 +1205,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.017428875, y: -0.029047608}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -1221,7 +1215,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.2680025, y: 0.3144796}
+  m_Size: {x: 0.7578125, y: 0.6796875}
   m_EdgeRadius: 0
 --- !u!4 &561900520
 Transform:
@@ -1233,11 +1227,25 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -7.28, y: 0.01, z: -0.04670861}
-  m_LocalScale: {x: 2, y: 2, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &561900521
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 561900516}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0e992f93b61a524dafccb26516d2168, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: MallOutbreak::FloatBob
+  height: 0.12
+  speed: 2.5
 --- !u!1 &729863885
 GameObject:
   m_ObjectHideFlags: 0
@@ -1463,10 +1471,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: ZombieBrute  (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 1297280464127773776, guid: 59efb3254fe4a7746a4c506cd8d0cd15, type: 3}
-      propertyPath: attackDamage
-      value: 10
-      objectReference: {fileID: 0}
     - target: {fileID: 4145003236777732272, guid: 59efb3254fe4a7746a4c506cd8d0cd15, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.33
@@ -1524,6 +1528,7 @@ GameObject:
   - component: {fileID: 957963278}
   - component: {fileID: 957963277}
   - component: {fileID: 957963276}
+  - component: {fileID: 957963280}
   m_Layer: 0
   m_Name: Collectible 2 (1)
   m_TagString: Untagged
@@ -1543,9 +1548,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 967e2934124b26d46a3b41e780696bd7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  itemId: Ammo
+  itemId: Health Pack
+  healAmount: 25
 --- !u!212 &957963277
 SpriteRenderer:
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1564,6 +1571,8 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -1585,11 +1594,13 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 1
-  m_Sprite: {fileID: -7335088267176562188, guid: 763441adf7fe84945912abc5fe1de2fe, type: 3}
-  m_Color: {r: 0.5019793, g: 0.64681846, b: 0.8037735, a: 1}
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: 0ae805eb6ca9e8c4f8ed86658f7e4ac1, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -1597,8 +1608,7 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
-  m_SpriteSortPoint: 0
+  m_SpriteSortPoint: 1
 --- !u!61 &957963278
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1633,7 +1643,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.017428875, y: -0.029047608}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -1643,7 +1653,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.2680025, y: 0.3144796}
+  m_Size: {x: 0.7578125, y: 0.6796875}
   m_EdgeRadius: 0
 --- !u!4 &957963279
 Transform:
@@ -1655,11 +1665,25 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -4.64, y: -3.81, z: -0.04670861}
-  m_LocalScale: {x: 2, y: 2, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &957963280
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 957963275}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0e992f93b61a524dafccb26516d2168, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: MallOutbreak::FloatBob
+  height: 0.12
+  speed: 2.5
 --- !u!1 &1147136849
 GameObject:
   m_ObjectHideFlags: 0
@@ -1867,7 +1891,6 @@ MonoBehaviour:
   m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
   m_RequiresDepthTexture: 0
   m_RequiresColorTexture: 0
-  m_Version: 2
   m_TaaSettings:
     m_Quality: 3
     m_FrameInfluence: 0.1
@@ -1875,6 +1898,7 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
 --- !u!1 &1241076814
 GameObject:
   m_ObjectHideFlags: 0
@@ -2013,6 +2037,7 @@ GameObject:
   - component: {fileID: 1258117446}
   - component: {fileID: 1258117445}
   - component: {fileID: 1258117444}
+  - component: {fileID: 1258117448}
   m_Layer: 0
   m_Name: Collectible
   m_TagString: Untagged
@@ -2032,9 +2057,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 967e2934124b26d46a3b41e780696bd7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  itemId: Ammo
+  itemId: Health Pack
+  healAmount: 25
 --- !u!212 &1258117445
 SpriteRenderer:
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -2053,6 +2080,8 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -2074,11 +2103,13 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 1
-  m_Sprite: {fileID: -7335088267176562188, guid: 763441adf7fe84945912abc5fe1de2fe, type: 3}
-  m_Color: {r: 0.5019793, g: 0.64681846, b: 0.8037735, a: 1}
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: 0ae805eb6ca9e8c4f8ed86658f7e4ac1, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -2086,8 +2117,7 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
-  m_SpriteSortPoint: 0
+  m_SpriteSortPoint: 1
 --- !u!61 &1258117446
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2122,7 +2152,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.017428875, y: -0.029047608}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -2132,7 +2162,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.2680025, y: 0.3144796}
+  m_Size: {x: 0.7578125, y: 0.6796875}
   m_EdgeRadius: 0
 --- !u!4 &1258117447
 Transform:
@@ -2144,11 +2174,25 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 7.23, y: 3.57, z: -0.04670861}
-  m_LocalScale: {x: 2, y: 2, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1258117448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1258117443}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0e992f93b61a524dafccb26516d2168, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: MallOutbreak::FloatBob
+  height: 0.12
+  speed: 2.5
 --- !u!1 &1289476493
 GameObject:
   m_ObjectHideFlags: 0
@@ -2672,6 +2716,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -2693,9 +2739,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!224 &1406269612
 RectTransform:
@@ -2794,6 +2842,54 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.53507423, y: 4.228072}
   m_EdgeRadius: 0
+--- !u!1 &1420864212
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1420864214}
+  - component: {fileID: 1420864213}
+  m_Layer: 0
+  m_Name: LevelDifficulty
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1420864213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1420864212}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 38cd4743a78da9d48a3ba23a71b151c6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: MallOutbreak::LevelDifficulty
+  healthMultiplier: 1.5
+  damageMultiplier: 1.35
+  speedMultiplier: 1.15
+  detectionBonus: 2
+--- !u!4 &1420864214
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1420864212}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1425256697
 GameObject:
   m_ObjectHideFlags: 0
@@ -2826,6 +2922,7 @@ MonoBehaviour:
   pausePanel: {fileID: 2000095073}
   gameOverPanel: {fileID: 1865009189}
   levelCompletePanel: {fileID: 135105718}
+  gameOverDelay: 1.2
 --- !u!4 &1425256699
 Transform:
   m_ObjectHideFlags: 0
@@ -2989,10 +3086,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: ZombieBrute  (2)
       objectReference: {fileID: 0}
-    - target: {fileID: 1297280464127773776, guid: 59efb3254fe4a7746a4c506cd8d0cd15, type: 3}
-      propertyPath: attackDamage
-      value: 10
-      objectReference: {fileID: 0}
     - target: {fileID: 4145003236777732272, guid: 59efb3254fe4a7746a4c506cd8d0cd15, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.13
@@ -3135,6 +3228,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1592363324
 SpriteRenderer:
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -3153,6 +3247,8 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -3174,9 +3270,11 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1621636793
   m_SortingLayer: -1
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_Sprite: {fileID: 4943905499254689122, guid: 835fecf0a443413448ca01c66eb7d203, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -3186,7 +3284,6 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
   m_SpriteSortPoint: 0
 --- !u!4 &1592363325
 Transform:
@@ -3667,6 +3764,7 @@ GameObject:
   - component: {fileID: 1879743845}
   - component: {fileID: 1879743844}
   - component: {fileID: 1879743843}
+  - component: {fileID: 1879743847}
   m_Layer: 0
   m_Name: Collectible (1)
   m_TagString: Untagged
@@ -3686,9 +3784,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 967e2934124b26d46a3b41e780696bd7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  itemId: Ammo
+  itemId: Health Pack
+  healAmount: 25
 --- !u!212 &1879743844
 SpriteRenderer:
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -3707,6 +3807,8 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -3728,11 +3830,13 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 1
-  m_Sprite: {fileID: -7335088267176562188, guid: 763441adf7fe84945912abc5fe1de2fe, type: 3}
-  m_Color: {r: 0.5019793, g: 0.64681846, b: 0.8037735, a: 1}
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: 0ae805eb6ca9e8c4f8ed86658f7e4ac1, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -3740,8 +3844,7 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
-  m_SpriteSortPoint: 0
+  m_SpriteSortPoint: 1
 --- !u!61 &1879743845
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3776,7 +3879,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.017428875, y: -0.029047608}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -3786,7 +3889,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.2680025, y: 0.3144796}
+  m_Size: {x: 0.7578125, y: 0.6796875}
   m_EdgeRadius: 0
 --- !u!4 &1879743846
 Transform:
@@ -3798,11 +3901,25 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 7.71, y: 0.56999993, z: -0.04670861}
-  m_LocalScale: {x: 2, y: 2, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1879743847
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1879743842}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0e992f93b61a524dafccb26516d2168, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: MallOutbreak::FloatBob
+  height: 0.12
+  speed: 2.5
 --- !u!1 &1908757769
 GameObject:
   m_ObjectHideFlags: 0
@@ -4078,6 +4195,10 @@ PrefabInstance:
       propertyPath: m_fontSizeBase
       value: 13
       objectReference: {fileID: 0}
+    - target: {fileID: 547044441881499652, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
     - target: {fileID: 550291561570755826, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -4158,6 +4279,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 839032505156218613, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 839032505156218613, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 839032505156218613, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 839032505156218613, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 839032505156218613, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1248757625572232067, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: -0.6
@@ -4186,6 +4327,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Canvas
       objectReference: {fileID: 0}
+    - target: {fileID: 3271761129515261674, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3271761129515261674, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4363927102417716703, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -4213,7 +4362,7 @@ PrefabInstance:
     - target: {fileID: 6056266689124466443, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
       propertyPath: inventoryPanel
       value: 
-      objectReference: {fileID: 1819285846691036345}
+      objectReference: {fileID: 0}
     - target: {fileID: 6313199791071505894, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -4291,11 +4440,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1819285846691036349}
   m_SourcePrefab: {fileID: 100100000, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
---- !u!1 &1819285846691036345 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5739075956298816645, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
-  m_PrefabInstance: {fileID: 1819285846691036344}
-  m_PrefabAsset: {fileID: 0}
 --- !u!224 &1819285846691036346 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 6088920398977302486, guid: ac3d4cf09c4220e4b8a2e8d3e4d87007, type: 3}
@@ -4676,3 +4820,4 @@ SceneRoots:
   - {fileID: 229717941}
   - {fileID: 1592363325}
   - {fileID: 1406269612}
+  - {fileID: 1420864214}

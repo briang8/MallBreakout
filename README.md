@@ -34,7 +34,7 @@ Gameplay objects (Player, Enemies, Interactables) never reference each other dir
 ## Algorithms
 - **Sorting** — insertion sort (`LeaderboardSorter`) ranks leaderboard entries by score descending. Chosen over built-in sort to demonstrate manual implementation; O(n²) cost is irrelevant at leaderboard-sized entry counts.
 - **Searching** — linear search (`NearestEnemyFinder`) finds the closest active enemy to a position. A full spatial-partitioning structure would be unnecessary overhead at this enemy-count scale.
-- **Navigation** — direct-seek movement in `ChaseState` computes a normalized direction vector toward the player each frame. Full pathfinding (NavMesh/A*) would be disproportionate for these open, low-obstacle levels.
+- **Navigation**: `ChaseState` seeks the player along a straight line and steers around obstacles. When the direct path is blocked, it tests directions rotated away from it (25° steps, up to 130°) and takes the first clear one. It then keeps going around the same side for a moment, so zombies slide around shelves instead of jittering against them. Full pathfinding (NavMesh/A*) would be more than these single-room levels need.
 
 ## Unit Testing
 9 EditMode NUnit tests covering damage calculation (including floor-at-zero), inventory add/check, level unlock propagation, leaderboard sort correctness (including empty-list edge case), and nearest-enemy search (including empty-list edge case). Run via `Window > General > Test Runner > EditMode > Run All`.
@@ -44,12 +44,24 @@ Gameplay objects (Player, Enemies, Interactables) never reference each other dir
 - WebGL: same input scheme, tested for save persistence across sessions
 - Android: on-screen virtual joystick + action buttons via `MobileInputProvider`, gated with `#if UNITY_ANDROID || UNITY_IOS` conditional compilation; `MobileControlsVisibility` hides these controls on non-touch platforms
 
+## Enemies
+Three zombie types, each tuned on its prefab in the Inspector:
+- **Walker**: the baseline. 50 HP, slow, 10 damage per hit.
+- **Runner**: fast and fragile. 25 HP, nearly twice the Walker's speed, light but rapid hits, and it spots you from further away.
+- **Brute**: 120 HP, slow, 22 damage per heavy swing. It guards its spot and only chases once you get close.
+
+Each level scene has a `LevelDifficulty` object that scales every enemy's health, damage, speed and detection range, so the same prefabs get tougher as you progress.
+
 ## Levels
-1. Supermarket — 2 enemies, 1 collectible, 1 chest
-2. Food Court — 3 enemies, 2 collectibles, 1 chest
-3. Clothing Store — 4 enemies, 3 collectibles, 1 chest
-4. Electronics — 7 enemies, 3 collectibles, 2 chests
-5. Parking Roof — 8 enemies, 4 collectibles, 4 chests
+| Level | Enemies | Difficulty (HP / damage / speed) |
+|---|---|---|
+| 1. Supermarket | 3 Walkers | x1.0 / x1.0 / x1.0 |
+| 2. Food Court | 3 Walkers, 2 Runners | x1.1 / x1.0 / x1.0 |
+| 3. Clothing Store | 3 Walkers, 2 Runners, 1 Brute | x1.2 / x1.1 / x1.05 |
+| 4. Electronics | 3 Walkers, 3 Runners, 2 Brutes | x1.35 / x1.2 / x1.1 |
+| 5. Parking Roof | 4 Walkers, 3 Runners, 3 Brutes | x1.5 / x1.35 / x1.15 |
+
+Each level also has Health Packs to pick up (+25 HP each) and chests to open, each holding a First Aid Kit that restores full health. The exit unlocks once every enemy, collectible and chest in the level is dealt with. `LevelObjectiveTracker` counts them from the scene, so the requirements stay right when a level's layout changes.
 
 ## Known Limitations
 - Continue Game resumes at the start of the most recently unlocked level, not exact mid-level position — by design, since world-state isn't persisted

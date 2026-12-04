@@ -15,6 +15,8 @@ public class PlayerHealth : MonoBehaviour, IDamageable
     public static event Action OnPlayerDied;
 
     public bool IsDead => _isDead;
+    public int CurrentHealth => _currentHealth;
+    public int MaxHealth => maxHealth;
 
     public int GetCurrentHealthForTesting() => _currentHealth;
 
@@ -64,10 +66,13 @@ public class PlayerHealth : MonoBehaviour, IDamageable
         }
     }
 
-    public void Heal(int amount)
+    // Returns how much health was actually restored (0 if already full or dead).
+    public int Heal(int amount)
     {
-        if (_isDead) return;
+        if (_isDead) return 0;
+        int before = _currentHealth;
         _currentHealth = Mathf.Min(_currentHealth + amount, maxHealth);
         OnHealthChanged?.Invoke(_currentHealth, maxHealth);
+        return _currentHealth - before;
     }
 }

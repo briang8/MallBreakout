@@ -1,7 +1,7 @@
 using UnityEngine;
 
 // Tracks completion conditions for the current level. Requirements can be set
-// in the Inspector, but fall back to per-level defaults when left at zero.
+// in the Inspector; any left at zero default to everything placed in the scene.
 public class LevelObjectiveTracker : MonoBehaviour
 {
     [SerializeField] private Door exitDoor;
@@ -12,24 +12,49 @@ public class LevelObjectiveTracker : MonoBehaviour
     private int _enemiesDefeated;
     private int _collectiblesCollected;
     private int _chestsOpened;
+    private bool _completed;
+
+    // The tracker in the currently loaded level (one per level scene).
+    public static LevelObjectiveTracker Current { get; private set; }
+    public static event System.Action<LevelObjectiveTracker> OnProgressChanged;
+    public static event System.Action<LevelObjectiveTracker> OnObjectivesCompleted;
+
+    public int EnemiesDefeated => _enemiesDefeated;
+    public int RequiredEnemies => requiredEnemies;
+    public int CollectiblesCollected => _collectiblesCollected;
+    public int RequiredCollectibles => requiredCollectibles;
+    public int ChestsOpened => _chestsOpened;
+    public int RequiredChests => requiredChests;
+    public bool IsComplete => _completed;
+    public Door ExitDoor => exitDoor;
 
     private void OnEnable()
     {
+        Current = this;
         EnemyBase.OnEnemyDefeated += OnEnemyDefeated;
-        PlayerInventory.OnItemAdded += OnItemCollected;
+        Collectible.OnCollected += OnItemCollected;
         Chest.OnChestOpened += OnChestOpened;
     }
 
     private void OnDisable()
     {
+        if (Current == this) Current = null;
         EnemyBase.OnEnemyDefeated -= OnEnemyDefeated;
-        PlayerInventory.OnItemAdded -= OnItemCollected;
+        Collectible.OnCollected -= OnItemCollected;
         Chest.OnChestOpened -= OnChestOpened;
     }
 
     private void Start()
     {
         ApplyDefaultObjectivesIfNeeded();
+
+        if (exitDoor == null)
+        {
+            foreach (Door door in FindObjectsByType<Door>(FindObjectsSortMode.None))
+            {
+                if (door.IsLevelExit) { exitDoor = door; break; }
+            }
+        }
 
         if (exitDoor != null)
         {
@@ -39,62 +64,16 @@ public class LevelObjectiveTracker : MonoBehaviour
         CheckObjectives();
     }
 
+    // Any requirement left at zero means "all of them in this level", counted from the scene,
+    // so adding or removing enemies, collectibles or chests never breaks level completion.
     private void ApplyDefaultObjectivesIfNeeded()
     {
-        if (requiredEnemies > 0 && requiredCollectibles > 0 && requiredChests > 0)
-        {
-            return;
-        }
-
-        int levelIndex = LevelManager.Instance != null ? LevelManager.Instance.CurrentLevelIndex : ResolveLevelIndexFromScene();
-
-        switch (levelIndex)
-        {
-            case 1:
-                requiredEnemies = 2;
-                requiredCollectibles = 1;
-                requiredChests = 1;
-                break;
-            case 2:
-                requiredEnemies = 3;
-                requiredCollectibles = 2;
-                requiredChests = 1;
-                break;
-            case 3:
-                requiredEnemies = 4;
-                requiredCollectibles = 3;
-                requiredChests = 1;
-                break;
-            case 4:
-                requiredEnemies = 7;
-                requiredCollectibles = 3;
-                requiredChests = 2;
-                break;
-            case 5:
-                requiredEnemies = 8;
-                requiredCollectibles = 4;
-                requiredChests = 4;
-                break;
-        }
-    }
-
-    private int ResolveLevelIndexFromScene()
-    {
-        switch (UnityEngine.SceneManagement.SceneManager.GetActiveScene().name)
-        {
-            case "Level1_Supermarket":
-                return 1;
-            case "Level2_FoodCourt":
-                return 2;
-            case "Level3_ClothingStore":
-                return 3;
-            case "Level4_Electronics":
-                return 4;
-            case "Level5_ParkingRoof":
-                return 5;
-            default:
-                return 0;
-        }
+        if (requiredEnemies <= 0)
+            requiredEnemies = EnemyBase.ActiveEnemies.Count;
+        if (requiredCollectibles <= 0)
+            requiredCollectibles = FindObjectsByType<Collectible>(FindObjectsSortMode.None).Length;
+        if (requiredChests <= 0)
+            requiredChests = FindObjectsByType<Chest>(FindObjectsSortMode.None).Length;
     }
 
     private void OnEnemyDefeated(EnemyBase enemy)
@@ -125,10 +104,14 @@ public class LevelObjectiveTracker : MonoBehaviour
         bool collectiblesComplete = _collectiblesCollected >= requiredCollectibles;
         bool chestComplete = _chestsOpened >= requiredChests;
 
-        if (enemiesComplete && collectiblesComplete && chestComplete)
+        OnProgressChanged?.Invoke(this);
+
+        if (!_completed && enemiesComplete && collectiblesComplete && chestComplete)
         {
+            _completed = true;
             if (exitDoor != null) exitDoor.SetLocked(false);
-            Debug.Log("Objectives complete — exit unlocked");
+            Debug.Log("Objectives complete, exit unlocked");
+            OnObjectivesCompleted?.Invoke(this);
         }
     }
 }

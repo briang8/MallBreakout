@@ -2,12 +2,11 @@ using UnityEngine;
 
 public class AttackState : IEnemyState
 {
-    private float _cooldown = 1f;
     private float _timer;
 
     public void Enter(EnemyBase enemy)
     {
-        _timer = 0f;
+        _timer = enemy.AttackWindup;
         enemy.SetMoveSpeed(0f);
         enemy.FacePlayer();
     }
@@ -35,7 +34,7 @@ public class AttackState : IEnemyState
         {
             IAttackable attacker = enemy as IAttackable;
             attacker?.PerformAttack(enemy.PlayerTarget.gameObject);
-            _timer = _cooldown;
+            _timer = enemy.AttackCooldown;
         }
     }
 

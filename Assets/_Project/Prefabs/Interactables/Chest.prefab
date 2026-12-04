@@ -30,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 5.09, y: -3.32, z: -0.04670861}
-  m_LocalScale: {x: 2, y: 2, z: 1}
+  m_LocalScale: {x: 3.448276, y: 3.448276, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -83,6 +83,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &4710017068567716495
 SpriteRenderer:
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -101,6 +102,8 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -122,9 +125,11 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 1
+  m_MaskInteraction: 0
   m_Sprite: {fileID: -7698658445874730482, guid: 763441adf7fe84945912abc5fe1de2fe, type: 3}
   m_Color: {r: 1, g: 0.9125248, b: 0.83584905, a: 1}
   m_FlipX: 0
@@ -134,7 +139,6 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
   m_SpriteSortPoint: 0
 --- !u!114 &224633395585460855
 MonoBehaviour:
@@ -148,7 +152,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef868b277e8d1eb40b1848f2b2ff75a3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  itemId: Supplies
+  itemId: First Aid Kit
+  healAmount: 100
 --- !u!95 &3770647195274547253
 Animator:
   serializedVersion: 7

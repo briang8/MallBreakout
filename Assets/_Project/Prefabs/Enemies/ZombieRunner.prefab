@@ -172,15 +172,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 574c5a4497a7dde4eb6abdc7ce7d5ec1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxHealth: 50
-  moveSpeed: 2
-  detectionRange: 5
-  attackRange: 1
+  maxHealth: 25
+  moveSpeed: 3.8
+  detectionRange: 8
+  attackRange: 0.9
+  attackDamage: 6
+  attackCooldown: 0.7
+  attackWindup: 0.2
   obstacleLayer:
     serializedVersion: 2
     m_Bits: 128
   deathCleanupDelay: 1.6
-  attackDamage: 6
 --- !u!95 &832404591339368662
 Animator:
   serializedVersion: 7
@@ -217,7 +219,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: MallOutbreak::FacingAnimator
   animator: {fileID: 832404591339368662}
   startFacing: {x: 0, y: -1}
-  walkAnimReferenceSpeed: 2
+  walkAnimReferenceSpeed: 3
   minWalkAnimRate: 0.5
   maxWalkAnimRate: 2.5
   axisSwitchBias: 0.15

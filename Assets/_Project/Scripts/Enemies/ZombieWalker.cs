@@ -1,9 +1,9 @@
 using UnityEngine;
 
+// The baseline zombie: average health and damage, slow shamble, chases on sight.
+// Stats are set on the prefab in the Inspector.
 public class ZombieWalker : EnemyBase, IAttackable
 {
-    [SerializeField] private int attackDamage = 10;
-
     protected override void Start()
     {
         base.Start();
@@ -13,8 +13,6 @@ public class ZombieWalker : EnemyBase, IAttackable
     public void PerformAttack(GameObject target)
     {
         Debug.Log(gameObject.name + " attacks " + target.name);
-        if (animator != null) animator.SetTrigger("AttackTrigger");
-        IDamageable damageable = target.GetComponent<IDamageable>();
-        damageable?.TakeDamage(attackDamage);
+        DealDamage(target);
     }
 }

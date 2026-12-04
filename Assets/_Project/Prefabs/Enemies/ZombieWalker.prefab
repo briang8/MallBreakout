@@ -173,13 +173,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   maxHealth: 50
   moveSpeed: 2
-  detectionRange: 5
+  detectionRange: 6
   attackRange: 1
+  attackDamage: 10
+  attackCooldown: 1.2
+  attackWindup: 0.35
   obstacleLayer:
     serializedVersion: 2
     m_Bits: 128
   deathCleanupDelay: 1.6
-  attackDamage: 10
 --- !u!95 &6654125025762013511
 Animator:
   serializedVersion: 7

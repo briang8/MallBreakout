@@ -11,6 +11,11 @@ public class EnemyBase : MonoBehaviour, IDamageable
     [SerializeField] protected float moveSpeed = 2f;
     [SerializeField] protected float detectionRange = 5f;
     [SerializeField] protected float attackRange = 1f;
+    [SerializeField] protected int attackDamage = 10;
+    [Tooltip("Seconds between attacks once in range.")]
+    [SerializeField] protected float attackCooldown = 1.2f;
+    [Tooltip("Delay before the first swing after reaching the player, so contact isn't instant damage.")]
+    [SerializeField] protected float attackWindup = 0.35f;
     [SerializeField] protected LayerMask obstacleLayer;
     [Tooltip("Seconds between the killing blow and the body being removed. Should cover the Death animation (fall + fade).")]
     [SerializeField] protected float deathCleanupDelay = 1.6f;
@@ -41,6 +46,8 @@ public class EnemyBase : MonoBehaviour, IDamageable
 
     protected virtual void Start()
     {
+        ApplyLevelDifficulty();
+
         GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
         if (playerObj != null)
         {
@@ -53,6 +60,27 @@ public class EnemyBase : MonoBehaviour, IDamageable
     {
         if (isDead) return;
         currentState?.Update(this);
+    }
+
+    // Scales this enemy's base stats by the level's LevelDifficulty settings (if the scene has one).
+    private void ApplyLevelDifficulty()
+    {
+        LevelDifficulty difficulty = LevelDifficulty.Current;
+        if (difficulty == null) return;
+
+        maxHealth = Mathf.Max(1, Mathf.RoundToInt(maxHealth * difficulty.HealthMultiplier));
+        currentHealth = maxHealth;
+        attackDamage = Mathf.Max(1, Mathf.RoundToInt(attackDamage * difficulty.DamageMultiplier));
+        moveSpeed *= difficulty.SpeedMultiplier;
+        detectionRange += difficulty.DetectionBonus;
+    }
+
+    // Shared by every zombie type's attack: plays the swing and damages the target.
+    protected void DealDamage(GameObject target)
+    {
+        if (animator != null) animator.SetTrigger("AttackTrigger");
+        IDamageable damageable = target.GetComponent<IDamageable>();
+        damageable?.TakeDamage(attackDamage);
     }
 
     public bool IsBlocked(Vector2 targetPosition)
@@ -135,4 +163,7 @@ public class EnemyBase : MonoBehaviour, IDamageable
     public float MoveSpeed => moveSpeed;
     public float DetectionRange => detectionRange;
     public float AttackRange => attackRange;
+    public float AttackCooldown => attackCooldown;
+    public float AttackWindup => attackWindup;
+    public int AttackDamage => attackDamage;
 }

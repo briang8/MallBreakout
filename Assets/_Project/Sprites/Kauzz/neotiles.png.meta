@@ -285,6 +285,28 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Table_Long
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 129
+        width: 94
+        height: 28
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22d299328fef0204ca81be8dd2b10405
+      internalID: -591522477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -300,6 +322,7 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       Sign_ClothStore: -736935254
+      Table_Long: -591522477
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

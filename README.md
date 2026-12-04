@@ -58,5 +58,8 @@ Gameplay objects (Player, Enemies, Interactables) never reference each other dir
 - Environment tiles: [Kauzz Free Tiles](https://kauzz.itch.io/ft1). The license forbids redistributing the raw sprite sheets, so the PNGs are left out of this repo. Their `.meta` files are included, which keeps the slicing and import settings. To open the project, download the pack and copy its PNGs into `Assets/_Project/Sprites/Kauzz/`.
 - Zombies: "[LPC] Zombie" by Benjamin K. Smith, commissioned by castelonia, based on the male LPC base by Stephen Challener (Redshrike) and the thrust and shoot animations by Johannes Sjölund (wulax). Licensed CC-BY-SA 3.0 / GPL 3.0. https://opengameart.org/content/lpc-zombie
 - Player: made with the [Universal LPC Spritesheet Character Generator](https://liberatedpixelcup.github.io/Universal-LPC-Spritesheet-Character-Generator/). Per-layer authors and licenses are in `Assets/_Project/Sprites/LPC_Player/credits_LPC_Player.txt`.
+- Floors: "[LPC] Floors" by bluecarrot16 and others, CC-BY-SA 4.0. https://opengameart.org/content/lpc-floors. Full author list in `Assets/_Project/Sprites/LPC_Tiles/CREDITS-floors.txt`.
+- Walls: "[LPC] Walls" by bluecarrot16 and others, CC-BY-SA 3.0. https://opengameart.org/content/lpc-walls. Full author list in `Assets/_Project/Sprites/LPC_Tiles/CREDITS-walls.txt`.
+- UI: [Neon Circuit Pixel UI (free sample)](https://indietoolsmith.itch.io/neon-circuit-pixel-ui-free-sample) by IndieToolsmith, CC0.
 - itch.io
 - Unity Asset Store

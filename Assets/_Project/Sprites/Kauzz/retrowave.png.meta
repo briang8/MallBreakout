@@ -55,7 +55,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -69,7 +69,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -93,7 +93,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -144,155 +144,331 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: retrowave_0
+      name: Kiosk_Drinks
       rect:
         serializedVersion: 2
-        x: 0
-        y: 320
-        width: 512
-        height: 180
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 390
+        width: 60
+        height: 110
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 566dd448e114d6f50800000000000000
-      internalID: 6876223805389133413
+      spriteID: fb8814642b1fb5444b521e6a099edcf2
+      internalID: -1069840523
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: retrowave_1
+      name: Kiosk_Empty
       rect:
         serializedVersion: 2
-        x: 224
-        y: 460
-        width: 65
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 158
+        y: 390
+        width: 62
+        height: 92
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e119fcb34529407f0800000000000000
-      internalID: -647231555956141794
+      spriteID: e8479dd8587c3f647b86aeb8076d0dc1
+      internalID: -449429552
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: retrowave_2
+      name: Stall_Dark
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 421
+        width: 59
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8799c236d74e64b44b7d7cd06d00d71f
+      internalID: -1468933049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Box_Cardboard_A
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 257
+        width: 32
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 825be01ae53b3b14aa8e73a668dc25ac
+      internalID: -1728695582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Box_Cardboard_B
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 257
+        width: 32
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac553559a442b524bb9e64014f560cee
+      internalID: -460540989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SignBoard_Open
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 193
+        width: 33
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e90bff32c2943234ca1d0287cc1db918
+      internalID: -197277190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SignBoard_Closed
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 193
+        width: 33
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 747855bb8c29ecb4282e7427459d62eb
+      internalID: 202380773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign_Drinks
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 462
+        width: 59
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9120c3f800f6c441a15011c79febbf7
+      internalID: 1906346496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign_Shop
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 356
+        width: 36
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 090bdb46cc5af354c800ea16b362d7a0
+      internalID: 1464102363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign_ComicStore
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 356
+        width: 75
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75dfbccc345f83743b87f2d3b9cdf73a
+      internalID: 1848376804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign_Restaurant
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 328
+        width: 64
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27205dbb236d42f458038ff6cb58c89b
+      internalID: 77978949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeonPanel
       rect:
         serializedVersion: 2
         x: 290
         y: 452
         width: 60
         height: 60
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fed87c7d627b9c250800000000000000
-      internalID: 5965500558885752303
+      spriteID: f01caf696353fe9439dd335788851394
+      internalID: 1299151346
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: retrowave_3
+      name: NeonWindow_Dark
       rect:
         serializedVersion: 2
         x: 0
-        y: 297
-        width: 160
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        y: 362
+        width: 96
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5bd17e360c30e5ae0800000000000000
-      internalID: -1558804296178917963
+      spriteID: 7aba03693ab59bf4a8936c6b71d9fb1d
+      internalID: 1066283869
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: retrowave_4
+      name: NeonWindow_Blue
       rect:
         serializedVersion: 2
         x: 0
-        y: 2
-        width: 512
-        height: 318
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fa4e1b66a4bc6bba0800000000000000
-      internalID: -6073443527051582289
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: retrowave_5
-      rect:
-        serializedVersion: 2
-        x: 298
         y: 296
-        width: 13
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 96
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: daafeb2df87728da0800000000000000
-      internalID: -5944057098575873363
+      spriteID: c68beb8742ea2b340bacd9390ca5f7ab
+      internalID: 1042187240
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: retrowave_6
+      name: BigScreen
       rect:
         serializedVersion: 2
-        x: 319
-        y: 255
-        width: 161
-        height: 66
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 224
+        y: 320
+        width: 288
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c4d853d9d54571ea0800000000000000
-      internalID: -5902156025599521460
+      spriteID: 681d95043faf5cb4ea48faa0cb81e3fd
+      internalID: 1180956151
       vertices: []
       indices: 
       edges: []
@@ -301,7 +477,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 8b47db922b27da748b8949aa89c9d5f7
     internalID: 0
     vertices: []
     indices: 
@@ -311,13 +487,21 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      retrowave_0: 6876223805389133413
-      retrowave_1: -647231555956141794
-      retrowave_2: 5965500558885752303
-      retrowave_3: -1558804296178917963
-      retrowave_4: -6073443527051582289
-      retrowave_5: -5944057098575873363
-      retrowave_6: -5902156025599521460
+      BigScreen: 1180956151
+      Box_Cardboard_A: -1728695582
+      Box_Cardboard_B: -460540989
+      Kiosk_Drinks: -1069840523
+      Kiosk_Empty: -449429552
+      NeonPanel: 1299151346
+      NeonWindow_Blue: 1042187240
+      NeonWindow_Dark: 1066283869
+      SignBoard_Closed: 202380773
+      SignBoard_Open: -197277190
+      Sign_ComicStore: 1848376804
+      Sign_Drinks: 1906346496
+      Sign_Restaurant: 77978949
+      Sign_Shop: 1464102363
+      Stall_Dark: -1468933049
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

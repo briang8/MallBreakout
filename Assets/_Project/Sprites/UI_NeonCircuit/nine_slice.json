@@ -1,0 +1,175 @@
+{
+ "panel_plain": {
+  "group": "panels",
+  "w": 32,
+  "h": 32,
+  "nine_slice": {
+   "left": 8,
+   "top": 8,
+   "right": 8,
+   "bottom": 8,
+   "stretch": "both"
+  }
+ },
+ "panel_hud": {
+  "group": "panels",
+  "w": 48,
+  "h": 48,
+  "nine_slice": {
+   "left": 16,
+   "top": 16,
+   "right": 16,
+   "bottom": 16,
+   "stretch": "both"
+  }
+ },
+ "panel_inset": {
+  "group": "panels",
+  "w": 32,
+  "h": 32,
+  "nine_slice": {
+   "left": 4,
+   "top": 4,
+   "right": 4,
+   "bottom": 4,
+   "stretch": "both"
+  }
+ },
+ "panel_dark": {
+  "group": "panels",
+  "w": 32,
+  "h": 32,
+  "nine_slice": {
+   "left": 8,
+   "top": 8,
+   "right": 8,
+   "bottom": 8,
+   "stretch": "both"
+  }
+ },
+ "tooltip": {
+  "group": "panels",
+  "w": 24,
+  "h": 24,
+  "nine_slice": {
+   "left": 5,
+   "top": 5,
+   "right": 5,
+   "bottom": 5,
+   "stretch": "both"
+  }
+ },
+ "dialog_box": {
+  "group": "panels",
+  "w": 48,
+  "h": 32,
+  "nine_slice": {
+   "left": 8,
+   "top": 8,
+   "right": 8,
+   "bottom": 8,
+   "stretch": "both"
+  }
+ },
+ "dialog_pointer": {
+  "group": "panels",
+  "w": 9,
+  "h": 5
+ },
+ "button_normal": {
+  "group": "buttons",
+  "w": 32,
+  "h": 16,
+  "nine_slice": {
+   "left": 5,
+   "top": 5,
+   "right": 5,
+   "bottom": 6,
+   "stretch": "both"
+  }
+ },
+ "button_square_normal": {
+  "group": "buttons",
+  "w": 16,
+  "h": 16,
+  "nine_slice": {
+   "left": 5,
+   "top": 5,
+   "right": 5,
+   "bottom": 6,
+   "stretch": "both"
+  }
+ },
+ "button_hover": {
+  "group": "buttons",
+  "w": 32,
+  "h": 16,
+  "nine_slice": {
+   "left": 5,
+   "top": 5,
+   "right": 5,
+   "bottom": 6,
+   "stretch": "both"
+  }
+ },
+ "button_square_hover": {
+  "group": "buttons",
+  "w": 16,
+  "h": 16,
+  "nine_slice": {
+   "left": 5,
+   "top": 5,
+   "right": 5,
+   "bottom": 6,
+   "stretch": "both"
+  }
+ },
+ "button_pressed": {
+  "group": "buttons",
+  "w": 32,
+  "h": 16,
+  "nine_slice": {
+   "left": 5,
+   "top": 5,
+   "right": 5,
+   "bottom": 6,
+   "stretch": "both"
+  }
+ },
+ "button_square_pressed": {
+  "group": "buttons",
+  "w": 16,
+  "h": 16,
+  "nine_slice": {
+   "left": 5,
+   "top": 5,
+   "right": 5,
+   "bottom": 6,
+   "stretch": "both"
+  }
+ },
+ "button_disabled": {
+  "group": "buttons",
+  "w": 32,
+  "h": 16,
+  "nine_slice": {
+   "left": 5,
+   "top": 5,
+   "right": 5,
+   "bottom": 6,
+   "stretch": "both"
+  }
+ },
+ "button_square_disabled": {
+  "group": "buttons",
+  "w": 16,
+  "h": 16,
+  "nine_slice": {
+   "left": 5,
+   "top": 5,
+   "right": 5,
+   "bottom": 6,
+   "stretch": "both"
+  }
+ }
+}

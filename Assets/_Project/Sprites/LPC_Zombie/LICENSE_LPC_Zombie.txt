@@ -1,0 +1,6 @@
+[LPC] Zombie by Benjamin K. Smith, commissioned by castelonia.
+Based on the male LPC base by Stephen Challener (Redshrike) and the thrust
+and shoot animations by Johannes Sjolund (wulax).
+Source: https://opengameart.org/content/lpc-zombie
+License: CC-BY-SA 3.0 or GPL 3.0 (dual licensed). Attribution required in the game's Credits screen.
+Files: Zombie_0.png (base); Bleeding_Eye, Bloody_Arm, Bloody_Mouth, Brain, Ribs (overlays, layered on the base).

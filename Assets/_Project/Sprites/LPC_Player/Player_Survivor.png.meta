@@ -1,0 +1,2897 @@
+fileFormatVersion: 2
+guid: 454e8765c93cb794a9bdb2bc31dd24dd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4718565682741979405
+    second: Player_Survivor_0
+  - first:
+      213: -6979121611458142208
+    second: Player_Survivor_1
+  - first:
+      213: 306994070734338976
+    second: Player_Survivor_2
+  - first:
+      213: 6381709776400934232
+    second: Player_Survivor_3
+  - first:
+      213: 1063738148775367029
+    second: Player_Survivor_4
+  - first:
+      213: 8605348786364978942
+    second: Player_Survivor_5
+  - first:
+      213: -293828520707763388
+    second: Player_Survivor_6
+  - first:
+      213: -272270781838715065
+    second: Player_Survivor_7
+  - first:
+      213: -4397808461597334007
+    second: Player_Survivor_8
+  - first:
+      213: -794055694619198768
+    second: Player_Survivor_9
+  - first:
+      213: 61433085835346842
+    second: Player_Survivor_10
+  - first:
+      213: 3568332588662727572
+    second: Player_Survivor_11
+  - first:
+      213: 4829086073766440917
+    second: Player_Survivor_12
+  - first:
+      213: -4416318786407824334
+    second: Player_Survivor_13
+  - first:
+      213: -7812126209718304742
+    second: Player_Survivor_14
+  - first:
+      213: 3995495501946531821
+    second: Player_Survivor_15
+  - first:
+      213: -8096784183620441304
+    second: Player_Survivor_16
+  - first:
+      213: -3805504485563976208
+    second: Player_Survivor_17
+  - first:
+      213: -4718357440079986
+    second: Player_Survivor_18
+  - first:
+      213: -5368618919134091768
+    second: Player_Survivor_19
+  - first:
+      213: -4012045125958801707
+    second: Player_Survivor_20
+  - first:
+      213: 6582907540702391132
+    second: Player_Survivor_21
+  - first:
+      213: -7364195747692775480
+    second: Player_Survivor_22
+  - first:
+      213: -6087045390529889360
+    second: Player_Survivor_23
+  - first:
+      213: 8865387110542404314
+    second: Player_Survivor_24
+  - first:
+      213: -3369433670700861867
+    second: Player_Survivor_25
+  - first:
+      213: 2472477886872575922
+    second: Player_Survivor_26
+  - first:
+      213: 3756641809800745324
+    second: Player_Survivor_27
+  - first:
+      213: -691698413025894748
+    second: Player_Survivor_28
+  - first:
+      213: 1229516054003621344
+    second: Player_Survivor_29
+  - first:
+      213: 3168153818324678682
+    second: Player_Survivor_30
+  - first:
+      213: -25416304738862604
+    second: Player_Survivor_31
+  - first:
+      213: -8549581746311699327
+    second: Player_Survivor_32
+  - first:
+      213: -6337819050794184484
+    second: Player_Survivor_33
+  - first:
+      213: -8114024560129385734
+    second: Player_Survivor_34
+  - first:
+      213: 9061453694955946076
+    second: Player_Survivor_35
+  - first:
+      213: 7414290026394311537
+    second: Player_Survivor_36
+  - first:
+      213: 7741618372212667830
+    second: Player_Survivor_37
+  - first:
+      213: -3133276945898269530
+    second: Player_Survivor_38
+  - first:
+      213: -2894671618044302579
+    second: Player_Survivor_39
+  - first:
+      213: -6624465674366803242
+    second: Player_Survivor_40
+  - first:
+      213: -2347641604245145288
+    second: Player_Survivor_41
+  - first:
+      213: 8835547740235292504
+    second: Player_Survivor_42
+  - first:
+      213: -841332962310823285
+    second: Player_Survivor_43
+  - first:
+      213: 8385913282579039242
+    second: Player_Survivor_44
+  - first:
+      213: 5956328631223149631
+    second: Player_Survivor_45
+  - first:
+      213: -2985427947427006069
+    second: Player_Survivor_46
+  - first:
+      213: 7609202429756784112
+    second: Player_Survivor_47
+  - first:
+      213: -372143475376744728
+    second: Player_Survivor_48
+  - first:
+      213: -3836432762082218334
+    second: Player_Survivor_49
+  - first:
+      213: 1653124300498347732
+    second: Player_Survivor_50
+  - first:
+      213: 2144996940748967525
+    second: Player_Survivor_51
+  - first:
+      213: -3141883109590080608
+    second: Player_Survivor_52
+  - first:
+      213: -7845161246394997774
+    second: Player_Survivor_53
+  - first:
+      213: 7878955355871771201
+    second: Player_Survivor_54
+  - first:
+      213: -7465557196993769286
+    second: Player_Survivor_55
+  - first:
+      213: -2989591731046597338
+    second: Player_Survivor_56
+  - first:
+      213: -896580696561812670
+    second: Player_Survivor_57
+  - first:
+      213: 2585195893425594755
+    second: Player_Survivor_58
+  - first:
+      213: 7490770691354945203
+    second: Player_Survivor_59
+  - first:
+      213: 997896221503914444
+    second: Player_Survivor_60
+  - first:
+      213: -7645916678284658446
+    second: Player_Survivor_61
+  - first:
+      213: -9078656441562778849
+    second: Player_Survivor_62
+  - first:
+      213: 6185284645770334115
+    second: Player_Survivor_63
+  - first:
+      213: 7384579784080803451
+    second: Player_Survivor_64
+  - first:
+      213: -7129857031931270803
+    second: Player_Survivor_65
+  - first:
+      213: -6213537276350161500
+    second: Player_Survivor_66
+  - first:
+      213: 8615553417345512939
+    second: Player_Survivor_67
+  - first:
+      213: -3926789770274729075
+    second: Player_Survivor_68
+  - first:
+      213: 7988924075461505379
+    second: Player_Survivor_69
+  - first:
+      213: -3137415082705026957
+    second: Player_Survivor_70
+  - first:
+      213: 4291085700227281532
+    second: Player_Survivor_71
+  - first:
+      213: -255583540104817049
+    second: Player_Survivor_72
+  - first:
+      213: 8951361219684134538
+    second: Player_Survivor_73
+  - first:
+      213: -4035360463549760527
+    second: Player_Survivor_74
+  - first:
+      213: -9191960356400057431
+    second: Player_Survivor_75
+  - first:
+      213: 8119568861108967073
+    second: Player_Survivor_76
+  - first:
+      213: -1359566656760952601
+    second: Player_Survivor_77
+  - first:
+      213: 8686539139870777475
+    second: Player_Survivor_78
+  - first:
+      213: -3545177291637325785
+    second: Player_Survivor_79
+  - first:
+      213: -4876163532825191212
+    second: Player_Survivor_80
+  - first:
+      213: 7696005153165491835
+    second: Player_Survivor_81
+  - first:
+      213: -6575744639003469990
+    second: Player_Survivor_82
+  - first:
+      213: 5876302316596243100
+    second: Player_Survivor_83
+  - first:
+      213: 161434783459237488
+    second: Player_Survivor_84
+  - first:
+      213: -3414769757234097832
+    second: Player_Survivor_85
+  - first:
+      213: -830961181867226988
+    second: Player_Survivor_86
+  - first:
+      213: 4571097742056442763
+    second: Player_Survivor_87
+  - first:
+      213: 877327423086428091
+    second: Player_Survivor_88
+  - first:
+      213: 5100316989552517535
+    second: Player_Survivor_89
+  - first:
+      213: -8309528598601687826
+    second: Player_Survivor_90
+  - first:
+      213: 8099266444236811039
+    second: Player_Survivor_91
+  - first:
+      213: 1754816527361046024
+    second: Player_Survivor_92
+  - first:
+      213: 3365816015565248027
+    second: Player_Survivor_93
+  - first:
+      213: -5461308771481983079
+    second: Player_Survivor_94
+  - first:
+      213: -155879558110246698
+    second: Player_Survivor_95
+  - first:
+      213: 5471757682448500597
+    second: Player_Survivor_96
+  - first:
+      213: 5769050604271113911
+    second: Player_Survivor_97
+  - first:
+      213: -139148979828836547
+    second: Player_Survivor_98
+  - first:
+      213: 6961785557351591180
+    second: Player_Survivor_99
+  - first:
+      213: -6599071723725649524
+    second: Player_Survivor_100
+  - first:
+      213: -3719677194833372841
+    second: Player_Survivor_101
+  - first:
+      213: -2089384342545086254
+    second: Player_Survivor_102
+  - first:
+      213: -5400500240751813358
+    second: Player_Survivor_103
+  - first:
+      213: 2371085792938236268
+    second: Player_Survivor_104
+  - first:
+      213: -355217751044874248
+    second: Player_Survivor_105
+  - first:
+      213: -4233126955069028040
+    second: Player_Survivor_106
+  - first:
+      213: 3862507626453340630
+    second: Player_Survivor_107
+  - first:
+      213: -3212444000148147334
+    second: Player_Survivor_108
+  - first:
+      213: -6275352177896829026
+    second: Player_Survivor_109
+  - first:
+      213: -4993159028646894610
+    second: Player_Survivor_110
+  - first:
+      213: -7875422048593713914
+    second: Player_Survivor_111
+  - first:
+      213: 3975209538465392196
+    second: Player_Survivor_112
+  - first:
+      213: 1682049325653736848
+    second: Player_Survivor_113
+  - first:
+      213: -6840820678273044073
+    second: Player_Survivor_114
+  - first:
+      213: -6168498257098005091
+    second: Player_Survivor_115
+  - first:
+      213: -1243585737813437821
+    second: Player_Survivor_116
+  - first:
+      213: -7247158284367564552
+    second: Player_Survivor_117
+  - first:
+      213: -2895961936441181321
+    second: Player_Survivor_118
+  - first:
+      213: 2636854522586301060
+    second: Player_Survivor_119
+  - first:
+      213: 8732038362124501363
+    second: Player_Survivor_120
+  - first:
+      213: 73676438103186353
+    second: Player_Survivor_121
+  - first:
+      213: -6576308535783129343
+    second: Player_Survivor_122
+  - first:
+      213: -1445373662342600624
+    second: Player_Survivor_123
+  - first:
+      213: 1100308199920623373
+    second: Player_Survivor_124
+  - first:
+      213: 3451571367449497139
+    second: Player_Survivor_125
+  - first:
+      213: -4268924752312313794
+    second: Player_Survivor_126
+  - first:
+      213: 35722750027332637
+    second: Player_Survivor_127
+  - first:
+      213: -5783173266177425812
+    second: Player_Survivor_128
+  - first:
+      213: -5992561470177417427
+    second: Player_Survivor_129
+  - first:
+      213: 814165914380418589
+    second: Player_Survivor_130
+  - first:
+      213: -4124027738275960058
+    second: Player_Survivor_131
+  - first:
+      213: -5960121910013000753
+    second: Player_Survivor_132
+  - first:
+      213: -7891934663120962783
+    second: Player_Survivor_133
+  - first:
+      213: -3173764042628917564
+    second: Player_Survivor_134
+  - first:
+      213: -5440583965508465762
+    second: Player_Survivor_135
+  - first:
+      213: 3067168490990600789
+    second: Player_Survivor_136
+  - first:
+      213: -7635471442054513228
+    second: Player_Survivor_137
+  - first:
+      213: 6980392538176363664
+    second: Player_Survivor_138
+  - first:
+      213: -6030160748413142327
+    second: Player_Survivor_139
+  - first:
+      213: -4928800491085860022
+    second: Player_Survivor_140
+  - first:
+      213: 2621874525399801913
+    second: Player_Survivor_141
+  - first:
+      213: -7630105247241176642
+    second: Player_Survivor_142
+  - first:
+      213: 3660432635401844724
+    second: Player_Survivor_143
+  - first:
+      213: -347142144448021878
+    second: Player_Survivor_144
+  - first:
+      213: 2833468655184763021
+    second: Player_Survivor_145
+  - first:
+      213: -4583667976915611594
+    second: Player_Survivor_146
+  - first:
+      213: 1541689455068537546
+    second: Player_Survivor_147
+  - first:
+      213: 36697213674867873
+    second: Player_Survivor_148
+  - first:
+      213: -8721828531124854443
+    second: Player_Survivor_149
+  - first:
+      213: 2557277257973804766
+    second: Player_Survivor_150
+  - first:
+      213: -5686624148561247386
+    second: Player_Survivor_151
+  - first:
+      213: -6136470787111290694
+    second: Player_Survivor_152
+  - first:
+      213: -9078370829694581696
+    second: Player_Survivor_153
+  - first:
+      213: -7704383898634261264
+    second: Player_Survivor_154
+  - first:
+      213: 3930548984613803450
+    second: Player_Survivor_155
+  - first:
+      213: 6633936198749226703
+    second: Player_Survivor_156
+  - first:
+      213: 6905302938841602035
+    second: Player_Survivor_157
+  - first:
+      213: 7811636936714601387
+    second: Player_Survivor_158
+  - first:
+      213: 2183095034697385429
+    second: Player_Survivor_159
+  - first:
+      213: -1227766863290423346
+    second: Player_Survivor_160
+  - first:
+      213: -9097704369929507201
+    second: Player_Survivor_161
+  - first:
+      213: 745641776834763308
+    second: Player_Survivor_162
+  - first:
+      213: 6333782088174292015
+    second: Player_Survivor_163
+  - first:
+      213: 489423350156978758
+    second: Player_Survivor_164
+  - first:
+      213: -6489344441843619134
+    second: Player_Survivor_165
+  - first:
+      213: -974534364989878462
+    second: Player_Survivor_166
+  - first:
+      213: 5235627834669023544
+    second: Player_Survivor_167
+  - first:
+      213: -467045518635540810
+    second: Player_Survivor_168
+  - first:
+      213: 7316862567968950664
+    second: Player_Survivor_169
+  - first:
+      213: 5456769507135368799
+    second: Player_Survivor_170
+  - first:
+      213: -4231418199675174705
+    second: Player_Survivor_171
+  - first:
+      213: -646733139564753753
+    second: Player_Survivor_172
+  - first:
+      213: -8907177716900252784
+    second: Player_Survivor_173
+  - first:
+      213: -1750938948659150881
+    second: Player_Survivor_174
+  - first:
+      213: -3485929483421976587
+    second: Player_Survivor_175
+  - first:
+      213: 884201126561662551
+    second: Player_Survivor_176
+  - first:
+      213: 4063421093969682125
+    second: Player_Survivor_177
+  - first:
+      213: -3827625611920826376
+    second: Player_Survivor_178
+  - first:
+      213: 2838908898343244486
+    second: Player_Survivor_179
+  - first:
+      213: -3546639020443067767
+    second: Player_Survivor_180
+  - first:
+      213: 8084577960123825676
+    second: Player_Survivor_181
+  - first:
+      213: -7346901924727480109
+    second: Player_Survivor_182
+  - first:
+      213: -8585507886068370548
+    second: Player_Survivor_183
+  - first:
+      213: 2679500738884959839
+    second: Player_Survivor_184
+  - first:
+      213: 5652948351751457489
+    second: Player_Survivor_185
+  - first:
+      213: -1700576281017826673
+    second: Player_Survivor_186
+  - first:
+      213: -7476383144907935515
+    second: Player_Survivor_187
+  - first:
+      213: 7029404686027954480
+    second: Player_Survivor_188
+  - first:
+      213: 3584904106120976065
+    second: Player_Survivor_189
+  - first:
+      213: 3251793672438406239
+    second: Player_Survivor_190
+  - first:
+      213: 4361761133445048706
+    second: Player_Survivor_191
+  - first:
+      213: 2212584429448459284
+    second: Player_Survivor_192
+  - first:
+      213: 5022671447832402656
+    second: Player_Survivor_193
+  - first:
+      213: 4141183886233490985
+    second: Player_Survivor_194
+  - first:
+      213: 549718397194730797
+    second: Player_Survivor_195
+  - first:
+      213: -6873825527778602415
+    second: Player_Survivor_196
+  - first:
+      213: 3649112929077729522
+    second: Player_Survivor_197
+  - first:
+      213: 4082640195029814614
+    second: Player_Survivor_198
+  - first:
+      213: -7366856020021741584
+    second: Player_Survivor_199
+  - first:
+      213: -6654234329473810257
+    second: Player_Survivor_200
+  - first:
+      213: 2666900463146814887
+    second: Player_Survivor_201
+  - first:
+      213: 2030485513258226221
+    second: Player_Survivor_202
+  - first:
+      213: 7671886714513522208
+    second: Player_Survivor_203
+  - first:
+      213: -6635529915925872382
+    second: Player_Survivor_204
+  - first:
+      213: 5191787218936435671
+    second: Player_Survivor_205
+  - first:
+      213: 831156935318014294
+    second: Player_Survivor_206
+  - first:
+      213: 4233111421653839371
+    second: Player_Survivor_207
+  - first:
+      213: 6505325930241664391
+    second: Player_Survivor_208
+  - first:
+      213: -8811262637902448323
+    second: Player_Survivor_209
+  - first:
+      213: 4434921203488058160
+    second: Player_Survivor_210
+  - first:
+      213: 5917857698733007333
+    second: Player_Survivor_211
+  - first:
+      213: 9087508008250671972
+    second: Player_Survivor_212
+  - first:
+      213: 848613936510053826
+    second: Player_Survivor_213
+  - first:
+      213: 2012547372464246905
+    second: Player_Survivor_214
+  - first:
+      213: -816734150599864049
+    second: Player_Survivor_215
+  - first:
+      213: -803698695651328795
+    second: Player_Survivor_216
+  - first:
+      213: -3102505004411111226
+    second: Player_Survivor_217
+  - first:
+      213: 2352434739158998533
+    second: Player_Survivor_218
+  - first:
+      213: 5770300643778923510
+    second: Player_Survivor_219
+  - first:
+      213: 3132387262729818755
+    second: Player_Survivor_220
+  - first:
+      213: 1728559427492766267
+    second: Player_Survivor_221
+  - first:
+      213: 139162452798189112
+    second: Player_Survivor_222
+  - first:
+      213: -2469876469656455890
+    second: Player_Survivor_223
+  - first:
+      213: -4796881797967301110
+    second: Player_Survivor_224
+  - first:
+      213: 5248082470994397387
+    second: Player_Survivor_225
+  - first:
+      213: 8633492830463894185
+    second: Player_Survivor_226
+  - first:
+      213: -4543927782460345122
+    second: Player_Survivor_227
+  - first:
+      213: 2253675529383222361
+    second: Player_Survivor_228
+  - first:
+      213: 2919629958749612949
+    second: Player_Survivor_229
+  - first:
+      213: -5751361216060213471
+    second: Player_Survivor_230
+  - first:
+      213: -6491025144755703812
+    second: Player_Survivor_231
+  - first:
+      213: -8560731502324578562
+    second: Player_Survivor_232
+  - first:
+      213: 6289544467194580251
+    second: Player_Survivor_233
+  - first:
+      213: 8360902203974142293
+    second: Player_Survivor_234
+  - first:
+      213: 3893262552709062245
+    second: Player_Survivor_235
+  - first:
+      213: -684013249761298424
+    second: Player_Survivor_236
+  - first:
+      213: 5857888349247749141
+    second: Player_Survivor_237
+  - first:
+      213: 7464493123288311079
+    second: Player_Survivor_238
+  - first:
+      213: 2912805466666400674
+    second: Player_Survivor_239
+  - first:
+      213: 3702360031727659552
+    second: Player_Survivor_240
+  - first:
+      213: 6022274796581257988
+    second: Player_Survivor_241
+  - first:
+      213: -8315176739240234105
+    second: Player_Survivor_242
+  - first:
+      213: -3340707680646018385
+    second: Player_Survivor_243
+  - first:
+      213: 5457740101799156368
+    second: Player_Survivor_244
+  - first:
+      213: -7500802704473544773
+    second: Player_Survivor_245
+  - first:
+      213: -2716094185496112210
+    second: Player_Survivor_246
+  - first:
+      213: 1934292826124520297
+    second: Player_Survivor_247
+  - first:
+      213: 3549329036441624022
+    second: Player_Survivor_248
+  - first:
+      213: -2749923894077581910
+    second: Player_Survivor_249
+  - first:
+      213: -4787357299195917771
+    second: Player_Survivor_250
+  - first:
+      213: -1399081813124134940
+    second: Player_Survivor_251
+  - first:
+      213: 893291576525261629
+    second: Player_Survivor_252
+  - first:
+      213: 4197302500942387135
+    second: Player_Survivor_253
+  - first:
+      213: 466505412218005317
+    second: Player_Survivor_254
+  - first:
+      213: -4360719822704191220
+    second: Player_Survivor_255
+  - first:
+      213: -8784279045788355324
+    second: Player_Survivor_256
+  - first:
+      213: -933761486557751411
+    second: Player_Survivor_257
+  - first:
+      213: -8778051979492840098
+    second: Player_Survivor_258
+  - first:
+      213: 1288105244775354071
+    second: Player_Survivor_259
+  - first:
+      213: -1420495044143389020
+    second: Player_Survivor_260
+  - first:
+      213: 5149868427572018640
+    second: Player_Survivor_261
+  - first:
+      213: -2459421392447971600
+    second: Player_Survivor_262
+  - first:
+      213: 6559831275082446163
+    second: Player_Survivor_263
+  - first:
+      213: -206169674274684135
+    second: Player_Survivor_264
+  - first:
+      213: 1296033424385736742
+    second: Player_Survivor_265
+  - first:
+      213: -1541217640845797085
+    second: Player_Survivor_266
+  - first:
+      213: 2728411641967904538
+    second: Player_Survivor_267
+  - first:
+      213: -1267745248909107599
+    second: Player_Survivor_268
+  - first:
+      213: -6184257374128767524
+    second: Player_Survivor_269
+  - first:
+      213: -4613274133162789339
+    second: Player_Survivor_270
+  - first:
+      213: 7201792886288280676
+    second: Player_Survivor_271
+  - first:
+      213: 4251608177616643285
+    second: Player_Survivor_272
+  - first:
+      213: 5389136020787764817
+    second: Player_Survivor_273
+  - first:
+      213: -1216635984186825774
+    second: Player_Survivor_274
+  - first:
+      213: -3458061348571794419
+    second: Player_Survivor_275
+  - first:
+      213: 3870267786265178309
+    second: Player_Survivor_276
+  - first:
+      213: -4967284379975458457
+    second: Player_Survivor_277
+  - first:
+      213: -3397739724027316794
+    second: Player_Survivor_278
+  - first:
+      213: -4143916178449457122
+    second: Player_Survivor_279
+  - first:
+      213: 2665320142034287168
+    second: Player_Survivor_280
+  - first:
+      213: 8553927060203217000
+    second: Player_Survivor_281
+  - first:
+      213: -2988364828933926620
+    second: Player_Survivor_282
+  - first:
+      213: 7101795088032792004
+    second: Player_Survivor_283
+  - first:
+      213: 831875741551849696
+    second: Player_Survivor_284
+  - first:
+      213: 4661323220492170597
+    second: Player_Survivor_285
+  - first:
+      213: 2254792711122976737
+    second: Player_Survivor_286
+  - first:
+      213: 8841588599098667595
+    second: Player_Survivor_287
+  - first:
+      213: -2264434864175142860
+    second: Player_Survivor_288
+  - first:
+      213: -1807380715576568564
+    second: Player_Survivor_289
+  - first:
+      213: 6916608077847237096
+    second: Player_Survivor_290
+  - first:
+      213: 3145649972621320834
+    second: Player_Survivor_291
+  - first:
+      213: 5273655700303677104
+    second: Player_Survivor_292
+  - first:
+      213: -378032933770619537
+    second: Player_Survivor_293
+  - first:
+      213: 8214786576712967646
+    second: Player_Survivor_294
+  - first:
+      213: -1900508899450783019
+    second: Player_Survivor_295
+  - first:
+      213: 7418937467600025625
+    second: Player_Survivor_296
+  - first:
+      213: 3695922515053709398
+    second: Player_Survivor_297
+  - first:
+      213: -4062773587006674932
+    second: Player_Survivor_298
+  - first:
+      213: 6968347140360713540
+    second: Player_Survivor_299
+  - first:
+      213: -4851403369445347809
+    second: Player_Survivor_300
+  - first:
+      213: 341837122534144400
+    second: Player_Survivor_301
+  - first:
+      213: -9134406171515338376
+    second: Player_Survivor_302
+  - first:
+      213: 1763996881389878931
+    second: Player_Survivor_303
+  - first:
+      213: -3094262061108379961
+    second: Player_Survivor_304
+  - first:
+      213: 539148943540176745
+    second: Player_Survivor_305
+  - first:
+      213: 3881126236381048932
+    second: Player_Survivor_306
+  - first:
+      213: -8561598307302341346
+    second: Player_Survivor_307
+  - first:
+      213: -1406034645119230537
+    second: Player_Survivor_308
+  - first:
+      213: 7682437195018307062
+    second: Player_Survivor_309
+  - first:
+      213: 5722451209266757135
+    second: Player_Survivor_310
+  - first:
+      213: -730632474714945279
+    second: Player_Survivor_311
+  - first:
+      213: -932490439911218062
+    second: Player_Survivor_312
+  - first:
+      213: -9029198477856982292
+    second: Player_Survivor_313
+  - first:
+      213: 6506682392462050220
+    second: Player_Survivor_314
+  - first:
+      213: -5223537062992310886
+    second: Player_Survivor_315
+  - first:
+      213: 1631256633976584906
+    second: Player_Survivor_316
+  - first:
+      213: -3488742362011956300
+    second: Player_Survivor_317
+  - first:
+      213: 5485413842321023831
+    second: Player_Survivor_318
+  - first:
+      213: -8634947197969966758
+    second: Player_Survivor_319
+  - first:
+      213: 964496411263227230
+    second: Player_Survivor_320
+  - first:
+      213: -5325471180509545477
+    second: Player_Survivor_321
+  - first:
+      213: 5842947045669076144
+    second: Player_Survivor_322
+  - first:
+      213: 119416069818754182
+    second: Player_Survivor_323
+  - first:
+      213: 8897985666602065170
+    second: Player_Survivor_324
+  - first:
+      213: 6071941031216411887
+    second: Player_Survivor_325
+  - first:
+      213: 2338647806350895675
+    second: Player_Survivor_326
+  - first:
+      213: 5012913753112012709
+    second: Player_Survivor_327
+  - first:
+      213: 468576925629499900
+    second: Player_Survivor_328
+  - first:
+      213: 6344920409023274298
+    second: Player_Survivor_329
+  - first:
+      213: 506450898276617953
+    second: Player_Survivor_330
+  - first:
+      213: -8816785407930396401
+    second: Player_Survivor_331
+  - first:
+      213: 7168456019633363931
+    second: Player_Survivor_332
+  - first:
+      213: -8012128826000181881
+    second: Player_Survivor_333
+  - first:
+      213: 1002406537821466394
+    second: Player_Survivor_334
+  - first:
+      213: 1791759630996430439
+    second: Player_Survivor_335
+  - first:
+      213: -9168693814086137820
+    second: Player_Survivor_336
+  - first:
+      213: 8356013948136445542
+    second: Player_Survivor_337
+  - first:
+      213: -1182201775536973120
+    second: Player_Survivor_338
+  - first:
+      213: -1993648582034195782
+    second: Player_Survivor_339
+  - first:
+      213: -4071406907345478486
+    second: Player_Survivor_340
+  - first:
+      213: -3523303106313682335
+    second: Player_Survivor_341
+  - first:
+      213: -927974134104715408
+    second: Player_Survivor_342
+  - first:
+      213: -8179348732336841532
+    second: Player_Survivor_343
+  - first:
+      213: -8721195526365772148
+    second: Player_Survivor_344
+  - first:
+      213: -667249864707336033
+    second: Player_Survivor_345
+  - first:
+      213: 1402060758222439569
+    second: Player_Survivor_346
+  - first:
+      213: 981187910065353792
+    second: Player_Survivor_347
+  - first:
+      213: -8420318969459183801
+    second: Player_Survivor_348
+  - first:
+      213: -6587481269125414004
+    second: Player_Survivor_349
+  - first:
+      213: 105226516965141614
+    second: Player_Survivor_350
+  - first:
+      213: -2408271111124044624
+    second: Player_Survivor_351
+  - first:
+      213: -655606470451076829
+    second: Player_Survivor_352
+  - first:
+      213: 8312218582347067044
+    second: Player_Survivor_353
+  - first:
+      213: 5361960199786486096
+    second: Player_Survivor_354
+  - first:
+      213: 5578726827810987106
+    second: Player_Survivor_355
+  - first:
+      213: -9074949064800791046
+    second: Player_Survivor_356
+  - first:
+      213: -5948907715105768448
+    second: Player_Survivor_357
+  - first:
+      213: 1195374506947554073
+    second: Player_Survivor_358
+  - first:
+      213: -1378968977545057883
+    second: Player_Survivor_359
+  - first:
+      213: 4918047464291229658
+    second: Player_Survivor_360
+  - first:
+      213: 5499961106254262
+    second: Player_Survivor_361
+  - first:
+      213: -243308858361978394
+    second: Player_Survivor_362
+  - first:
+      213: -8767341628089479002
+    second: Player_Survivor_363
+  - first:
+      213: 5188408416196368382
+    second: Player_Survivor_364
+  - first:
+      213: 5906531810916606591
+    second: Player_Survivor_365
+  - first:
+      213: -2276267117172591053
+    second: Player_Survivor_366
+  - first:
+      213: -956954577607850584
+    second: Player_Survivor_367
+  - first:
+      213: -6678843109406435830
+    second: Player_Survivor_368
+  - first:
+      213: 7564110418132340250
+    second: Player_Survivor_369
+  - first:
+      213: 6364296800075702339
+    second: Player_Survivor_370
+  - first:
+      213: -6191539627514375935
+    second: Player_Survivor_371
+  - first:
+      213: -3326185430403539888
+    second: Player_Survivor_372
+  - first:
+      213: -5766960509643964784
+    second: Player_Survivor_373
+  - first:
+      213: 5933284798710774563
+    second: Player_Survivor_374
+  - first:
+      213: -6772850665916653851
+    second: Player_Survivor_375
+  - first:
+      213: 7461651274623451341
+    second: Player_Survivor_376
+  - first:
+      213: -9016395695591548410
+    second: Player_Survivor_377
+  - first:
+      213: -6379238891714039119
+    second: Player_Survivor_378
+  - first:
+      213: 8016059296866613427
+    second: Player_Survivor_379
+  - first:
+      213: -4590422414358365891
+    second: Player_Survivor_380
+  - first:
+      213: -6197251121403441878
+    second: Player_Survivor_381
+  - first:
+      213: -7885335387358717430
+    second: Player_Survivor_382
+  - first:
+      213: 2691230028249333643
+    second: Player_Survivor_383
+  - first:
+      213: -1765928361249788729
+    second: Player_Survivor_384
+  - first:
+      213: 3714042764562816233
+    second: Player_Survivor_385
+  - first:
+      213: -1638818825825295724
+    second: Player_Survivor_386
+  - first:
+      213: -3325032689638443539
+    second: Player_Survivor_387
+  - first:
+      213: -242500291738601577
+    second: Player_Survivor_388
+  - first:
+      213: 3108927620385034139
+    second: Player_Survivor_389
+  - first:
+      213: -7728299158582380343
+    second: Player_Survivor_390
+  - first:
+      213: 5742241862188755307
+    second: Player_Survivor_391
+  - first:
+      213: -2004049907655935398
+    second: Player_Survivor_392
+  - first:
+      213: -4007442626829951561
+    second: Player_Survivor_393
+  - first:
+      213: 868566074198679063
+    second: Player_Survivor_394
+  - first:
+      213: 7232601510582511067
+    second: Player_Survivor_395
+  - first:
+      213: 4672054267153732413
+    second: Player_Survivor_396
+  - first:
+      213: 513716293688841864
+    second: Player_Survivor_397
+  - first:
+      213: -5615851669048462938
+    second: Player_Survivor_398
+  - first:
+      213: -1455394258336712772
+    second: Player_Survivor_399
+  - first:
+      213: -484538104091857740
+    second: Player_Survivor_400
+  - first:
+      213: 5576247220177390234
+    second: Player_Survivor_401
+  - first:
+      213: 3685313571821067425
+    second: Player_Survivor_402
+  - first:
+      213: -3160456329560622405
+    second: Player_Survivor_403
+  - first:
+      213: -8356120014096042468
+    second: Player_Survivor_404
+  - first:
+      213: 4124510558266654549
+    second: Player_Survivor_405
+  - first:
+      213: 5164208144247594674
+    second: Player_Survivor_406
+  - first:
+      213: 6192633283419555163
+    second: Player_Survivor_407
+  - first:
+      213: -4648542369207375384
+    second: Player_Survivor_408
+  - first:
+      213: 3800292178885377394
+    second: Player_Survivor_409
+  - first:
+      213: -4694148697853194795
+    second: Player_Survivor_410
+  - first:
+      213: -7851324222567598791
+    second: Player_Survivor_411
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player_Walk_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc2243568cddc7f4881e42c1a82a89bb
+      internalID: -1016118211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Up_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 960
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92c27fe2ad9722b4a953b0cd2265ab54
+      internalID: 661554663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Up_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 960
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68fcebd80bbe5d74fb3025581ad5561c
+      internalID: -1431985628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Up_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 960
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bae10c419a3779946afe1662ff2fd53c
+      internalID: 482834359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Up_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 960
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a95ca0b586171054eb9c961912c43929
+      internalID: -693038211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Up_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 960
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4285abcd3302244e91db21abdbf89b1
+      internalID: -861946740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Up_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 960
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dc911283fe66bf4eb49e3a91dd1cfc0
+      internalID: -22618956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Up_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 960
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b804f1768b88914486f0e9543fa5030
+      internalID: -971975930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Up_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 960
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bfa01f2a491a5d49ac61e7d860596ee
+      internalID: 1092874556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dc2c34ab1c8dfc489f373ee04710a07
+      internalID: 2064793876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Up_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9681ce44e9a3dc9459ab0ef7cfd0b717
+      internalID: 2014176750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Up_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 448
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f70b071a6908b494eb5b47ab28a0f13f
+      internalID: -1662506095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Up_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 448
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c050ba15b9436f42b304bc35e001896
+      internalID: -1358664918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Up_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 448
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffe57b5b075d55143975159f671c9002
+      internalID: -1149422894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Up_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 448
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb03bd6141f18604b85c67f412d31a2d
+      internalID: 948904373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a7f5693dcfa75d47b87c933a865424e
+      internalID: 1342154676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Left_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 832
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8dc3e1117e2d0043b3563b8a45d5f0c
+      internalID: -1316156773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Left_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 832
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2200f2851d450364489764b0f88001b2
+      internalID: 1989769568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Left_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 832
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6e51e43581f5124a9bcb94d9279c906
+      internalID: -828229500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Left_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 832
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38066e7fa18980445ae0ebc145ddb463
+      internalID: 1343537496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Left_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 832
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4423fc30b12051240afa8666cf51e46e
+      internalID: -1626813221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Left_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 832
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b38fb6ddaa2af74d947c1b4aa218d00
+      internalID: -1258136874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Left_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 832
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b60771b02bc3f4d40abe856d4e7a5622
+      internalID: -1773697887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Left_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 832
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0097175ba1863244907b170e3dd9c9d
+      internalID: -1562991874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c776aacd7cb921748819b149d7fd7e06
+      internalID: -1720997978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Left_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 691324d3991ed2b49bcb9f1a9ef81d51
+      internalID: 798473747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Left_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a190180b685f93e429864034cfe83fa6
+      internalID: 583406498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Left_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 320
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5382cc2660bd9c443b34e742e47be206
+      internalID: 1156520662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Left_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 320
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5d6b89f1241faf40a24a8c040326a51
+      internalID: 1226966218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Left_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 320
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9d5a84c16802434b87b693140fe8ebe
+      internalID: 171496308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c401b18d868f8c546b8aae51b4792d3f
+      internalID: 1894386977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Down_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 704
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27da3ee1dad262146ab027b35f383d1c
+      internalID: 2128279308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Down_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 704
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc4439dad458a9c46be7c9c22df4f2da
+      internalID: -643768850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Down_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 704
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eee2767ad486af8409ed4cb19f3c30bb
+      internalID: -1703153606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Down_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 704
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de2d0c41ceb3d2444b5dabde123ced92
+      internalID: 9077936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Down_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 704
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7b4d77da7f79024dbb5a2538b0eb146
+      internalID: -1579645019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Down_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 704
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ed46d1329a03d74cb7c187935fb9c22
+      internalID: 616326661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Down_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 704
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2067529e02ae62469e08428ae9b737f
+      internalID: 519987093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Down_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 704
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ec2dabf76f1f6b43afa05ec9ad476c0
+      internalID: 1527275872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a86a75038eb40b64293a9382466793a1
+      internalID: 409408980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Down_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e983fc56ea882846a28b87c7d9647c5
+      internalID: 705773333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Down_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1122ec7caa797e64bbf509ce1c3623fb
+      internalID: -1769925071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Down_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c80403001d014c46be87a08c9f4237a
+      internalID: 908198438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Down_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0354786d37929424c93645fe6501121d
+      internalID: 797492265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Down_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 192
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa9c9d026c2e2ce4b8eefa0775ac105c
+      internalID: -285117500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecce7a5df34bfaa468ed6f97913115d8
+      internalID: -1630411634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Right_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 576
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a120c124e2d89df4d8e758d9649476cc
+      internalID: -2000745205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Right_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 576
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d301b3fc60442040bbb8c70d2628f60
+      internalID: 1135093599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Right_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 576
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e1da5b3302d2ad4ca4201b83f403898
+      internalID: 766932230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Right_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 576
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36ce8b55e1e5bdc4797c6a2f2213ff02
+      internalID: -1630194296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Right_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 576
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b43791009689a44c81842538b6aa6ce
+      internalID: -671893791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Right_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 576
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6247eb1408cb7e49b67cae90514c7a1
+      internalID: -1101211250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Right_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 576
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82345cb94c37b124992b8ae7e0be6913
+      internalID: 1019335311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_Right_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 576
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df7291191b6e9a843948348ee2f6b52c
+      internalID: 1448035889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bcf3b3b9271c4c4c8973d27870206d0
+      internalID: -2075513339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Right_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07edcafb313322d4ab21840f52878a5e
+      internalID: -360255492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Right_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 665361c29c82ff84d9cb03fab61826af
+      internalID: -1474462971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Right_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4238e699dac5a5f43ba7749a41b015b0
+      internalID: -1497264630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Right_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 64
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81fd94efe3204e945b9344260ef93feb
+      internalID: 1686864095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slash_Right_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 64
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3baeacd863826341923655900d3b9b6
+      internalID: -1727531199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce311affbc2b202478516cb94e8951c5
+      internalID: 1155216056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ff699cbf37049c4187e7bcac9364cc9
+      internalID: -1504348931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93cee915b0f053846b3d90a3f8449f86
+      internalID: -836319441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fcc98a25447f7f48ac00997b83a527d
+      internalID: -2141284150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Hurt_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f8a909b859dd30408d8e9cde57ddf44
+      internalID: -1569117093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Hurt_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 226f714a13873d542a418c2880e4f851
+      internalID: -149020479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e55c6178d5e1cd64e9edca5fd7cee326
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player_Hurt_0: 1155216056
+      Player_Hurt_1: -1504348931
+      Player_Hurt_2: -836319441
+      Player_Hurt_3: -2141284150
+      Player_Hurt_4: -1569117093
+      Player_Hurt_5: -149020479
+      Player_Slash_Down_0: 409408980
+      Player_Slash_Down_1: 705773333
+      Player_Slash_Down_2: -1769925071
+      Player_Slash_Down_3: 908198438
+      Player_Slash_Down_4: 797492265
+      Player_Slash_Down_5: -285117500
+      Player_Slash_Left_0: -1720997978
+      Player_Slash_Left_1: 798473747
+      Player_Slash_Left_2: 583406498
+      Player_Slash_Left_3: 1156520662
+      Player_Slash_Left_4: 1226966218
+      Player_Slash_Left_5: 171496308
+      Player_Slash_Right_0: -2075513339
+      Player_Slash_Right_1: -360255492
+      Player_Slash_Right_2: -1474462971
+      Player_Slash_Right_3: -1497264630
+      Player_Slash_Right_4: 1686864095
+      Player_Slash_Right_5: -1727531199
+      Player_Slash_Up_0: 2064793876
+      Player_Slash_Up_1: 2014176750
+      Player_Slash_Up_2: -1662506095
+      Player_Slash_Up_3: -1358664918
+      Player_Slash_Up_4: -1149422894
+      Player_Slash_Up_5: 948904373
+      Player_Walk_Down_0: 1894386977
+      Player_Walk_Down_1: 2128279308
+      Player_Walk_Down_2: -643768850
+      Player_Walk_Down_3: -1703153606
+      Player_Walk_Down_4: 9077936
+      Player_Walk_Down_5: -1579645019
+      Player_Walk_Down_6: 616326661
+      Player_Walk_Down_7: 519987093
+      Player_Walk_Down_8: 1527275872
+      Player_Walk_Left_0: 1342154676
+      Player_Walk_Left_1: -1316156773
+      Player_Walk_Left_2: 1989769568
+      Player_Walk_Left_3: -828229500
+      Player_Walk_Left_4: 1343537496
+      Player_Walk_Left_5: -1626813221
+      Player_Walk_Left_6: -1258136874
+      Player_Walk_Left_7: -1773697887
+      Player_Walk_Left_8: -1562991874
+      Player_Walk_Right_0: -1630411634
+      Player_Walk_Right_1: -2000745205
+      Player_Walk_Right_2: 1135093599
+      Player_Walk_Right_3: 766932230
+      Player_Walk_Right_4: -1630194296
+      Player_Walk_Right_5: -671893791
+      Player_Walk_Right_6: -1101211250
+      Player_Walk_Right_7: 1019335311
+      Player_Walk_Right_8: 1448035889
+      Player_Walk_Up_0: -1016118211
+      Player_Walk_Up_1: 661554663
+      Player_Walk_Up_2: -1431985628
+      Player_Walk_Up_3: 482834359
+      Player_Walk_Up_4: -693038211
+      Player_Walk_Up_5: -861946740
+      Player_Walk_Up_6: -22618956
+      Player_Walk_Up_7: -971975930
+      Player_Walk_Up_8: 1092874556
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

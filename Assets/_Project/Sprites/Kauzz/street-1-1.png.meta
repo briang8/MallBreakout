@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: becf5ca2977435d4aaf72a197f3a04aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 499013207134999937
+    second: street-1-1_0
+  - first:
+      213: 7169868674632798937
+    second: street-1-1_1
+  - first:
+      213: -3547286533864258244
+    second: street-1-1_2
+  - first:
+      213: -3753106653425692043
+    second: street-1-1_3
+  - first:
+      213: -3656196113323114123
+    second: street-1-1_4
+  - first:
+      213: 953528246656964052
+    second: street-1-1_5
+  - first:
+      213: -7684962260862254362
+    second: street-1-1_6
+  - first:
+      213: 4223926757070683280
+    second: street-1-1_7
+  - first:
+      213: 380582094918521954
+    second: street-1-1_8
+  - first:
+      213: -6509516449338455451
+    second: street-1-1_9
+  - first:
+      213: 4815994203738087154
+    second: street-1-1_10
+  - first:
+      213: 6792781108240833373
+    second: street-1-1_11
+  - first:
+      213: -4090323091703490945
+    second: street-1-1_12
+  - first:
+      213: -5101576693087298625
+    second: street-1-1_13
+  - first:
+      213: -8274399600582206942
+    second: street-1-1_14
+  - first:
+      213: -4411270255246522626
+    second: street-1-1_15
+  - first:
+      213: -9176780175004119307
+    second: street-1-1_16
+  - first:
+      213: 2679701697946030041
+    second: street-1-1_17
+  - first:
+      213: -3412184434075619270
+    second: street-1-1_18
+  - first:
+      213: 4691221133660619455
+    second: street-1-1_19
+  - first:
+      213: -41246075700988311
+    second: street-1-1_20
+  - first:
+      213: 167359199961285782
+    second: street-1-1_21
+  - first:
+      213: 2197227749180900762
+    second: street-1-1_22
+  - first:
+      213: 6806322016713467722
+    second: street-1-1_23
+  - first:
+      213: -892843125440864717
+    second: street-1-1_24
+  - first:
+      213: -1131702271006141854
+    second: street-1-1_25
+  - first:
+      213: -6642350010747308926
+    second: street-1-1_26
+  - first:
+      213: -6450055312538841723
+    second: street-1-1_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: street-1-1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 319
+        width: 255
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18592853ed9dce600800000000000000
+      internalID: 499013207134999937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_1
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 484
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d250bd629d708360800000000000000
+      internalID: 7169868674632798937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_2
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 289
+        width: 257
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c358e7811b185cec0800000000000000
+      internalID: -3547286533864258244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_3
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 227
+        width: 13
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572186e22694aebc0800000000000000
+      internalID: -3753106653425692043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_4
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 255
+        width: 194
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571463c9105924dc0800000000000000
+      internalID: -3656196113323114123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_5
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 127
+        width: 230
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d51a4963ec9b3d00800000000000000
+      internalID: 953528246656964052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_6
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 289
+        width: 63
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2c5095a87895590800000000000000
+      internalID: -7684962260862254362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_7
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 223
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c377891076e9a30800000000000000
+      internalID: 4223926757070683280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_8
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 135
+        width: 130
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2641e7f1669184500800000000000000
+      internalID: 380582094918521954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_9
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 159
+        width: 162
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a8e99374d89a5a0800000000000000
+      internalID: -6509516449338455451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_10
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 170
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe162a4639d5d240800000000000000
+      internalID: 4815994203738087154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_11
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 138
+        width: 43
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5bdda1ad6ec44e50800000000000000
+      internalID: 6792781108240833373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_12
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 105
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f769f6ec1d04c37c0800000000000000
+      internalID: -4090323091703490945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_13
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 116
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb9e16e60f8339b0800000000000000
+      internalID: -5101576693087298625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 74
+        width: 40
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ad9a5276d6b2d80800000000000000
+      internalID: -8274399600582206942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_15
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 76
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6c8c3231508c2c0800000000000000
+      internalID: -4411270255246522626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_16
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 100
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe480f2d0785a080800000000000000
+      internalID: -9176780175004119307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_17
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 63
+        width: 6
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df85122f76303520800000000000000
+      internalID: 2679701697946030041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_18
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 63
+        width: 66
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a303ec2f55c75a0d0800000000000000
+      internalID: -3412184434075619270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_19
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 0
+        width: 66
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb285a214c09a1140800000000000000
+      internalID: 4691221133660619455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_20
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966b675a9e67d6ff0800000000000000
+      internalID: -41246075700988311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_21
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 22
+        width: 91
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694069f3e44925200800000000000000
+      internalID: 167359199961285782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_22
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 33
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a950f881ffe1e7e10800000000000000
+      internalID: 2197227749180900762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_23
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1
+        width: 64
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47602110d9e47e50800000000000000
+      internalID: 6806322016713467722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_24
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 4
+        width: 52
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e92fb68ebfb93f0800000000000000
+      internalID: -892843125440864717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_25
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 7
+        width: 64
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2621d21d7c26b40f0800000000000000
+      internalID: -1131702271006141854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_26
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 8
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284389f9bd1a1d3a0800000000000000
+      internalID: -6642350010747308926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: street-1-1_27
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 15
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d408afddccc76a0800000000000000
+      internalID: -6450055312538841723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      street-1-1_0: 499013207134999937
+      street-1-1_1: 7169868674632798937
+      street-1-1_10: 4815994203738087154
+      street-1-1_11: 6792781108240833373
+      street-1-1_12: -4090323091703490945
+      street-1-1_13: -5101576693087298625
+      street-1-1_14: -8274399600582206942
+      street-1-1_15: -4411270255246522626
+      street-1-1_16: -9176780175004119307
+      street-1-1_17: 2679701697946030041
+      street-1-1_18: -3412184434075619270
+      street-1-1_19: 4691221133660619455
+      street-1-1_2: -3547286533864258244
+      street-1-1_20: -41246075700988311
+      street-1-1_21: 167359199961285782
+      street-1-1_22: 2197227749180900762
+      street-1-1_23: 6806322016713467722
+      street-1-1_24: -892843125440864717
+      street-1-1_25: -1131702271006141854
+      street-1-1_26: -6642350010747308926
+      street-1-1_27: -6450055312538841723
+      street-1-1_3: -3753106653425692043
+      street-1-1_4: -3656196113323114123
+      street-1-1_5: 953528246656964052
+      street-1-1_6: -7684962260862254362
+      street-1-1_7: 4223926757070683280
+      street-1-1_8: 380582094918521954
+      street-1-1_9: -6509516449338455451
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,897 @@
+fileFormatVersion: 2
+guid: 5d0c5fb2140ed1d42924e5595b839cad
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8923129008846662615
+    second: rural-tileset-tilex_0
+  - first:
+      213: -2893178163849196373
+    second: rural-tileset-tilex_1
+  - first:
+      213: -3997780737707177733
+    second: rural-tileset-tilex_2
+  - first:
+      213: -865991011103397064
+    second: rural-tileset-tilex_3
+  - first:
+      213: -1636182503855923796
+    second: rural-tileset-tilex_4
+  - first:
+      213: -458909146894106599
+    second: rural-tileset-tilex_5
+  - first:
+      213: -1855275834786463705
+    second: rural-tileset-tilex_6
+  - first:
+      213: 7123759154119547040
+    second: rural-tileset-tilex_7
+  - first:
+      213: -3740276944964330168
+    second: rural-tileset-tilex_8
+  - first:
+      213: -8283298538932023672
+    second: rural-tileset-tilex_9
+  - first:
+      213: -6566119776087322296
+    second: rural-tileset-tilex_10
+  - first:
+      213: 3887652847631980362
+    second: rural-tileset-tilex_11
+  - first:
+      213: 4348861269809484392
+    second: rural-tileset-tilex_12
+  - first:
+      213: -1550414344652515216
+    second: rural-tileset-tilex_13
+  - first:
+      213: 4859899906654655861
+    second: rural-tileset-tilex_14
+  - first:
+      213: -2538544866756178466
+    second: rural-tileset-tilex_15
+  - first:
+      213: 4533744863298316204
+    second: rural-tileset-tilex_16
+  - first:
+      213: 3433708080482777905
+    second: rural-tileset-tilex_17
+  - first:
+      213: -4505630735100157003
+    second: rural-tileset-tilex_18
+  - first:
+      213: -1800831602342425641
+    second: rural-tileset-tilex_19
+  - first:
+      213: -5197486002045956523
+    second: rural-tileset-tilex_20
+  - first:
+      213: -8491315004113144085
+    second: rural-tileset-tilex_21
+  - first:
+      213: -9089405895396208954
+    second: rural-tileset-tilex_22
+  - first:
+      213: 6182513853724999244
+    second: rural-tileset-tilex_23
+  - first:
+      213: 4150034576609088240
+    second: rural-tileset-tilex_24
+  - first:
+      213: -4622015148889139846
+    second: rural-tileset-tilex_25
+  - first:
+      213: 8510622164888334386
+    second: rural-tileset-tilex_26
+  - first:
+      213: -3333027940169697992
+    second: rural-tileset-tilex_27
+  - first:
+      213: -5227817553847539
+    second: rural-tileset-tilex_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rural-tileset-tilex_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 479
+        width: 64
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbe9498e8255db70800000000000000
+      internalID: 8923129008846662615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 354
+        width: 449
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac0ad7e9cd59d7d0800000000000000
+      internalID: -2893178163849196373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_2
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 451
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf88017a9970588c0800000000000000
+      internalID: -3997780737707177733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_3
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 451
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b208c73c16bf3f0800000000000000
+      internalID: -865991011103397064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_4
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 419
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad55fd7eac1b49e0800000000000000
+      internalID: -1636182503855923796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 418
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9100333ff80a1a9f0800000000000000
+      internalID: -458909146894106599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 287
+        width: 97
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 720cf2b357cb046e0800000000000000
+      internalID: -1855275834786463705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_7
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 390
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a89bb6153dacd260800000000000000
+      internalID: 7123759154119547040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_8
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 352
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d51d57fedd71cc0800000000000000
+      internalID: -3740276944964330168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_9
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 255
+        width: 165
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ec17a9ddfcb0d80800000000000000
+      internalID: -8283298538932023672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_10
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 255
+        width: 133
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841d5a93ad470e4a0800000000000000
+      internalID: -6566119776087322296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_11
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 351
+        width: 5
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47d321daa7b3f530800000000000000
+      internalID: 3887652847631980362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_12
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 298
+        width: 58
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862d27c98424a5c30800000000000000
+      internalID: 4348861269809484392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_13
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 325
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07811543e52db7ae0800000000000000
+      internalID: -1550414344652515216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 194
+        width: 64
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575da1c5735d17340800000000000000
+      internalID: 4859899906654655861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_15
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 292
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd4b9ab4e645ccd0800000000000000
+      internalID: -2538544866756178466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_16
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 97
+        width: 178
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7e52faee81bee30800000000000000
+      internalID: 4533744863298316204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_17
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 256
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b709f7e4bf6af20800000000000000
+      internalID: 3433708080482777905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_18
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 255
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3e541e7b8c871c0800000000000000
+      internalID: -4505630735100157003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_19
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 191
+        width: 56
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db051ae2392207e0800000000000000
+      internalID: -1800831602342425641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_20
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 255
+        width: 52
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e4cf2c402ded7b0800000000000000
+      internalID: -5197486002045956523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_21
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 224
+        width: 17
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be634ef1ef9c82a80800000000000000
+      internalID: -8491315004113144085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_22
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 0
+        width: 385
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce4191fe71fbd180800000000000000
+      internalID: -9089405895396208954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_23
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 226
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4eb536f793bcc550800000000000000
+      internalID: 6182513853724999244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_24
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 193
+        width: 79
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f29f58a572e79930800000000000000
+      internalID: 4150034576609088240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_25
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 193
+        width: 32
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a751df7e5bd4bdfb0800000000000000
+      internalID: -4622015148889139846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_26
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 193
+        width: 52
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2303cbb84cdcb1670800000000000000
+      internalID: 8510622164888334386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_27
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835bbbf5fb4beb1d0800000000000000
+      internalID: -3333027940169697992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rural-tileset-tilex_28
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 2
+        width: 36
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b90cfd35d6deff0800000000000000
+      internalID: -5227817553847539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rural-tileset-tilex_0: 8923129008846662615
+      rural-tileset-tilex_1: -2893178163849196373
+      rural-tileset-tilex_10: -6566119776087322296
+      rural-tileset-tilex_11: 3887652847631980362
+      rural-tileset-tilex_12: 4348861269809484392
+      rural-tileset-tilex_13: -1550414344652515216
+      rural-tileset-tilex_14: 4859899906654655861
+      rural-tileset-tilex_15: -2538544866756178466
+      rural-tileset-tilex_16: 4533744863298316204
+      rural-tileset-tilex_17: 3433708080482777905
+      rural-tileset-tilex_18: -4505630735100157003
+      rural-tileset-tilex_19: -1800831602342425641
+      rural-tileset-tilex_2: -3997780737707177733
+      rural-tileset-tilex_20: -5197486002045956523
+      rural-tileset-tilex_21: -8491315004113144085
+      rural-tileset-tilex_22: -9089405895396208954
+      rural-tileset-tilex_23: 6182513853724999244
+      rural-tileset-tilex_24: 4150034576609088240
+      rural-tileset-tilex_25: -4622015148889139846
+      rural-tileset-tilex_26: 8510622164888334386
+      rural-tileset-tilex_27: -3333027940169697992
+      rural-tileset-tilex_28: -5227817553847539
+      rural-tileset-tilex_3: -865991011103397064
+      rural-tileset-tilex_4: -1636182503855923796
+      rural-tileset-tilex_5: -458909146894106599
+      rural-tileset-tilex_6: -1855275834786463705
+      rural-tileset-tilex_7: 7123759154119547040
+      rural-tileset-tilex_8: -3740276944964330168
+      rural-tileset-tilex_9: -8283298538932023672
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

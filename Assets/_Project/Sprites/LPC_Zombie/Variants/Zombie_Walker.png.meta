@@ -1,0 +1,2195 @@
+fileFormatVersion: 2
+guid: 06bea595c5e6bb445836ae53144064bf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7868172458517227944
+    second: Zombie_Walker_0
+  - first:
+      213: 2482562309237704593
+    second: Zombie_Walker_1
+  - first:
+      213: 7047497735278923970
+    second: Zombie_Walker_2
+  - first:
+      213: 9181604282233762598
+    second: Zombie_Walker_3
+  - first:
+      213: 7192325152244309578
+    second: Zombie_Walker_4
+  - first:
+      213: -8677365192620606879
+    second: Zombie_Walker_5
+  - first:
+      213: 5269962389726412664
+    second: Zombie_Walker_6
+  - first:
+      213: 9174225575393315277
+    second: Zombie_Walker_7
+  - first:
+      213: 7532053118303245160
+    second: Zombie_Walker_8
+  - first:
+      213: -2613339200129385098
+    second: Zombie_Walker_9
+  - first:
+      213: 7590221240195413819
+    second: Zombie_Walker_10
+  - first:
+      213: -300236684935958314
+    second: Zombie_Walker_11
+  - first:
+      213: 7604601482381917380
+    second: Zombie_Walker_12
+  - first:
+      213: -7573653251111802301
+    second: Zombie_Walker_13
+  - first:
+      213: 7900886673586654377
+    second: Zombie_Walker_14
+  - first:
+      213: 6821499596671670806
+    second: Zombie_Walker_15
+  - first:
+      213: -25083738000140341
+    second: Zombie_Walker_16
+  - first:
+      213: -5748303329764041071
+    second: Zombie_Walker_17
+  - first:
+      213: 6485453473799303324
+    second: Zombie_Walker_18
+  - first:
+      213: -9176893617739968243
+    second: Zombie_Walker_19
+  - first:
+      213: 4648695000501071309
+    second: Zombie_Walker_20
+  - first:
+      213: 4024202587779339534
+    second: Zombie_Walker_21
+  - first:
+      213: -6171158174617643029
+    second: Zombie_Walker_22
+  - first:
+      213: 7072056678535743479
+    second: Zombie_Walker_23
+  - first:
+      213: -2103125257881133092
+    second: Zombie_Walker_24
+  - first:
+      213: 3608351332309595694
+    second: Zombie_Walker_25
+  - first:
+      213: 2802713683547468701
+    second: Zombie_Walker_26
+  - first:
+      213: -1552638123676222579
+    second: Zombie_Walker_27
+  - first:
+      213: 3726206852715100477
+    second: Zombie_Walker_28
+  - first:
+      213: 8435037758401349961
+    second: Zombie_Walker_29
+  - first:
+      213: -4378513866168652663
+    second: Zombie_Walker_30
+  - first:
+      213: -6682364843522186192
+    second: Zombie_Walker_31
+  - first:
+      213: -8858041529988151484
+    second: Zombie_Walker_32
+  - first:
+      213: -5063158938015098523
+    second: Zombie_Walker_33
+  - first:
+      213: 8865403603968114993
+    second: Zombie_Walker_34
+  - first:
+      213: -6734980958557221976
+    second: Zombie_Walker_35
+  - first:
+      213: -1795587363073079645
+    second: Zombie_Walker_36
+  - first:
+      213: 3710157634895614045
+    second: Zombie_Walker_37
+  - first:
+      213: 4012979499502198047
+    second: Zombie_Walker_38
+  - first:
+      213: -1553203376884101582
+    second: Zombie_Walker_39
+  - first:
+      213: 1526335628485847877
+    second: Zombie_Walker_40
+  - first:
+      213: 1647644335990384538
+    second: Zombie_Walker_41
+  - first:
+      213: -1278836509778572392
+    second: Zombie_Walker_42
+  - first:
+      213: 7726793365759690703
+    second: Zombie_Walker_43
+  - first:
+      213: -199773014133810698
+    second: Zombie_Walker_44
+  - first:
+      213: 6431217480794634159
+    second: Zombie_Walker_45
+  - first:
+      213: -5608105186564049912
+    second: Zombie_Walker_46
+  - first:
+      213: 8040173271040669950
+    second: Zombie_Walker_47
+  - first:
+      213: 5474301055611081956
+    second: Zombie_Walker_48
+  - first:
+      213: -4517927627978168955
+    second: Zombie_Walker_49
+  - first:
+      213: -3829716316954688357
+    second: Zombie_Walker_50
+  - first:
+      213: 6229837130877029242
+    second: Zombie_Walker_51
+  - first:
+      213: 9031938047073448223
+    second: Zombie_Walker_52
+  - first:
+      213: 1507723312159532190
+    second: Zombie_Walker_53
+  - first:
+      213: -1893254255079796854
+    second: Zombie_Walker_54
+  - first:
+      213: 824664684355997192
+    second: Zombie_Walker_55
+  - first:
+      213: 4583661799322267874
+    second: Zombie_Walker_56
+  - first:
+      213: -8910014020818572666
+    second: Zombie_Walker_57
+  - first:
+      213: -1904528392894356346
+    second: Zombie_Walker_58
+  - first:
+      213: 8550260095448240731
+    second: Zombie_Walker_59
+  - first:
+      213: -736465212491305942
+    second: Zombie_Walker_60
+  - first:
+      213: -6938904082597589071
+    second: Zombie_Walker_61
+  - first:
+      213: 5467259308116097006
+    second: Zombie_Walker_62
+  - first:
+      213: -5853094309384138839
+    second: Zombie_Walker_63
+  - first:
+      213: 7486488160210882284
+    second: Zombie_Walker_64
+  - first:
+      213: -8761276693652833514
+    second: Zombie_Walker_65
+  - first:
+      213: 4690241350671969875
+    second: Zombie_Walker_66
+  - first:
+      213: 4233544619663747818
+    second: Zombie_Walker_67
+  - first:
+      213: -1058665556997836484
+    second: Zombie_Walker_68
+  - first:
+      213: 1390603819349395243
+    second: Zombie_Walker_69
+  - first:
+      213: -8949647405211626487
+    second: Zombie_Walker_70
+  - first:
+      213: -4353909619312831509
+    second: Zombie_Walker_71
+  - first:
+      213: 2693928407529440724
+    second: Zombie_Walker_72
+  - first:
+      213: 8707366827575576127
+    second: Zombie_Walker_73
+  - first:
+      213: 3714351754633352712
+    second: Zombie_Walker_74
+  - first:
+      213: -2964616225719667730
+    second: Zombie_Walker_75
+  - first:
+      213: -7374593261456889889
+    second: Zombie_Walker_76
+  - first:
+      213: -1379719912488530319
+    second: Zombie_Walker_77
+  - first:
+      213: -3710203712424105730
+    second: Zombie_Walker_78
+  - first:
+      213: -8397512333033097438
+    second: Zombie_Walker_79
+  - first:
+      213: -2753025054368053962
+    second: Zombie_Walker_80
+  - first:
+      213: 5959705691347484620
+    second: Zombie_Walker_81
+  - first:
+      213: -4514121465299059206
+    second: Zombie_Walker_82
+  - first:
+      213: -4980419194448224215
+    second: Zombie_Walker_83
+  - first:
+      213: 7460694942475508255
+    second: Zombie_Walker_84
+  - first:
+      213: -8722691339544119039
+    second: Zombie_Walker_85
+  - first:
+      213: 8474396723548546784
+    second: Zombie_Walker_86
+  - first:
+      213: -2428731595954444205
+    second: Zombie_Walker_87
+  - first:
+      213: -6885067678180046459
+    second: Zombie_Walker_88
+  - first:
+      213: 1049647944234334446
+    second: Zombie_Walker_89
+  - first:
+      213: -9050716791084264356
+    second: Zombie_Walker_90
+  - first:
+      213: 830336636383447517
+    second: Zombie_Walker_91
+  - first:
+      213: 7862866486542400831
+    second: Zombie_Walker_92
+  - first:
+      213: -1302423316040482261
+    second: Zombie_Walker_93
+  - first:
+      213: -720953809238304610
+    second: Zombie_Walker_94
+  - first:
+      213: 8093406550400987979
+    second: Zombie_Walker_95
+  - first:
+      213: -8090026269811302483
+    second: Zombie_Walker_96
+  - first:
+      213: -3490764045379850099
+    second: Zombie_Walker_97
+  - first:
+      213: -2622687791576683536
+    second: Zombie_Walker_98
+  - first:
+      213: -7451281624844597696
+    second: Zombie_Walker_99
+  - first:
+      213: 8410987524367836448
+    second: Zombie_Walker_100
+  - first:
+      213: 4414357255663054526
+    second: Zombie_Walker_101
+  - first:
+      213: 6590544339854570002
+    second: Zombie_Walker_102
+  - first:
+      213: -6215301510921940654
+    second: Zombie_Walker_103
+  - first:
+      213: 200285428624968411
+    second: Zombie_Walker_104
+  - first:
+      213: -2366721907537819852
+    second: Zombie_Walker_105
+  - first:
+      213: -6876931691126218123
+    second: Zombie_Walker_106
+  - first:
+      213: 8695546053449164262
+    second: Zombie_Walker_107
+  - first:
+      213: 8302678009002401484
+    second: Zombie_Walker_108
+  - first:
+      213: -712079389571003064
+    second: Zombie_Walker_109
+  - first:
+      213: -6290846557871324256
+    second: Zombie_Walker_110
+  - first:
+      213: 7570829099672736009
+    second: Zombie_Walker_111
+  - first:
+      213: -2818385356443782069
+    second: Zombie_Walker_112
+  - first:
+      213: -8495611749071354337
+    second: Zombie_Walker_113
+  - first:
+      213: 5369971398959278650
+    second: Zombie_Walker_114
+  - first:
+      213: -6918455721811857632
+    second: Zombie_Walker_115
+  - first:
+      213: 650793269260668687
+    second: Zombie_Walker_116
+  - first:
+      213: 4520590909419485517
+    second: Zombie_Walker_117
+  - first:
+      213: -1469379382180036727
+    second: Zombie_Walker_118
+  - first:
+      213: 2600645961235675046
+    second: Zombie_Walker_119
+  - first:
+      213: -8417338552051316541
+    second: Zombie_Walker_120
+  - first:
+      213: 2331459512863528421
+    second: Zombie_Walker_121
+  - first:
+      213: 8809247718201394325
+    second: Zombie_Walker_122
+  - first:
+      213: -2608181763387326683
+    second: Zombie_Walker_123
+  - first:
+      213: 4865371902337674566
+    second: Zombie_Walker_124
+  - first:
+      213: 7518962783795872486
+    second: Zombie_Walker_125
+  - first:
+      213: 543253582667797562
+    second: Zombie_Walker_126
+  - first:
+      213: -1445952176198309027
+    second: Zombie_Walker_127
+  - first:
+      213: -6584549094093395091
+    second: Zombie_Walker_128
+  - first:
+      213: 429053488799914825
+    second: Zombie_Walker_129
+  - first:
+      213: 7868206408058163914
+    second: Zombie_Walker_130
+  - first:
+      213: -6307117551638253788
+    second: Zombie_Walker_131
+  - first:
+      213: -5968102811289006278
+    second: Zombie_Walker_132
+  - first:
+      213: -8049482758383359658
+    second: Zombie_Walker_133
+  - first:
+      213: -6080926820891246213
+    second: Zombie_Walker_134
+  - first:
+      213: 5167292846691019219
+    second: Zombie_Walker_135
+  - first:
+      213: 3426631376981352254
+    second: Zombie_Walker_136
+  - first:
+      213: -4736588273484772175
+    second: Zombie_Walker_137
+  - first:
+      213: 1220185527712543054
+    second: Zombie_Walker_138
+  - first:
+      213: 9212611808943525785
+    second: Zombie_Walker_139
+  - first:
+      213: -368434661416646046
+    second: Zombie_Walker_140
+  - first:
+      213: -6832511041650017392
+    second: Zombie_Walker_141
+  - first:
+      213: -3338323929645416841
+    second: Zombie_Walker_142
+  - first:
+      213: -2608898016892407005
+    second: Zombie_Walker_143
+  - first:
+      213: -7275157581837889347
+    second: Zombie_Walker_144
+  - first:
+      213: -8953387390854223354
+    second: Zombie_Walker_145
+  - first:
+      213: 7907809061125242525
+    second: Zombie_Walker_146
+  - first:
+      213: 4635377427942913536
+    second: Zombie_Walker_147
+  - first:
+      213: -2848891636406231979
+    second: Zombie_Walker_148
+  - first:
+      213: 2611741160801172823
+    second: Zombie_Walker_149
+  - first:
+      213: 4804703326621380531
+    second: Zombie_Walker_150
+  - first:
+      213: -8691155838448689051
+    second: Zombie_Walker_151
+  - first:
+      213: 978097712955913568
+    second: Zombie_Walker_152
+  - first:
+      213: -135144532845347892
+    second: Zombie_Walker_153
+  - first:
+      213: -6771198405051301388
+    second: Zombie_Walker_154
+  - first:
+      213: 7718160034264102482
+    second: Zombie_Walker_155
+  - first:
+      213: -1232503535038375334
+    second: Zombie_Walker_156
+  - first:
+      213: 445425292591124962
+    second: Zombie_Walker_157
+  - first:
+      213: 2072040267991882654
+    second: Zombie_Walker_158
+  - first:
+      213: 6274911171157312430
+    second: Zombie_Walker_159
+  - first:
+      213: 6029456388367954053
+    second: Zombie_Walker_160
+  - first:
+      213: -6818564416907472874
+    second: Zombie_Walker_161
+  - first:
+      213: -5063243420998634483
+    second: Zombie_Walker_162
+  - first:
+      213: -1183186810288399358
+    second: Zombie_Walker_163
+  - first:
+      213: -3917744032996180125
+    second: Zombie_Walker_164
+  - first:
+      213: -862105667531287839
+    second: Zombie_Walker_165
+  - first:
+      213: -7201403808620037937
+    second: Zombie_Walker_166
+  - first:
+      213: 432518782641841373
+    second: Zombie_Walker_167
+  - first:
+      213: -864736617924800427
+    second: Zombie_Walker_168
+  - first:
+      213: 5939774612488844294
+    second: Zombie_Walker_169
+  - first:
+      213: -5934365696130167753
+    second: Zombie_Walker_170
+  - first:
+      213: 2373114829146486892
+    second: Zombie_Walker_171
+  - first:
+      213: -7950232113575109595
+    second: Zombie_Walker_172
+  - first:
+      213: 4409467844005651175
+    second: Zombie_Walker_173
+  - first:
+      213: -2821249903588584415
+    second: Zombie_Walker_174
+  - first:
+      213: -250007829401858671
+    second: Zombie_Walker_175
+  - first:
+      213: -7664648661923323337
+    second: Zombie_Walker_176
+  - first:
+      213: 6818555963689816343
+    second: Zombie_Walker_177
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Walker_Walk_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f7c954e23592ce47bdd82e6aade4ffb
+      internalID: -1966874299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Up_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ce56c853cc81a443a25200bb9adac9a
+      internalID: -1391643309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Up_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08d4577a76ab71547b6a9a75ad0d4a82
+      internalID: -195352890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Up_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c047e837b7e0f1740ad5a74df29aa555
+      internalID: 1482956400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Up_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18128a1a16bc7ec47a85347847b5e65d
+      internalID: 1258635243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Up_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf2674c7d99e33c4e9b44175c61d637d
+      internalID: 1950226635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Up_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99c8986b6eb76e54c8ab0b626ed9365b
+      internalID: -1528996439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Up_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52ff25ac5188e8c45a6867a175057862
+      internalID: -1664507494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Up_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b35256a5e225ef6458c526a0781b6916
+      internalID: -1389717057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c779b392d51a0fc48b9b673ce7f290f9
+      internalID: 870460255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Up_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2106cf9fca351d4082f9eb51b8a4aa2
+      internalID: 1854977873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Up_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07f96370a7cd84140a53e8e34d07fc4f
+      internalID: -1388618066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Up_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd26f5aee851fbf45838d4360e15bbf3
+      internalID: -629698605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Up_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 623631830569ec04fb7ceacf979168bf
+      internalID: 61480380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Up_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8abbcc686744817408d5cfa3faf12197
+      internalID: -1569530751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9930f70d3be5120438ae1189352b92ff
+      internalID: 141749002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Left_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8161be9131704074e85bf4a93aaac9a5
+      internalID: 531198094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Left_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15948f97e8e4dbf43b71ca7fa390418a
+      internalID: -187884338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Left_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3357a3e2e29c394d806d4ea8efca930
+      internalID: -2065087411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Left_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d702a975794f1f498c143ea884c30ea
+      internalID: -519768379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Left_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7847a29bffb30fc4b97f856a4ae6bccb
+      internalID: -655505753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Left_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb5b24214651d4d4aaae19e03a4811d8
+      internalID: 768109650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Left_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4e4fe54788461045ab9e8e6cd42aa70
+      internalID: 260775268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Left_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dcd4d9d6e8c72d49befef89eb44c5a9
+      internalID: 1323062250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8cfbc5e1fd26d545b79cacc52b84b24
+      internalID: -629762519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Left_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae3a7be822e387948a73fe6fe42e2d5f
+      internalID: 1835868678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Left_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87acd18043cbf2f40b99897ed909a670
+      internalID: 105595521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Left_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a010e856e808b94cb65d466add11b37
+      internalID: 1631840464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Left_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26695313fb7edf5409d5a7cc55dd3651
+      internalID: 1020024200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Left_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2187231b1b153dc49bf82aed4d8b7caf
+      internalID: 264098234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02f34e165d270fc448e845957b9e14a2
+      internalID: -528491194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Down_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67b697e4ca0f1904bbedb715f943f928
+      internalID: -604429758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Down_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0997be3afefb354f9f771253a57a8ad
+      internalID: -1858567371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Down_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d8182f7a4f812e40806cd841e0f04a1
+      internalID: 620292038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Down_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d06fa3565cd3c0d4fa1bd63e2349e036
+      internalID: -1958315643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Down_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b4f5d2efbc0c92499faaa0897aa1ad0
+      internalID: -2089547616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Down_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5a6086a593353149b0996c502a61ae5
+      internalID: 377246443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Down_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb6fe4382c7dae4418d232b1e9df40fd
+      internalID: 1914120614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Down_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1117050a3b1c4ea4badb4e4b4260fae0
+      internalID: 1714497853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17ef0c75d1640f74a9bf934aaae37799
+      internalID: -2146210216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Down_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e90ec496f878dbf41893218c60156078
+      internalID: 176604258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Down_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d7ce2c78f963e5498654ca3cfb800f2
+      internalID: -1990042096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Down_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45f62aca232d44e49bedd5f846ecc545
+      internalID: 630312831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Down_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43235575d641cd94ab0c6d6e9808dafd
+      internalID: 816357578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Down_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb1f9c01a1801db4599085ddb0c74838
+      internalID: 50104836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95614007613283547b2ccf6d0a911fd2
+      internalID: 142190176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Right_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1abf2d243a6c0234c96512d71ff7aab9
+      internalID: -1953565229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Right_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afe0e2d8cc6332d4b8eebd93979de42e
+      internalID: -1728778512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Right_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4c452551e9cf7b46aeb58c03b304c1f
+      internalID: 1287047493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Right_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bc0410c1f246a040b91bc726c3db5cb
+      internalID: -803560768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Right_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c6dbead060eacd4493dde71d3db39c6
+      internalID: -741369305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Right_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43c80c0c976ac1a48b237d9fc9a66802
+      internalID: 155568401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Right_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e39cfaf52e92981438b4c032018f9754
+      internalID: 509317275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Walk_Right_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b68da288ec341742add3c85460b8fd6
+      internalID: -1547907861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44524049a90a627419de159902ee1af5
+      internalID: -1411376773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Right_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da16c52593785a142a185843fbc130a2
+      internalID: 1295391061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Right_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3db65e3754f15c04ea7e1db1820d09ec
+      internalID: 432211260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Right_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ff2aaed60390424c8da2190ac99ff92
+      internalID: -114727419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Right_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44211a46b816cac4c942c3c70c2342f0
+      internalID: -1030922909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Slash_Right_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f9ea5849df3c6543b7878fc59e0f325
+      internalID: 1499559782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2266c2fdbc990d44a0dc8ab77abe406
+      internalID: 679907768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db7110e26e21bda4da9faef42aeb4518
+      internalID: 1517419236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 761ffb958616e8d419ffe3a0dd4a128f
+      internalID: -287002445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f81d0edcc1fce24aa9c34aae089496c
+      internalID: 1927334949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Hurt_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3151a7599c744394590b98cecd77d6ed
+      internalID: -403346997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walker_Hurt_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc31623541ddac24bb49172725780857
+      internalID: -1584890587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 222f080b2fb636d44a33b3c33f9e1509
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Walker_Hurt_0: 679907768
+      Walker_Hurt_1: 1517419236
+      Walker_Hurt_2: -287002445
+      Walker_Hurt_3: 1927334949
+      Walker_Hurt_4: -403346997
+      Walker_Hurt_5: -1584890587
+      Walker_Slash_Down_0: -2146210216
+      Walker_Slash_Down_1: 176604258
+      Walker_Slash_Down_2: -1990042096
+      Walker_Slash_Down_3: 630312831
+      Walker_Slash_Down_4: 816357578
+      Walker_Slash_Down_5: 50104836
+      Walker_Slash_Left_0: -629762519
+      Walker_Slash_Left_1: 1835868678
+      Walker_Slash_Left_2: 105595521
+      Walker_Slash_Left_3: 1631840464
+      Walker_Slash_Left_4: 1020024200
+      Walker_Slash_Left_5: 264098234
+      Walker_Slash_Right_0: -1411376773
+      Walker_Slash_Right_1: 1295391061
+      Walker_Slash_Right_2: 432211260
+      Walker_Slash_Right_3: -114727419
+      Walker_Slash_Right_4: -1030922909
+      Walker_Slash_Right_5: 1499559782
+      Walker_Slash_Up_0: 870460255
+      Walker_Slash_Up_1: 1854977873
+      Walker_Slash_Up_2: -1388618066
+      Walker_Slash_Up_3: -629698605
+      Walker_Slash_Up_4: 61480380
+      Walker_Slash_Up_5: -1569530751
+      Walker_Walk_Down_0: -528491194
+      Walker_Walk_Down_1: -604429758
+      Walker_Walk_Down_2: -1858567371
+      Walker_Walk_Down_3: 620292038
+      Walker_Walk_Down_4: -1958315643
+      Walker_Walk_Down_5: -2089547616
+      Walker_Walk_Down_6: 377246443
+      Walker_Walk_Down_7: 1914120614
+      Walker_Walk_Down_8: 1714497853
+      Walker_Walk_Left_0: 141749002
+      Walker_Walk_Left_1: 531198094
+      Walker_Walk_Left_2: -187884338
+      Walker_Walk_Left_3: -2065087411
+      Walker_Walk_Left_4: -519768379
+      Walker_Walk_Left_5: -655505753
+      Walker_Walk_Left_6: 768109650
+      Walker_Walk_Left_7: 260775268
+      Walker_Walk_Left_8: 1323062250
+      Walker_Walk_Right_0: 142190176
+      Walker_Walk_Right_1: -1953565229
+      Walker_Walk_Right_2: -1728778512
+      Walker_Walk_Right_3: 1287047493
+      Walker_Walk_Right_4: -803560768
+      Walker_Walk_Right_5: -741369305
+      Walker_Walk_Right_6: 155568401
+      Walker_Walk_Right_7: 509317275
+      Walker_Walk_Right_8: -1547907861
+      Walker_Walk_Up_0: -1966874299
+      Walker_Walk_Up_1: -1391643309
+      Walker_Walk_Up_2: -195352890
+      Walker_Walk_Up_3: 1482956400
+      Walker_Walk_Up_4: 1258635243
+      Walker_Walk_Up_5: 1950226635
+      Walker_Walk_Up_6: -1528996439
+      Walker_Walk_Up_7: -1664507494
+      Walker_Walk_Up_8: -1389717057
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

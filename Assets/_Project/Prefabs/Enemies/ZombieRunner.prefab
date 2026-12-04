@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 7468720166293646204}
   - component: {fileID: 1056355626150939708}
   - component: {fileID: 832404591339368662}
+  - component: {fileID: 2916149519859716634}
   m_Layer: 3
   m_Name: ZombieRunner
   m_TagString: Untagged
@@ -31,7 +32,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 6.47, y: 2.1, z: -0.000058260746}
-  m_LocalScale: {x: 1.5, y: 1.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -97,11 +98,12 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.0038888555, y: -0.011667371}
-  m_Size: {x: 0.21777771, y: 0.6633348}
-  m_Direction: 0
+  m_Offset: {x: 0, y: 0.16}
+  m_Size: {x: 0.64, y: 0.32}
+  m_Direction: 1
 --- !u!212 &7468720166293646204
 SpriteRenderer:
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -120,6 +122,8 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -141,10 +145,12 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 1
-  m_Sprite: {fileID: 4723107735738678597, guid: e07e427258ecacf42a92f0dd877718cd, type: 3}
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: -193321056, guid: af8e76710b535e04c8b4596befa3660d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -153,8 +159,7 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
-  m_SpriteSortPoint: 0
+  m_SpriteSortPoint: 1
 --- !u!114 &1056355626150939708
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -174,6 +179,7 @@ MonoBehaviour:
   obstacleLayer:
     serializedVersion: 2
     m_Bits: 128
+  deathCleanupDelay: 1.6
   attackDamage: 6
 --- !u!95 &832404591339368662
 Animator:
@@ -185,7 +191,7 @@ Animator:
   m_GameObject: {fileID: 478143399316695455}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: fd7e39bfacdb23e41a7f5d687649b0bb, type: 2}
+  m_Controller: {fileID: 22100000, guid: 4e7040da9d8f193478133a8cc0368999, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -197,3 +203,21 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &2916149519859716634
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 478143399316695455}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2c7e84803ef6d148a04d40df7db4db5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: MallOutbreak::FacingAnimator
+  animator: {fileID: 832404591339368662}
+  startFacing: {x: 0, y: -1}
+  walkAnimReferenceSpeed: 2
+  minWalkAnimRate: 0.5
+  maxWalkAnimRate: 2.5
+  axisSwitchBias: 0.15

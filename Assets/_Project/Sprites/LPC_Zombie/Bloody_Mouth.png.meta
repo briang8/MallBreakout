@@ -1,0 +1,1365 @@
+fileFormatVersion: 2
+guid: 57f5acb62f0db3747a4219312e571f9b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3123339483452206851
+    second: Bloody_Mouth_0
+  - first:
+      213: 8367128647855904763
+    second: Bloody_Mouth_1
+  - first:
+      213: 7300634383302340804
+    second: Bloody_Mouth_2
+  - first:
+      213: 8697989901569174201
+    second: Bloody_Mouth_3
+  - first:
+      213: 1941816204660659837
+    second: Bloody_Mouth_4
+  - first:
+      213: 5180277097412647271
+    second: Bloody_Mouth_5
+  - first:
+      213: -8156035298122499676
+    second: Bloody_Mouth_6
+  - first:
+      213: -5296655743890578609
+    second: Bloody_Mouth_7
+  - first:
+      213: 484145978454077063
+    second: Bloody_Mouth_8
+  - first:
+      213: -8716381648233554308
+    second: Bloody_Mouth_9
+  - first:
+      213: 4470097922842844760
+    second: Bloody_Mouth_10
+  - first:
+      213: -3032517749320423319
+    second: Bloody_Mouth_11
+  - first:
+      213: -497589232866987977
+    second: Bloody_Mouth_12
+  - first:
+      213: 5591898793232319233
+    second: Bloody_Mouth_13
+  - first:
+      213: 8977475360112420229
+    second: Bloody_Mouth_14
+  - first:
+      213: 9037710351520668028
+    second: Bloody_Mouth_15
+  - first:
+      213: 5705131782297579028
+    second: Bloody_Mouth_16
+  - first:
+      213: -7508793083063369288
+    second: Bloody_Mouth_17
+  - first:
+      213: 6254534893091075973
+    second: Bloody_Mouth_18
+  - first:
+      213: 3150877908844330010
+    second: Bloody_Mouth_19
+  - first:
+      213: 7225339915453569644
+    second: Bloody_Mouth_20
+  - first:
+      213: 8949649600002030142
+    second: Bloody_Mouth_21
+  - first:
+      213: -3901849417268323603
+    second: Bloody_Mouth_22
+  - first:
+      213: -234366740720997191
+    second: Bloody_Mouth_23
+  - first:
+      213: -321800418549538224
+    second: Bloody_Mouth_24
+  - first:
+      213: -1821212512342600996
+    second: Bloody_Mouth_25
+  - first:
+      213: 4320352566788964770
+    second: Bloody_Mouth_26
+  - first:
+      213: -1127599389819721200
+    second: Bloody_Mouth_27
+  - first:
+      213: 4817977239976176065
+    second: Bloody_Mouth_28
+  - first:
+      213: -5627430354863107493
+    second: Bloody_Mouth_29
+  - first:
+      213: 2373898783301898715
+    second: Bloody_Mouth_30
+  - first:
+      213: -1939000064535530400
+    second: Bloody_Mouth_31
+  - first:
+      213: -5395427215608492506
+    second: Bloody_Mouth_32
+  - first:
+      213: 3596412977675537116
+    second: Bloody_Mouth_33
+  - first:
+      213: -5457702718803511728
+    second: Bloody_Mouth_34
+  - first:
+      213: -8475679537903804038
+    second: Bloody_Mouth_35
+  - first:
+      213: -4328658247434810103
+    second: Bloody_Mouth_36
+  - first:
+      213: 6307197469159425710
+    second: Bloody_Mouth_37
+  - first:
+      213: 4144042258811121093
+    second: Bloody_Mouth_38
+  - first:
+      213: -9066806583195128554
+    second: Bloody_Mouth_39
+  - first:
+      213: -4104153323280929635
+    second: Bloody_Mouth_40
+  - first:
+      213: 4141253581672401719
+    second: Bloody_Mouth_41
+  - first:
+      213: 2929561911811103904
+    second: Bloody_Mouth_42
+  - first:
+      213: 2062568835211879429
+    second: Bloody_Mouth_43
+  - first:
+      213: -5434116246972085971
+    second: Bloody_Mouth_44
+  - first:
+      213: -1774345992633822744
+    second: Bloody_Mouth_45
+  - first:
+      213: -2895481373041842719
+    second: Bloody_Mouth_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bloody_Mouth_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1115
+        width: 16
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df011e7b94ba7a4d0800000000000000
+      internalID: -3123339483452206851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1177
+        width: 12
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7127d9c230e1470800000000000000
+      internalID: 8367128647855904763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_2
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1115
+        width: 69
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c03dbb8a40115560800000000000000
+      internalID: 7300634383302340804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_3
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1177
+        width: 12
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba27f64bb775b870800000000000000
+      internalID: 8697989901569174201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_4
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 1115
+        width: 69
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7655e9cc87b2fa10800000000000000
+      internalID: 1941816204660659837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_5
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1177
+        width: 12
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7695f55e29a04e740800000000000000
+      internalID: 5180277097412647271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_6
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 1115
+        width: 69
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a97cdfdb11ffce80800000000000000
+      internalID: -8156035298122499676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_7
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 921
+        width: 12
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43aedfe9af7e76b0800000000000000
+      internalID: -5296655743890578609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_8
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 859
+        width: 69
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e6039c33808b600800000000000000
+      internalID: 484145978454077063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_9
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 921
+        width: 12
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e1e428211390780800000000000000
+      internalID: -8716381648233554308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_10
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 859
+        width: 257
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e5242906af80e30800000000000000
+      internalID: 4470097922842844760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_11
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 921
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96860b88c255ae5d0800000000000000
+      internalID: -3032517749320423319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_12
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 920
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73077e2aa353819f0800000000000000
+      internalID: -497589232866987977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_13
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 920
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1034c86435a6a9d40800000000000000
+      internalID: 5591898793232319233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_14
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 859
+        width: 67
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585a25b7646669c70800000000000000
+      internalID: 8977475360112420229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_15
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 602
+        width: 80
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79924d4ea56c6d70800000000000000
+      internalID: 9037710351520668028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_16
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 665
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e63a00123bc2f40800000000000000
+      internalID: 5705131782297579028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_17
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 665
+        width: 12
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1091869786bc790800000000000000
+      internalID: -7508793083063369288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_18
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 602
+        width: 197
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587baf9e8529cc650800000000000000
+      internalID: 6254534893091075973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_19
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 664
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1cba4793ca2abb20800000000000000
+      internalID: 3150877908844330010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_20
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 665
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a9f022f50954460800000000000000
+      internalID: 7225339915453569644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_21
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 665
+        width: 12
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a7658d4ea833c70800000000000000
+      internalID: 8949649600002030142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_22
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 603
+        width: 133
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea18acb0a8d9d9c0800000000000000
+      internalID: -3901849417268323603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_23
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 664
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bca828e0bc5fbcf0800000000000000
+      internalID: -234366740720997191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_24
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 345
+        width: 82
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05268cb693cb88bf0800000000000000
+      internalID: -321800418549538224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_25
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 409
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd292558ed0c9b6e0800000000000000
+      internalID: -1821212512342600996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_26
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 409
+        width: 145
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a147efe4c9f4fb30800000000000000
+      internalID: 4320352566788964770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_27
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 407
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a29d84456f950f0800000000000000
+      internalID: -1127599389819721200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_28
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 347
+        width: 70
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c962b4e5c4ecd240800000000000000
+      internalID: 4817977239976176065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_29
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 347
+        width: 69
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52522c58e957e1b0800000000000000
+      internalID: -5627430354863107493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_30
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 91
+        width: 14
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1117fad58c1f020800000000000000
+      internalID: 2373898783301898715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_31
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 153
+        width: 10
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06476ede6b94715e0800000000000000
+      internalID: -1939000064535530400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_32
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 91
+        width: 69
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e4e2a98879f15b0800000000000000
+      internalID: -5395427215608492506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_33
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 153
+        width: 10
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda84ff6c8609e130800000000000000
+      internalID: 3596412977675537116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_34
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 91
+        width: 69
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056780c1b485244b0800000000000000
+      internalID: -5457702718803511728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_35
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 154
+        width: 9
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a716239cd56506a80800000000000000
+      internalID: -8475679537903804038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_36
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 91
+        width: 68
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d459712448de3c0800000000000000
+      internalID: -4328658247434810103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_37
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 154
+        width: 10
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea68d756eaaa78750800000000000000
+      internalID: 6307197469159425710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_38
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 91
+        width: 69
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cde4a27a78928930800000000000000
+      internalID: 4144042258811121093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_39
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 154
+        width: 10
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d2b79537b3c2280800000000000000
+      internalID: -9066806583195128554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_40
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 91
+        width: 69
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ce9161c4e1b07c0800000000000000
+      internalID: -4104153323280929635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_41
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 154
+        width: 10
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73bc564f030b87930800000000000000
+      internalID: 4141253581672401719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_42
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 91
+        width: 69
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0acd30d8905e7a820800000000000000
+      internalID: 2929561911811103904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_43
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 25
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504689b7d67bf9c10800000000000000
+      internalID: 2062568835211879429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_44
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 24
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29cc0780142694b0800000000000000
+      internalID: -5434116246972085971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_45
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 18
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e15c6878b14067e0800000000000000
+      internalID: -1774345992633822744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Mouth_46
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 14
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5a41a380f21d7d0800000000000000
+      internalID: -2895481373041842719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bloody_Mouth_0: -3123339483452206851
+      Bloody_Mouth_1: 8367128647855904763
+      Bloody_Mouth_10: 4470097922842844760
+      Bloody_Mouth_11: -3032517749320423319
+      Bloody_Mouth_12: -497589232866987977
+      Bloody_Mouth_13: 5591898793232319233
+      Bloody_Mouth_14: 8977475360112420229
+      Bloody_Mouth_15: 9037710351520668028
+      Bloody_Mouth_16: 5705131782297579028
+      Bloody_Mouth_17: -7508793083063369288
+      Bloody_Mouth_18: 6254534893091075973
+      Bloody_Mouth_19: 3150877908844330010
+      Bloody_Mouth_2: 7300634383302340804
+      Bloody_Mouth_20: 7225339915453569644
+      Bloody_Mouth_21: 8949649600002030142
+      Bloody_Mouth_22: -3901849417268323603
+      Bloody_Mouth_23: -234366740720997191
+      Bloody_Mouth_24: -321800418549538224
+      Bloody_Mouth_25: -1821212512342600996
+      Bloody_Mouth_26: 4320352566788964770
+      Bloody_Mouth_27: -1127599389819721200
+      Bloody_Mouth_28: 4817977239976176065
+      Bloody_Mouth_29: -5627430354863107493
+      Bloody_Mouth_3: 8697989901569174201
+      Bloody_Mouth_30: 2373898783301898715
+      Bloody_Mouth_31: -1939000064535530400
+      Bloody_Mouth_32: -5395427215608492506
+      Bloody_Mouth_33: 3596412977675537116
+      Bloody_Mouth_34: -5457702718803511728
+      Bloody_Mouth_35: -8475679537903804038
+      Bloody_Mouth_36: -4328658247434810103
+      Bloody_Mouth_37: 6307197469159425710
+      Bloody_Mouth_38: 4144042258811121093
+      Bloody_Mouth_39: -9066806583195128554
+      Bloody_Mouth_4: 1941816204660659837
+      Bloody_Mouth_40: -4104153323280929635
+      Bloody_Mouth_41: 4141253581672401719
+      Bloody_Mouth_42: 2929561911811103904
+      Bloody_Mouth_43: 2062568835211879429
+      Bloody_Mouth_44: -5434116246972085971
+      Bloody_Mouth_45: -1774345992633822744
+      Bloody_Mouth_46: -2895481373041842719
+      Bloody_Mouth_5: 5180277097412647271
+      Bloody_Mouth_6: -8156035298122499676
+      Bloody_Mouth_7: -5296655743890578609
+      Bloody_Mouth_8: 484145978454077063
+      Bloody_Mouth_9: -8716381648233554308
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -22,6 +22,7 @@ GameObject:
   - component: {fileID: 410326403079069168}
   - component: {fileID: 2987720155698280816}
   - component: {fileID: 7150728368014077530}
+  - component: {fileID: 6306728398215375055}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -39,7 +40,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -1.01, y: -3.9, z: -0.000058260746}
-  m_LocalScale: {x: 0.1, y: 0.1, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -67,12 +68,13 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 4
 --- !u!212 &2406212524718593852
 SpriteRenderer:
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -91,6 +93,8 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -112,10 +116,12 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 1
-  m_Sprite: {fileID: -1337084205146215169, guid: 3908d28e9ed59614ca406776a4afc3ab, type: 3}
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 1894386977, guid: 454e8765c93cb794a9bdb2bc31dd24dd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -124,8 +130,7 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
-  m_SpriteSortPoint: 0
+  m_SpriteSortPoint: 1
 --- !u!114 &8973359580519331091
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -164,7 +169,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9df6231c008d4bc4a84e852f098d9493, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  attackRange: 1
+  attackRange: 0.75
+  attackReach: 0.6
+  attackCooldown: 0.4
   attackDamage: 10
   enemyLayer:
     serializedVersion: 2
@@ -198,6 +205,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   dashForce: 15
+  dashDuration: 0.15
 --- !u!114 &948578526968049584
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -247,7 +255,7 @@ Animator:
   m_GameObject: {fileID: 8463382951609383231}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 05cb1371c56f4354894c97a189ddb56d, type: 2}
+  m_Controller: {fileID: 9100000, guid: 9bad2cf9c6ff6de46b9d4b7c4b9000c7, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -305,7 +313,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.4702487, y: -0.44288564}
+  m_Offset: {x: 0, y: 0.15}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -315,5 +323,23 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 5.289157, y: 2.1421447}
+  m_Size: {x: 0.6, y: 0.3}
   m_EdgeRadius: 0
+--- !u!114 &6306728398215375055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8463382951609383231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2c7e84803ef6d148a04d40df7db4db5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: MallOutbreak::FacingAnimator
+  animator: {fileID: 410326403079069168}
+  startFacing: {x: 0, y: -1}
+  walkAnimReferenceSpeed: 4
+  minWalkAnimRate: 0.5
+  maxWalkAnimRate: 2.5
+  axisSwitchBias: 0.15

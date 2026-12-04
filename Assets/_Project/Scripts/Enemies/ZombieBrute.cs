@@ -22,19 +22,18 @@ public class ZombieBrute : EnemyBase, IAttackable
     protected override void Update()
     {
         // Brute has custom logic: only starts chasing if player enters its short engage range,
-        // otherwise it just stands guard — this is its "unique behaviour"
-        if (currentState is DefensiveState && playerTarget != null)
+        // otherwise it just stands guard (DefensiveState turns it to watch the player).
+        if (!isDead && currentState is DefensiveState && playerTarget != null && !PlayerIsDead)
         {
             float distance = Vector2.Distance(transform.position, playerTarget.position);
             if (distance <= engageRange)
             {
                 ChangeState(new ChaseState());
+                return;
             }
         }
-        else
-        {
-            base.Update();
-        }
+
+        base.Update();
     }
 
     public void PerformAttack(GameObject target)

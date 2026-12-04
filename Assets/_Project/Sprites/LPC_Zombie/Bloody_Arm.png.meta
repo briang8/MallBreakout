@@ -1,0 +1,4667 @@
+fileFormatVersion: 2
+guid: bb91bea5e2d59c641b8121c679e3a174
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3535896218754775925
+    second: Bloody_Arm_0
+  - first:
+      213: 5192752103716268723
+    second: Bloody_Arm_1
+  - first:
+      213: -7532591099173756436
+    second: Bloody_Arm_2
+  - first:
+      213: 7190847835670364310
+    second: Bloody_Arm_3
+  - first:
+      213: -212834731607854355
+    second: Bloody_Arm_4
+  - first:
+      213: 3321108879125792988
+    second: Bloody_Arm_5
+  - first:
+      213: -8963995992761946721
+    second: Bloody_Arm_6
+  - first:
+      213: 1220423508209677283
+    second: Bloody_Arm_7
+  - first:
+      213: -8222654125893139792
+    second: Bloody_Arm_8
+  - first:
+      213: 4932251840480109583
+    second: Bloody_Arm_9
+  - first:
+      213: 1103040717031790288
+    second: Bloody_Arm_10
+  - first:
+      213: 3391679641294376140
+    second: Bloody_Arm_11
+  - first:
+      213: 3539298179386867762
+    second: Bloody_Arm_12
+  - first:
+      213: -6108629896162026477
+    second: Bloody_Arm_13
+  - first:
+      213: 1352569169249014455
+    second: Bloody_Arm_14
+  - first:
+      213: 4887684221508589763
+    second: Bloody_Arm_15
+  - first:
+      213: 2268915508400969944
+    second: Bloody_Arm_16
+  - first:
+      213: -2865746285126040945
+    second: Bloody_Arm_17
+  - first:
+      213: 22129054007703945
+    second: Bloody_Arm_18
+  - first:
+      213: -2548858071670351743
+    second: Bloody_Arm_19
+  - first:
+      213: -4054321040037934026
+    second: Bloody_Arm_20
+  - first:
+      213: 5854498809844585383
+    second: Bloody_Arm_21
+  - first:
+      213: 3122446903372310861
+    second: Bloody_Arm_22
+  - first:
+      213: -5964688491763445369
+    second: Bloody_Arm_23
+  - first:
+      213: 6204623470610359502
+    second: Bloody_Arm_24
+  - first:
+      213: -4379610953861532559
+    second: Bloody_Arm_25
+  - first:
+      213: 7289120823476438514
+    second: Bloody_Arm_26
+  - first:
+      213: -6115753855775622825
+    second: Bloody_Arm_27
+  - first:
+      213: 7959246020277894367
+    second: Bloody_Arm_28
+  - first:
+      213: -1529620501423590661
+    second: Bloody_Arm_29
+  - first:
+      213: 6760149590236803438
+    second: Bloody_Arm_30
+  - first:
+      213: 2242276592655136001
+    second: Bloody_Arm_31
+  - first:
+      213: 540900629161741030
+    second: Bloody_Arm_32
+  - first:
+      213: 8207895168546533719
+    second: Bloody_Arm_33
+  - first:
+      213: 4483211968839507375
+    second: Bloody_Arm_34
+  - first:
+      213: -6158750906767956231
+    second: Bloody_Arm_35
+  - first:
+      213: -7110921529758657584
+    second: Bloody_Arm_36
+  - first:
+      213: -1937279092753330026
+    second: Bloody_Arm_37
+  - first:
+      213: -1062919424769290194
+    second: Bloody_Arm_38
+  - first:
+      213: 176156572186763836
+    second: Bloody_Arm_39
+  - first:
+      213: -3047272676758944809
+    second: Bloody_Arm_40
+  - first:
+      213: -7331978868660426407
+    second: Bloody_Arm_41
+  - first:
+      213: 4711474646598851104
+    second: Bloody_Arm_42
+  - first:
+      213: 7521672600846683897
+    second: Bloody_Arm_43
+  - first:
+      213: 4679603207819893144
+    second: Bloody_Arm_44
+  - first:
+      213: -3710740893145352175
+    second: Bloody_Arm_45
+  - first:
+      213: -2413042749909614325
+    second: Bloody_Arm_46
+  - first:
+      213: -9024568351323083037
+    second: Bloody_Arm_47
+  - first:
+      213: -1108366644229822438
+    second: Bloody_Arm_48
+  - first:
+      213: 844222891079610434
+    second: Bloody_Arm_49
+  - first:
+      213: -8103685464884886191
+    second: Bloody_Arm_50
+  - first:
+      213: 2866905447498124405
+    second: Bloody_Arm_51
+  - first:
+      213: -4007421047707476296
+    second: Bloody_Arm_52
+  - first:
+      213: -7802056065096485348
+    second: Bloody_Arm_53
+  - first:
+      213: -6285634835479358135
+    second: Bloody_Arm_54
+  - first:
+      213: -7920425419097724015
+    second: Bloody_Arm_55
+  - first:
+      213: -1841868790393890705
+    second: Bloody_Arm_56
+  - first:
+      213: -5947707871961141746
+    second: Bloody_Arm_57
+  - first:
+      213: -3254779988850362296
+    second: Bloody_Arm_58
+  - first:
+      213: 5604019710504385008
+    second: Bloody_Arm_59
+  - first:
+      213: -7504984334593362709
+    second: Bloody_Arm_60
+  - first:
+      213: -2197934083004366485
+    second: Bloody_Arm_61
+  - first:
+      213: 6079961217566843043
+    second: Bloody_Arm_62
+  - first:
+      213: -1901369520597122687
+    second: Bloody_Arm_63
+  - first:
+      213: -3700204305579443454
+    second: Bloody_Arm_64
+  - first:
+      213: 7601379058107812887
+    second: Bloody_Arm_65
+  - first:
+      213: -4292420924718256353
+    second: Bloody_Arm_66
+  - first:
+      213: -4736191659602379119
+    second: Bloody_Arm_67
+  - first:
+      213: -7040936075648770408
+    second: Bloody_Arm_68
+  - first:
+      213: 7558284971234105422
+    second: Bloody_Arm_69
+  - first:
+      213: 7908800126940859119
+    second: Bloody_Arm_70
+  - first:
+      213: 5051623851858196871
+    second: Bloody_Arm_71
+  - first:
+      213: 2171850881753149366
+    second: Bloody_Arm_72
+  - first:
+      213: -1666884005272204170
+    second: Bloody_Arm_73
+  - first:
+      213: 3698779387061532559
+    second: Bloody_Arm_74
+  - first:
+      213: -4768900387960647015
+    second: Bloody_Arm_75
+  - first:
+      213: -5202599477016585569
+    second: Bloody_Arm_76
+  - first:
+      213: -6044567044539962638
+    second: Bloody_Arm_77
+  - first:
+      213: 6363871705814045231
+    second: Bloody_Arm_78
+  - first:
+      213: 5643773803810160471
+    second: Bloody_Arm_79
+  - first:
+      213: -2224498462162565035
+    second: Bloody_Arm_80
+  - first:
+      213: 5176122169794669244
+    second: Bloody_Arm_81
+  - first:
+      213: -448701622616526319
+    second: Bloody_Arm_82
+  - first:
+      213: 916905520781391232
+    second: Bloody_Arm_83
+  - first:
+      213: -2377339556340086390
+    second: Bloody_Arm_84
+  - first:
+      213: 8819603875725790415
+    second: Bloody_Arm_85
+  - first:
+      213: 7798353421654226988
+    second: Bloody_Arm_86
+  - first:
+      213: 3561513527781787585
+    second: Bloody_Arm_87
+  - first:
+      213: -2460771507907197877
+    second: Bloody_Arm_88
+  - first:
+      213: -5518138533443315843
+    second: Bloody_Arm_89
+  - first:
+      213: 8612136816208865440
+    second: Bloody_Arm_90
+  - first:
+      213: 2967084887871052664
+    second: Bloody_Arm_91
+  - first:
+      213: -1774929531096183740
+    second: Bloody_Arm_92
+  - first:
+      213: 6401825667491899126
+    second: Bloody_Arm_93
+  - first:
+      213: -3697040392598944907
+    second: Bloody_Arm_94
+  - first:
+      213: -884842624399699335
+    second: Bloody_Arm_95
+  - first:
+      213: -501099065676775985
+    second: Bloody_Arm_96
+  - first:
+      213: 7887288249754020699
+    second: Bloody_Arm_97
+  - first:
+      213: -3966831957764839986
+    second: Bloody_Arm_98
+  - first:
+      213: -5769157677681060139
+    second: Bloody_Arm_99
+  - first:
+      213: -1631837067486126796
+    second: Bloody_Arm_100
+  - first:
+      213: 1491174848439235111
+    second: Bloody_Arm_101
+  - first:
+      213: 933003164742712094
+    second: Bloody_Arm_102
+  - first:
+      213: 6030753702228503649
+    second: Bloody_Arm_103
+  - first:
+      213: 3797294992868325804
+    second: Bloody_Arm_104
+  - first:
+      213: -2253966736864217604
+    second: Bloody_Arm_105
+  - first:
+      213: -2313223142065266058
+    second: Bloody_Arm_106
+  - first:
+      213: 6034032971388580956
+    second: Bloody_Arm_107
+  - first:
+      213: -3615602350335311688
+    second: Bloody_Arm_108
+  - first:
+      213: 775751858056051359
+    second: Bloody_Arm_109
+  - first:
+      213: 2142468456144712571
+    second: Bloody_Arm_110
+  - first:
+      213: 6468176965464190477
+    second: Bloody_Arm_111
+  - first:
+      213: 2003186056658351060
+    second: Bloody_Arm_112
+  - first:
+      213: 6804245630903129127
+    second: Bloody_Arm_113
+  - first:
+      213: -4565343725117489268
+    second: Bloody_Arm_114
+  - first:
+      213: -7389211012775630
+    second: Bloody_Arm_115
+  - first:
+      213: -4842086249474694892
+    second: Bloody_Arm_116
+  - first:
+      213: 6005935186623025368
+    second: Bloody_Arm_117
+  - first:
+      213: 929155689239356914
+    second: Bloody_Arm_118
+  - first:
+      213: 4003083773247611256
+    second: Bloody_Arm_119
+  - first:
+      213: -4744394266468595228
+    second: Bloody_Arm_120
+  - first:
+      213: 6098082952310152423
+    second: Bloody_Arm_121
+  - first:
+      213: 8272001285075579876
+    second: Bloody_Arm_122
+  - first:
+      213: -8776346284184368370
+    second: Bloody_Arm_123
+  - first:
+      213: -7873321845985915206
+    second: Bloody_Arm_124
+  - first:
+      213: -5930217113436789361
+    second: Bloody_Arm_125
+  - first:
+      213: -5091769550179522655
+    second: Bloody_Arm_126
+  - first:
+      213: 9206832609979143498
+    second: Bloody_Arm_127
+  - first:
+      213: 4497526519336384118
+    second: Bloody_Arm_128
+  - first:
+      213: -7076026668953516813
+    second: Bloody_Arm_129
+  - first:
+      213: 2000728280056364287
+    second: Bloody_Arm_130
+  - first:
+      213: 1011763146137808703
+    second: Bloody_Arm_131
+  - first:
+      213: -1655373570769265761
+    second: Bloody_Arm_132
+  - first:
+      213: -8236855437979546166
+    second: Bloody_Arm_133
+  - first:
+      213: 8671768531371381889
+    second: Bloody_Arm_134
+  - first:
+      213: 3725390846719285644
+    second: Bloody_Arm_135
+  - first:
+      213: 7508852122668386512
+    second: Bloody_Arm_136
+  - first:
+      213: -3511255308517423558
+    second: Bloody_Arm_137
+  - first:
+      213: 3214972979590147608
+    second: Bloody_Arm_138
+  - first:
+      213: 7684562590391542727
+    second: Bloody_Arm_139
+  - first:
+      213: -5607403638851591811
+    second: Bloody_Arm_140
+  - first:
+      213: -5591985258261535508
+    second: Bloody_Arm_141
+  - first:
+      213: 5244449818008780199
+    second: Bloody_Arm_142
+  - first:
+      213: -2151757504793973733
+    second: Bloody_Arm_143
+  - first:
+      213: -1545256627198950219
+    second: Bloody_Arm_144
+  - first:
+      213: 6255073224371661115
+    second: Bloody_Arm_145
+  - first:
+      213: -1197850094513808001
+    second: Bloody_Arm_146
+  - first:
+      213: -5750224535900893532
+    second: Bloody_Arm_147
+  - first:
+      213: -920609588113643845
+    second: Bloody_Arm_148
+  - first:
+      213: -5110431751088485948
+    second: Bloody_Arm_149
+  - first:
+      213: -8645733474588779894
+    second: Bloody_Arm_150
+  - first:
+      213: -6985686233835959159
+    second: Bloody_Arm_151
+  - first:
+      213: -3057176319386332047
+    second: Bloody_Arm_152
+  - first:
+      213: -77137456739524161
+    second: Bloody_Arm_153
+  - first:
+      213: 5529459741008393067
+    second: Bloody_Arm_154
+  - first:
+      213: 7433518570457242661
+    second: Bloody_Arm_155
+  - first:
+      213: -4118464998631746947
+    second: Bloody_Arm_156
+  - first:
+      213: 1978334146386675421
+    second: Bloody_Arm_157
+  - first:
+      213: 8179271399539920024
+    second: Bloody_Arm_158
+  - first:
+      213: -5404912220225191047
+    second: Bloody_Arm_159
+  - first:
+      213: -4978523113986657050
+    second: Bloody_Arm_160
+  - first:
+      213: 959551940666127660
+    second: Bloody_Arm_161
+  - first:
+      213: 5396559348641881962
+    second: Bloody_Arm_162
+  - first:
+      213: 7144679944156463816
+    second: Bloody_Arm_163
+  - first:
+      213: -8020196693155179793
+    second: Bloody_Arm_164
+  - first:
+      213: -5699791098489796821
+    second: Bloody_Arm_165
+  - first:
+      213: -3841636457781439439
+    second: Bloody_Arm_166
+  - first:
+      213: 4181050090398749883
+    second: Bloody_Arm_167
+  - first:
+      213: 10023653297710336
+    second: Bloody_Arm_168
+  - first:
+      213: 4389328155265402886
+    second: Bloody_Arm_169
+  - first:
+      213: 238693365257231363
+    second: Bloody_Arm_170
+  - first:
+      213: -1888163674888371924
+    second: Bloody_Arm_171
+  - first:
+      213: -7671874603624926654
+    second: Bloody_Arm_172
+  - first:
+      213: -479492659309963969
+    second: Bloody_Arm_173
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bloody_Arm_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1293
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b768180e6021130800000000000000
+      internalID: 3535896218754775925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_1
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1296
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3baaba4a68c501840800000000000000
+      internalID: 5192752103716268723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_2
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 1299
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1aa7ffd4cd67790800000000000000
+      internalID: -7532591099173756436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_3
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1297
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690c40ff1060bc360800000000000000
+      internalID: 7190847835670364310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_4
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1303
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2f5a270fbdb0df0800000000000000
+      internalID: -212834731607854355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_5
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1304
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd840b8fde2f61e20800000000000000
+      internalID: 3321108879125792988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_6
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 1297
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d266b432d799380800000000000000
+      internalID: -8963995992761946721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_7
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1169
+        width: 11
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3bf52f6b0dfe010800000000000000
+      internalID: 1220423508209677283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1238
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b24d3353a343ed80800000000000000
+      internalID: -8222654125893139792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_9
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1243
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04659eaae0e27440800000000000000
+      internalID: 4932251840480109583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_10
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 1174
+        width: 8
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6d87f10b9ce4f00800000000000000
+      internalID: 1103040717031790288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_11
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1169
+        width: 9
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc8643f9aaa11f20800000000000000
+      internalID: 3391679641294376140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_12
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1174
+        width: 9
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2308a8031fc1e1130800000000000000
+      internalID: 3539298179386867762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_13
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1231
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c5eee6979c93ba0800000000000000
+      internalID: -6108629896162026477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_14
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1169
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b29b334e7a45c210800000000000000
+      internalID: 1352569169249014455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_15
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 1176
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c81d4547ea84d340800000000000000
+      internalID: 4887684221508589763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_16
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1178
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d85d9732aecc7f10800000000000000
+      internalID: 2268915508400969944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_17
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1165
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f82caa2efe2da38d0800000000000000
+      internalID: -2865746285126040945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_18
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1167
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9893853e14e9e4000800000000000000
+      internalID: 22129054007703945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_19
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 1167
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18893379613a0acd0800000000000000
+      internalID: -2548858071670351743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_20
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1101
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c852bae782cb7c0800000000000000
+      internalID: -4054321040037934026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_21
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1102
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3dbba26ab5f3150800000000000000
+      internalID: 5854498809844585383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_22
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1103
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4966894ae8255b20800000000000000
+      internalID: 3122446903372310861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_23
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1105
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78154944b6b293da0800000000000000
+      internalID: -5964688491763445369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_24
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1109
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec428ca4c204b1650800000000000000
+      internalID: 6204623470610359502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_25
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1114
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1747ca8aa0f7833c0800000000000000
+      internalID: -4379610953861532559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_26
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1106
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5473005c8282560800000000000000
+      internalID: 7289120823476438514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_27
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1111
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759b4c4554a702ba0800000000000000
+      internalID: -6115753855775622825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_28
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1037
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdcfa96e51ce47e60800000000000000
+      internalID: 7959246020277894367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_29
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1034
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2fd7b1242b5cae0800000000000000
+      internalID: -1529620501423590661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_30
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 1035
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61319a4c30e0dd50800000000000000
+      internalID: 6760149590236803438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_31
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 1039
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105f1615eaa2e1f10800000000000000
+      internalID: 2242276592655136001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_32
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 1040
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea88f3a14aa18700800000000000000
+      internalID: 540900629161741030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_33
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 1041
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7517cd22b2d48e170800000000000000
+      internalID: 8207895168546533719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_34
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 1040
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad55775881973e30800000000000000
+      internalID: 4483211968839507375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_35
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 1039
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f62bf54ea8b78aa0800000000000000
+      internalID: -6158750906767956231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_36
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 913
+        width: 9
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3de014b8ee05d90800000000000000
+      internalID: -7110921529758657584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_37
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 974
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69095a5ede66d15e0800000000000000
+      internalID: -1937279092753330026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_38
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 975
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2093cd2a60cf31f0800000000000000
+      internalID: -1062919424769290194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_39
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 977
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32ea061875d17200800000000000000
+      internalID: 176156572186763836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_40
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 976
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3870845a9e5b5d0800000000000000
+      internalID: -3047272676758944809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_41
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 976
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95923d0c0149f3a90800000000000000
+      internalID: -7331978868660426407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_42
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 976
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a98c68a35826140800000000000000
+      internalID: 4711474646598851104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_43
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 977
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe41420169526860800000000000000
+      internalID: 7521672600846683897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_44
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 912
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89912ebe25a41f040800000000000000
+      internalID: 4679603207819893144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_45
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 913
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1183e8a61dcc08cc0800000000000000
+      internalID: -3710740893145352175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_46
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 917
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b014ecf5766238ed0800000000000000
+      internalID: -2413042749909614325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_47
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 914
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eea72016ea42c280800000000000000
+      internalID: -9024568351323083037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_48
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 912
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a182ac1d86a4e90f0800000000000000
+      internalID: -1108366644229822438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_49
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 914
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240bd0e1f3847bb00800000000000000
+      internalID: 844222891079610434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_50
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 917
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1554a0e310de98f80800000000000000
+      internalID: -8103685464884886191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_51
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 909
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c02c2a05b49c720800000000000000
+      internalID: 2866905447498124405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_52
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 845
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bed8f11ac7c268c0800000000000000
+      internalID: -4007421047707476296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_53
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 846
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16fd3a885789b390800000000000000
+      internalID: -7802056065096485348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_54
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 847
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9459e6b7b60f4c8a0800000000000000
+      internalID: -6285634835479358135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_55
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 849
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ba4b8ab0ff41290800000000000000
+      internalID: -7920425419097724015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_56
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 848
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6891b1081e5076e0800000000000000
+      internalID: -1841868790393890705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_57
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 847
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e26f7e33f757da0800000000000000
+      internalID: -5947707871961141746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_58
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 848
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848368e38d2b4d2d0800000000000000
+      internalID: -3254779988850362296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_59
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 849
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9b6ee3c3a75cd40800000000000000
+      internalID: 5604019710504385008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_60
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 782
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4f0b3c280f8d790800000000000000
+      internalID: -7504984334593362709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_61
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 782
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b610dceb89e5f71e0800000000000000
+      internalID: -2197934083004366485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_62
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 784
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0293da38c506450800000000000000
+      internalID: 6079961217566843043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_63
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 785
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181cd02be7afc95e0800000000000000
+      internalID: -1901369520597122687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_64
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 784
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bf091e9cb36acc0800000000000000
+      internalID: -3700204305579443454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_65
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 782
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c0c91caf58d7960800000000000000
+      internalID: 7601379058107812887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_66
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 781
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fe6b349e14e64c0800000000000000
+      internalID: -4292420924718256353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_67
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 780
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e7b3d67caa54eb0800000000000000
+      internalID: -4736191659602379119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_68
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 781
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ed8b491f1994e90800000000000000
+      internalID: -7040936075648770408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_69
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 657
+        width: 9
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e481595c22c64e860800000000000000
+      internalID: 7558284971234105422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_70
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 656
+        width: 10
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feacfd510d3b1cd60800000000000000
+      internalID: 7908800126940859119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_71
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 717
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789f5ece029fa1640800000000000000
+      internalID: 5051623851858196871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_72
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 655
+        width: 13
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfe308bed6f32e10800000000000000
+      internalID: 2171850881753149366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_73
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 653
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c48f724d90ed8e0800000000000000
+      internalID: -1666884005272204170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_74
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 657
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87f65c6144b45330800000000000000
+      internalID: 3698779387061532559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_75
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 653
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99212662d5671ddb0800000000000000
+      internalID: -4768900387960647015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_76
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 656
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a1bc71757acc7b0800000000000000
+      internalID: -5202599477016585569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_77
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 652
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2faa9296c426d1ca0800000000000000
+      internalID: -6044567044539962638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_78
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 654
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2294356993015850800000000000000
+      internalID: 6363871705814045231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_79
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 650
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f72c06f56b25e40800000000000000
+      internalID: 5643773803810160471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_80
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 652
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558c56f3f6ef021e0800000000000000
+      internalID: -2224498462162565035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_81
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 657
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbaa2ac60b745d740800000000000000
+      internalID: 5176122169794669244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_82
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 653
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112fcc56044e5c9f0800000000000000
+      internalID: -448701622616526319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_83
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 655
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085f4c296b089bc00800000000000000
+      internalID: 916905520781391232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_84
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 655
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a894dd9e44ef10fd0800000000000000
+      internalID: -2377339556340086390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_85
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 589
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc4b482ff6856a70800000000000000
+      internalID: 8819603875725790415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_86
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 588
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28f6aa9e11593c60800000000000000
+      internalID: 7798353421654226988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_87
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 529
+        width: 66
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c78e2e0fa90d6130800000000000000
+      internalID: 3561513527781787585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_88
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 588
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b440acde95599ddd0800000000000000
+      internalID: -2460771507907197877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_89
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 588
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7757bc7d32ab63b0800000000000000
+      internalID: -5518138533443315843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_90
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 588
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a861372ec4748770800000000000000
+      internalID: 8612136816208865440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_91
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 588
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87bdbf73cf33d2920800000000000000
+      internalID: 2967084887871052664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_92
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 588
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c49a5defe2e57e0800000000000000
+      internalID: -1774929531096183740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_93
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 589
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f625d8b68ad7d850800000000000000
+      internalID: 6401825667491899126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_94
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 525
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5738ed6c95971bcc0800000000000000
+      internalID: -3697040392598944907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_95
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 536
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972188a325868b3f0800000000000000
+      internalID: -884842624399699335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_96
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 535
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd3e010e0dbb09f0800000000000000
+      internalID: -501099065676775985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_97
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 462
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b63bfdfd6457d60800000000000000
+      internalID: 7887288249754020699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_98
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 464
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec562c10a5bf2f8c0800000000000000
+      internalID: -3966831957764839986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_99
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 472
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d65a9098a5dfefa0800000000000000
+      internalID: -5769157677681060139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_100
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 472
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d9c2d35dc8a59e0800000000000000
+      internalID: -1631837067486126796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_101
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 401
+        width: 9
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722b733cf97b1b410800000000000000
+      internalID: 1491174848439235111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_102
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 460
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1bfdc06f61b2fc00800000000000000
+      internalID: 933003164742712094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_103
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 397
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ca3353a8a81b350800000000000000
+      internalID: 6030753702228503649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_104
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 398
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca939455da3b2b430800000000000000
+      internalID: 3797294992868325804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_105
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 333
+        width: 9
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf579a1e13d48b0e0800000000000000
+      internalID: -2253966736864217604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_106
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 333
+        width: 10
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672acfaeec7c5efd0800000000000000
+      internalID: -2313223142065266058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_107
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 401
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c547c9e84013db350800000000000000
+      internalID: 6034032971388580956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_108
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 397
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0423391dcc2ddc0800000000000000
+      internalID: -3615602350335311688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_109
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 401
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ab74d643604ca00800000000000000
+      internalID: 775751858056051359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_110
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 397
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b733cf6a5b39bbd10800000000000000
+      internalID: 2142468456144712571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_111
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 333
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e6bd22ea493c950800000000000000
+      internalID: 6468176965464190477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_112
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 331
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3f22eea1fbccb10800000000000000
+      internalID: 2003186056658351060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_113
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 333
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7241c72d9598d6e50800000000000000
+      internalID: 6804245630903129127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_114
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 333
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f30daf114a4a0c0800000000000000
+      internalID: -4565343725117489268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_115
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 269
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231c96e3d8fb5eff0800000000000000
+      internalID: -7389211012775630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_116
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 266
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411e148e5347dccb0800000000000000
+      internalID: -4842086249474694892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_117
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 269
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d05fae3b3e595350800000000000000
+      internalID: 6005935186623025368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_118
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 271
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5252e2d2605ec00800000000000000
+      internalID: 929155689239356914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_119
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 272
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871ed868b7fcd8730800000000000000
+      internalID: 4003083773247611256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_120
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 278
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e94db03d86882eb0800000000000000
+      internalID: -4744394266468595228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_121
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 278
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ecdf47d22eb0a450800000000000000
+      internalID: 6098082952310152423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_122
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 275
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e33182875d0cc270800000000000000
+      internalID: 8272001285075579876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_123
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 275
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b0f59bd87243680800000000000000
+      internalID: -8776346284184368370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_124
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 272
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abecfa7ee775cb290800000000000000
+      internalID: -7873321845985915206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_125
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 271
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8568a874f2a3bda0800000000000000
+      internalID: -5930217113436789361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_126
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 271
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7266b42966659b0800000000000000
+      internalID: -5091769550179522655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_127
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 271
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a451a489a7d35cf70800000000000000
+      internalID: 9206832609979143498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_128
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 208
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676b1f85a8c6a6e30800000000000000
+      internalID: 4497526519336384118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_129
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 210
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4c5d72c37eccd90800000000000000
+      internalID: -7076026668953516813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_130
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 216
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc76d835c304cb10800000000000000
+      internalID: 2000728280056364287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_131
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 216
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f206a88318a0e00800000000000000
+      internalID: 1011763146137808703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_132
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 217
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b5ab7028ee609e0800000000000000
+      internalID: -1655373570769265761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_133
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 216
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd0cf0be9fc0bd80800000000000000
+      internalID: -8236855437979546166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_134
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 217
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1845dc6c88f485870800000000000000
+      internalID: 8671768531371381889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_135
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 216
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89d134bc3f33b330800000000000000
+      internalID: 3725390846719285644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_136
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 216
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d84692d83dc43860800000000000000
+      internalID: 7508852122668386512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_137
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 216
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a364d1c76e3854fc0800000000000000
+      internalID: -3511255308517423558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_138
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 216
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e23fa24e0ed9c20800000000000000
+      internalID: 3214972979590147608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_139
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 145
+        width: 11
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c32b8e16fc05aa60800000000000000
+      internalID: 7684562590391542727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_140
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 206
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d71a40a89108e22b0800000000000000
+      internalID: -5607403638851591811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_141
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 144
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4a91409074562b0800000000000000
+      internalID: -5591985258261535508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_142
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 147
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad76ccb25708c840800000000000000
+      internalID: 5244449818008780199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_143
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 150
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c69fb23fb6322e0800000000000000
+      internalID: -2151757504793973733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_144
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 151
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b40df0e8452e8ae0800000000000000
+      internalID: -1545256627198950219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_145
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 149
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39eabee4fb7ec650800000000000000
+      internalID: 6255073224371661115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_146
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 151
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d165e7fa1606fe0800000000000000
+      internalID: -1197850094513808001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_147
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 153
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae44e620491330b0800000000000000
+      internalID: -5750224535900893532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_148
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 153
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6eaab05765933f0800000000000000
+      internalID: -920609588113643845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_149
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 151
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c94e7b06691419b0800000000000000
+      internalID: -5110431751088485948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_150
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 150
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a9e60463f240880800000000000000
+      internalID: -8645733474588779894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_151
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 145
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c0fdfc16bdd0f90800000000000000
+      internalID: -6985686233835959159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_152
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 150
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174dd3bc55ab295d0800000000000000
+      internalID: -3057176319386332047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_153
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 141
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1e92c44e3fdeef0800000000000000
+      internalID: -77137456739524161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_154
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 77
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63f0ae86569cbc40800000000000000
+      internalID: 5529459741008393067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_155
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 78
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c9f5f51c9292760800000000000000
+      internalID: 7433518570457242661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_156
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 79
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72dca087e548d6c0800000000000000
+      internalID: -4118464998631746947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_157
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 81
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6476aac64747b10800000000000000
+      internalID: 1978334146386675421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_158
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 86
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89cc613900c928170800000000000000
+      internalID: 8179271399539920024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_159
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 88
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9734f4fd8f4edf4b0800000000000000
+      internalID: -5404912220225191047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_160
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 88
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4f0ccea9bb8eab0800000000000000
+      internalID: -4978523113986657050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_161
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 88
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25f0f6f763015d00800000000000000
+      internalID: 959551940666127660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_162
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 88
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fdc19a22e64ea40800000000000000
+      internalID: 5396559348641881962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_163
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 86
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2cd491e80072360800000000000000
+      internalID: 7144679944156463816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_164
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 81
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe219b3b99982b090800000000000000
+      internalID: -8020196693155179793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_165
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 80
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b270598d13646e0b0800000000000000
+      internalID: -5699791098489796821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_166
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 81
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1345fb9def3cfaac0800000000000000
+      internalID: -3841636457781439439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_167
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 17
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb41552b7e2160a30800000000000000
+      internalID: 4181050090398749883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_168
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 13
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0056926a57c932000800000000000000
+      internalID: 10023653297710336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_169
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 9
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608073993b60aec30800000000000000
+      internalID: 4389328155265402886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_170
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 3
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c566ed952005300800000000000000
+      internalID: 238693365257231363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_171
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 3
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c218b704425ebc5e0800000000000000
+      internalID: -1888163674888371924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_172
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 3
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242789102b6088590800000000000000
+      internalID: -7671874603624926654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloody_Arm_173
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 4
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f351c6187ff7859f0800000000000000
+      internalID: -479492659309963969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bloody_Arm_0: 3535896218754775925
+      Bloody_Arm_1: 5192752103716268723
+      Bloody_Arm_10: 1103040717031790288
+      Bloody_Arm_100: -1631837067486126796
+      Bloody_Arm_101: 1491174848439235111
+      Bloody_Arm_102: 933003164742712094
+      Bloody_Arm_103: 6030753702228503649
+      Bloody_Arm_104: 3797294992868325804
+      Bloody_Arm_105: -2253966736864217604
+      Bloody_Arm_106: -2313223142065266058
+      Bloody_Arm_107: 6034032971388580956
+      Bloody_Arm_108: -3615602350335311688
+      Bloody_Arm_109: 775751858056051359
+      Bloody_Arm_11: 3391679641294376140
+      Bloody_Arm_110: 2142468456144712571
+      Bloody_Arm_111: 6468176965464190477
+      Bloody_Arm_112: 2003186056658351060
+      Bloody_Arm_113: 6804245630903129127
+      Bloody_Arm_114: -4565343725117489268
+      Bloody_Arm_115: -7389211012775630
+      Bloody_Arm_116: -4842086249474694892
+      Bloody_Arm_117: 6005935186623025368
+      Bloody_Arm_118: 929155689239356914
+      Bloody_Arm_119: 4003083773247611256
+      Bloody_Arm_12: 3539298179386867762
+      Bloody_Arm_120: -4744394266468595228
+      Bloody_Arm_121: 6098082952310152423
+      Bloody_Arm_122: 8272001285075579876
+      Bloody_Arm_123: -8776346284184368370
+      Bloody_Arm_124: -7873321845985915206
+      Bloody_Arm_125: -5930217113436789361
+      Bloody_Arm_126: -5091769550179522655
+      Bloody_Arm_127: 9206832609979143498
+      Bloody_Arm_128: 4497526519336384118
+      Bloody_Arm_129: -7076026668953516813
+      Bloody_Arm_13: -6108629896162026477
+      Bloody_Arm_130: 2000728280056364287
+      Bloody_Arm_131: 1011763146137808703
+      Bloody_Arm_132: -1655373570769265761
+      Bloody_Arm_133: -8236855437979546166
+      Bloody_Arm_134: 8671768531371381889
+      Bloody_Arm_135: 3725390846719285644
+      Bloody_Arm_136: 7508852122668386512
+      Bloody_Arm_137: -3511255308517423558
+      Bloody_Arm_138: 3214972979590147608
+      Bloody_Arm_139: 7684562590391542727
+      Bloody_Arm_14: 1352569169249014455
+      Bloody_Arm_140: -5607403638851591811
+      Bloody_Arm_141: -5591985258261535508
+      Bloody_Arm_142: 5244449818008780199
+      Bloody_Arm_143: -2151757504793973733
+      Bloody_Arm_144: -1545256627198950219
+      Bloody_Arm_145: 6255073224371661115
+      Bloody_Arm_146: -1197850094513808001
+      Bloody_Arm_147: -5750224535900893532
+      Bloody_Arm_148: -920609588113643845
+      Bloody_Arm_149: -5110431751088485948
+      Bloody_Arm_15: 4887684221508589763
+      Bloody_Arm_150: -8645733474588779894
+      Bloody_Arm_151: -6985686233835959159
+      Bloody_Arm_152: -3057176319386332047
+      Bloody_Arm_153: -77137456739524161
+      Bloody_Arm_154: 5529459741008393067
+      Bloody_Arm_155: 7433518570457242661
+      Bloody_Arm_156: -4118464998631746947
+      Bloody_Arm_157: 1978334146386675421
+      Bloody_Arm_158: 8179271399539920024
+      Bloody_Arm_159: -5404912220225191047
+      Bloody_Arm_16: 2268915508400969944
+      Bloody_Arm_160: -4978523113986657050
+      Bloody_Arm_161: 959551940666127660
+      Bloody_Arm_162: 5396559348641881962
+      Bloody_Arm_163: 7144679944156463816
+      Bloody_Arm_164: -8020196693155179793
+      Bloody_Arm_165: -5699791098489796821
+      Bloody_Arm_166: -3841636457781439439
+      Bloody_Arm_167: 4181050090398749883
+      Bloody_Arm_168: 10023653297710336
+      Bloody_Arm_169: 4389328155265402886
+      Bloody_Arm_17: -2865746285126040945
+      Bloody_Arm_170: 238693365257231363
+      Bloody_Arm_171: -1888163674888371924
+      Bloody_Arm_172: -7671874603624926654
+      Bloody_Arm_173: -479492659309963969
+      Bloody_Arm_18: 22129054007703945
+      Bloody_Arm_19: -2548858071670351743
+      Bloody_Arm_2: -7532591099173756436
+      Bloody_Arm_20: -4054321040037934026
+      Bloody_Arm_21: 5854498809844585383
+      Bloody_Arm_22: 3122446903372310861
+      Bloody_Arm_23: -5964688491763445369
+      Bloody_Arm_24: 6204623470610359502
+      Bloody_Arm_25: -4379610953861532559
+      Bloody_Arm_26: 7289120823476438514
+      Bloody_Arm_27: -6115753855775622825
+      Bloody_Arm_28: 7959246020277894367
+      Bloody_Arm_29: -1529620501423590661
+      Bloody_Arm_3: 7190847835670364310
+      Bloody_Arm_30: 6760149590236803438
+      Bloody_Arm_31: 2242276592655136001
+      Bloody_Arm_32: 540900629161741030
+      Bloody_Arm_33: 8207895168546533719
+      Bloody_Arm_34: 4483211968839507375
+      Bloody_Arm_35: -6158750906767956231
+      Bloody_Arm_36: -7110921529758657584
+      Bloody_Arm_37: -1937279092753330026
+      Bloody_Arm_38: -1062919424769290194
+      Bloody_Arm_39: 176156572186763836
+      Bloody_Arm_4: -212834731607854355
+      Bloody_Arm_40: -3047272676758944809
+      Bloody_Arm_41: -7331978868660426407
+      Bloody_Arm_42: 4711474646598851104
+      Bloody_Arm_43: 7521672600846683897
+      Bloody_Arm_44: 4679603207819893144
+      Bloody_Arm_45: -3710740893145352175
+      Bloody_Arm_46: -2413042749909614325
+      Bloody_Arm_47: -9024568351323083037
+      Bloody_Arm_48: -1108366644229822438
+      Bloody_Arm_49: 844222891079610434
+      Bloody_Arm_5: 3321108879125792988
+      Bloody_Arm_50: -8103685464884886191
+      Bloody_Arm_51: 2866905447498124405
+      Bloody_Arm_52: -4007421047707476296
+      Bloody_Arm_53: -7802056065096485348
+      Bloody_Arm_54: -6285634835479358135
+      Bloody_Arm_55: -7920425419097724015
+      Bloody_Arm_56: -1841868790393890705
+      Bloody_Arm_57: -5947707871961141746
+      Bloody_Arm_58: -3254779988850362296
+      Bloody_Arm_59: 5604019710504385008
+      Bloody_Arm_6: -8963995992761946721
+      Bloody_Arm_60: -7504984334593362709
+      Bloody_Arm_61: -2197934083004366485
+      Bloody_Arm_62: 6079961217566843043
+      Bloody_Arm_63: -1901369520597122687
+      Bloody_Arm_64: -3700204305579443454
+      Bloody_Arm_65: 7601379058107812887
+      Bloody_Arm_66: -4292420924718256353
+      Bloody_Arm_67: -4736191659602379119
+      Bloody_Arm_68: -7040936075648770408
+      Bloody_Arm_69: 7558284971234105422
+      Bloody_Arm_7: 1220423508209677283
+      Bloody_Arm_70: 7908800126940859119
+      Bloody_Arm_71: 5051623851858196871
+      Bloody_Arm_72: 2171850881753149366
+      Bloody_Arm_73: -1666884005272204170
+      Bloody_Arm_74: 3698779387061532559
+      Bloody_Arm_75: -4768900387960647015
+      Bloody_Arm_76: -5202599477016585569
+      Bloody_Arm_77: -6044567044539962638
+      Bloody_Arm_78: 6363871705814045231
+      Bloody_Arm_79: 5643773803810160471
+      Bloody_Arm_8: -8222654125893139792
+      Bloody_Arm_80: -2224498462162565035
+      Bloody_Arm_81: 5176122169794669244
+      Bloody_Arm_82: -448701622616526319
+      Bloody_Arm_83: 916905520781391232
+      Bloody_Arm_84: -2377339556340086390
+      Bloody_Arm_85: 8819603875725790415
+      Bloody_Arm_86: 7798353421654226988
+      Bloody_Arm_87: 3561513527781787585
+      Bloody_Arm_88: -2460771507907197877
+      Bloody_Arm_89: -5518138533443315843
+      Bloody_Arm_9: 4932251840480109583
+      Bloody_Arm_90: 8612136816208865440
+      Bloody_Arm_91: 2967084887871052664
+      Bloody_Arm_92: -1774929531096183740
+      Bloody_Arm_93: 6401825667491899126
+      Bloody_Arm_94: -3697040392598944907
+      Bloody_Arm_95: -884842624399699335
+      Bloody_Arm_96: -501099065676775985
+      Bloody_Arm_97: 7887288249754020699
+      Bloody_Arm_98: -3966831957764839986
+      Bloody_Arm_99: -5769157677681060139
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

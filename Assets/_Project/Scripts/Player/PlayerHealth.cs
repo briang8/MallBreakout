@@ -4,11 +4,17 @@ using System;
 
 public class PlayerHealth : MonoBehaviour, IDamageable
 {
+    private static readonly int IsDeadHash = Animator.StringToHash("IsDead");
+
     [SerializeField] private int maxHealth = 100;
     private int _currentHealth;
+    private bool _isDead;
+    private Animator _animator;
 
     public static event Action<int, int> OnHealthChanged; // (current, max)
     public static event Action OnPlayerDied;
+
+    public bool IsDead => _isDead;
 
     public int GetCurrentHealthForTesting() => _currentHealth;
 
@@ -26,38 +32,42 @@ public class PlayerHealth : MonoBehaviour, IDamageable
     private void Awake()
     {
         _currentHealth = maxHealth;
+        _animator = GetComponent<Animator>();
     }
 
     public void TakeDamage(int amount)
     {
-        if (_currentHealth <= 0) return;
+        if (_isDead || _currentHealth <= 0) return;
 
         _currentHealth -= amount;
-         _currentHealth = Mathf.Max(_currentHealth, 0);
+        _currentHealth = Mathf.Max(_currentHealth, 0);
 
-    if (AudioManager.Instance != null) AudioManager.Instance.PlayPlayerHit();
-    OnHealthChanged?.Invoke(_currentHealth, maxHealth);
+        if (AudioManager.Instance != null) AudioManager.Instance.PlayPlayerHit();
+        OnHealthChanged?.Invoke(_currentHealth, maxHealth);
 
-    if (_currentHealth <= 0)
-    {
-        Die();
-    }
+        if (_currentHealth <= 0)
+        {
+            Die();
+        }
     }
 
     private void Die()
     {
-    OnPlayerDied?.Invoke();
-    if (SaveManager.Instance != null)
-    {
-        SaveManager.Instance.CurrentSave.playerStats.totalDeaths++;
-        SaveManager.Instance.Save();
-    }
+        _isDead = true;
+        if (_animator != null) _animator.SetBool(IsDeadHash, true);
+
+        OnPlayerDied?.Invoke();
+        if (SaveManager.Instance != null)
+        {
+            SaveManager.Instance.CurrentSave.playerStats.totalDeaths++;
+            SaveManager.Instance.Save();
+        }
     }
 
     public void Heal(int amount)
-         {
-            _currentHealth = Mathf.Min(_currentHealth + amount, maxHealth);
-            OnHealthChanged?.Invoke(_currentHealth, maxHealth);
-         }
-
+    {
+        if (_isDead) return;
+        _currentHealth = Mathf.Min(_currentHealth + amount, maxHealth);
+        OnHealthChanged?.Invoke(_currentHealth, maxHealth);
+    }
 }

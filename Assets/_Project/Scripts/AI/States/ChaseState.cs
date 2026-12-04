@@ -6,7 +6,11 @@ public class ChaseState : IEnemyState
 
     public void Update(EnemyBase enemy)
     {
-        if (enemy.PlayerTarget == null) return;
+        if (enemy.PlayerTarget == null || enemy.PlayerIsDead)
+        {
+            enemy.ChangeState(new IdleState());
+            return;
+        }
 
         float distance = Vector2.Distance(enemy.transform.position, enemy.PlayerTarget.position);
 
@@ -25,15 +29,16 @@ public class ChaseState : IEnemyState
         Vector2 direction = (enemy.PlayerTarget.position - enemy.transform.position).normalized;
         Vector2 nextPosition = (Vector2)enemy.transform.position + direction * enemy.MoveSpeed * Time.deltaTime;
 
+        bool moved = false;
         if (!enemy.IsBlocked(nextPosition))
         {
             enemy.transform.position = nextPosition;
+            moved = true;
         }
 
-        enemy.FaceDirection(direction.x);
-
-        Animator anim = enemy.GetComponent<Animator>();
-        if (anim != null) anim.SetFloat("Speed", enemy.MoveSpeed);
+        // Face the player even when blocked, but only play the walk cycle if actually moving.
+        enemy.Face(direction);
+        enemy.SetMoveSpeed(moved ? enemy.MoveSpeed : 0f);
     }
 
     public void Exit(EnemyBase enemy) { }

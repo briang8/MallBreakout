@@ -1,0 +1,2195 @@
+fileFormatVersion: 2
+guid: 5f9d07bc06b673c499bdbfd907b9cf5d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3006465705389078613
+    second: Zombie_Brute_0
+  - first:
+      213: 7129500846126209553
+    second: Zombie_Brute_1
+  - first:
+      213: 8196736539372547955
+    second: Zombie_Brute_2
+  - first:
+      213: -381620057253628602
+    second: Zombie_Brute_3
+  - first:
+      213: 2153615536994669799
+    second: Zombie_Brute_4
+  - first:
+      213: 2769785541667526956
+    second: Zombie_Brute_5
+  - first:
+      213: -953150134806832932
+    second: Zombie_Brute_6
+  - first:
+      213: 1674213954863323311
+    second: Zombie_Brute_7
+  - first:
+      213: -3822093141257486324
+    second: Zombie_Brute_8
+  - first:
+      213: 430414073742077797
+    second: Zombie_Brute_9
+  - first:
+      213: 495265655038029185
+    second: Zombie_Brute_10
+  - first:
+      213: -6667676832017700815
+    second: Zombie_Brute_11
+  - first:
+      213: 7843116937924613584
+    second: Zombie_Brute_12
+  - first:
+      213: 3642799455023388820
+    second: Zombie_Brute_13
+  - first:
+      213: -8464678828734424373
+    second: Zombie_Brute_14
+  - first:
+      213: 7293991398619486889
+    second: Zombie_Brute_15
+  - first:
+      213: -2551452711238383082
+    second: Zombie_Brute_16
+  - first:
+      213: 4436217311353540316
+    second: Zombie_Brute_17
+  - first:
+      213: 6746116459170097593
+    second: Zombie_Brute_18
+  - first:
+      213: 508323823026150987
+    second: Zombie_Brute_19
+  - first:
+      213: -1404293423036313581
+    second: Zombie_Brute_20
+  - first:
+      213: 3005579001287739387
+    second: Zombie_Brute_21
+  - first:
+      213: -1092283438834883733
+    second: Zombie_Brute_22
+  - first:
+      213: -5974714777688248530
+    second: Zombie_Brute_23
+  - first:
+      213: -4386238045077924391
+    second: Zombie_Brute_24
+  - first:
+      213: -213610045106368361
+    second: Zombie_Brute_25
+  - first:
+      213: 8550421831582930111
+    second: Zombie_Brute_26
+  - first:
+      213: 2155310366441722524
+    second: Zombie_Brute_27
+  - first:
+      213: -1908393890408900590
+    second: Zombie_Brute_28
+  - first:
+      213: 897853889454971642
+    second: Zombie_Brute_29
+  - first:
+      213: 2644818883728731048
+    second: Zombie_Brute_30
+  - first:
+      213: 3929580862520667309
+    second: Zombie_Brute_31
+  - first:
+      213: -5685504420438706307
+    second: Zombie_Brute_32
+  - first:
+      213: -4546832914782670815
+    second: Zombie_Brute_33
+  - first:
+      213: -5802310807864086011
+    second: Zombie_Brute_34
+  - first:
+      213: -1508030191212502592
+    second: Zombie_Brute_35
+  - first:
+      213: 716054770009993884
+    second: Zombie_Brute_36
+  - first:
+      213: -8595828499623975784
+    second: Zombie_Brute_37
+  - first:
+      213: 4700548499766906052
+    second: Zombie_Brute_38
+  - first:
+      213: -2161630484838474751
+    second: Zombie_Brute_39
+  - first:
+      213: 321181652246240899
+    second: Zombie_Brute_40
+  - first:
+      213: -7618795043819967196
+    second: Zombie_Brute_41
+  - first:
+      213: -1633667380438051314
+    second: Zombie_Brute_42
+  - first:
+      213: -6654022189936648482
+    second: Zombie_Brute_43
+  - first:
+      213: -3058288897298359293
+    second: Zombie_Brute_44
+  - first:
+      213: -3234830812008766080
+    second: Zombie_Brute_45
+  - first:
+      213: -6744615669383941424
+    second: Zombie_Brute_46
+  - first:
+      213: 8538926215494196781
+    second: Zombie_Brute_47
+  - first:
+      213: 3399788686663299673
+    second: Zombie_Brute_48
+  - first:
+      213: 80011978699795377
+    second: Zombie_Brute_49
+  - first:
+      213: 7957607922652676329
+    second: Zombie_Brute_50
+  - first:
+      213: -4477033034173944108
+    second: Zombie_Brute_51
+  - first:
+      213: 6271996454559445426
+    second: Zombie_Brute_52
+  - first:
+      213: -9117711539285126955
+    second: Zombie_Brute_53
+  - first:
+      213: 3535011929680341761
+    second: Zombie_Brute_54
+  - first:
+      213: 1365653286210470433
+    second: Zombie_Brute_55
+  - first:
+      213: 8729896434014327873
+    second: Zombie_Brute_56
+  - first:
+      213: 5881561501580466159
+    second: Zombie_Brute_57
+  - first:
+      213: -4218763659627153761
+    second: Zombie_Brute_58
+  - first:
+      213: -2981209699257621919
+    second: Zombie_Brute_59
+  - first:
+      213: -5877211545948883486
+    second: Zombie_Brute_60
+  - first:
+      213: 5335976761240044958
+    second: Zombie_Brute_61
+  - first:
+      213: -372566349948252121
+    second: Zombie_Brute_62
+  - first:
+      213: -4768531754323318976
+    second: Zombie_Brute_63
+  - first:
+      213: 6973538436427343703
+    second: Zombie_Brute_64
+  - first:
+      213: -500270282851180427
+    second: Zombie_Brute_65
+  - first:
+      213: 2621310406434878103
+    second: Zombie_Brute_66
+  - first:
+      213: -7816856136525983545
+    second: Zombie_Brute_67
+  - first:
+      213: 5643726650800035490
+    second: Zombie_Brute_68
+  - first:
+      213: 3284063477566574339
+    second: Zombie_Brute_69
+  - first:
+      213: -8138569112761445115
+    second: Zombie_Brute_70
+  - first:
+      213: 8293565110018251264
+    second: Zombie_Brute_71
+  - first:
+      213: 1308611917820981544
+    second: Zombie_Brute_72
+  - first:
+      213: -7430541382304228664
+    second: Zombie_Brute_73
+  - first:
+      213: -977803878904287766
+    second: Zombie_Brute_74
+  - first:
+      213: 5900899571806357150
+    second: Zombie_Brute_75
+  - first:
+      213: -7058444674644642063
+    second: Zombie_Brute_76
+  - first:
+      213: -7259586041044820655
+    second: Zombie_Brute_77
+  - first:
+      213: 7602617631192088301
+    second: Zombie_Brute_78
+  - first:
+      213: -6877465620822520289
+    second: Zombie_Brute_79
+  - first:
+      213: -4137968498471143972
+    second: Zombie_Brute_80
+  - first:
+      213: -3933523327141800122
+    second: Zombie_Brute_81
+  - first:
+      213: -1340353608435530643
+    second: Zombie_Brute_82
+  - first:
+      213: -6272085710330550831
+    second: Zombie_Brute_83
+  - first:
+      213: -4679490746234021417
+    second: Zombie_Brute_84
+  - first:
+      213: 8361694052812348904
+    second: Zombie_Brute_85
+  - first:
+      213: 7186903275859547018
+    second: Zombie_Brute_86
+  - first:
+      213: 4433158499642342781
+    second: Zombie_Brute_87
+  - first:
+      213: -2160273079051432692
+    second: Zombie_Brute_88
+  - first:
+      213: 4561138074107944385
+    second: Zombie_Brute_89
+  - first:
+      213: 8874859061249072166
+    second: Zombie_Brute_90
+  - first:
+      213: -4492227831798379718
+    second: Zombie_Brute_91
+  - first:
+      213: 6261938564965796316
+    second: Zombie_Brute_92
+  - first:
+      213: 2875009659048561794
+    second: Zombie_Brute_93
+  - first:
+      213: 2533949970943173323
+    second: Zombie_Brute_94
+  - first:
+      213: 8987853703540661732
+    second: Zombie_Brute_95
+  - first:
+      213: -8726911172930504403
+    second: Zombie_Brute_96
+  - first:
+      213: -6154846465052418941
+    second: Zombie_Brute_97
+  - first:
+      213: -2435927205322652985
+    second: Zombie_Brute_98
+  - first:
+      213: -6737127373695186565
+    second: Zombie_Brute_99
+  - first:
+      213: 7890390103121296154
+    second: Zombie_Brute_100
+  - first:
+      213: -2896842051378519176
+    second: Zombie_Brute_101
+  - first:
+      213: 1368363283618689182
+    second: Zombie_Brute_102
+  - first:
+      213: 4802333147029562872
+    second: Zombie_Brute_103
+  - first:
+      213: -9084120049422812953
+    second: Zombie_Brute_104
+  - first:
+      213: 4298096785573073445
+    second: Zombie_Brute_105
+  - first:
+      213: 3216787341707988598
+    second: Zombie_Brute_106
+  - first:
+      213: -214272262204678392
+    second: Zombie_Brute_107
+  - first:
+      213: -4286050367969906153
+    second: Zombie_Brute_108
+  - first:
+      213: -4716693078046923944
+    second: Zombie_Brute_109
+  - first:
+      213: -7221642852342857334
+    second: Zombie_Brute_110
+  - first:
+      213: -605170450535832708
+    second: Zombie_Brute_111
+  - first:
+      213: -4188954547486556770
+    second: Zombie_Brute_112
+  - first:
+      213: 4412292657083753108
+    second: Zombie_Brute_113
+  - first:
+      213: -1598204108993319583
+    second: Zombie_Brute_114
+  - first:
+      213: -5923314277179435504
+    second: Zombie_Brute_115
+  - first:
+      213: 4478363765685898509
+    second: Zombie_Brute_116
+  - first:
+      213: 7232762511818511868
+    second: Zombie_Brute_117
+  - first:
+      213: -340773767395792114
+    second: Zombie_Brute_118
+  - first:
+      213: -2350239664136721741
+    second: Zombie_Brute_119
+  - first:
+      213: -7327999411998947073
+    second: Zombie_Brute_120
+  - first:
+      213: -2366019921753243697
+    second: Zombie_Brute_121
+  - first:
+      213: 5207431529484277319
+    second: Zombie_Brute_122
+  - first:
+      213: 2844528639541262901
+    second: Zombie_Brute_123
+  - first:
+      213: 4913226369263280507
+    second: Zombie_Brute_124
+  - first:
+      213: -7823208014291906244
+    second: Zombie_Brute_125
+  - first:
+      213: -2791966190083083928
+    second: Zombie_Brute_126
+  - first:
+      213: -5276997414955516735
+    second: Zombie_Brute_127
+  - first:
+      213: -6779596668049301910
+    second: Zombie_Brute_128
+  - first:
+      213: -3307826707505710638
+    second: Zombie_Brute_129
+  - first:
+      213: -6992058964719175127
+    second: Zombie_Brute_130
+  - first:
+      213: 7693032526164941955
+    second: Zombie_Brute_131
+  - first:
+      213: -3947868305533956055
+    second: Zombie_Brute_132
+  - first:
+      213: -1016352916350046814
+    second: Zombie_Brute_133
+  - first:
+      213: 5139246029297257904
+    second: Zombie_Brute_134
+  - first:
+      213: 944361814036036464
+    second: Zombie_Brute_135
+  - first:
+      213: -2607521796519086616
+    second: Zombie_Brute_136
+  - first:
+      213: 533947999906945127
+    second: Zombie_Brute_137
+  - first:
+      213: 1949681778604062261
+    second: Zombie_Brute_138
+  - first:
+      213: 6445106551527668384
+    second: Zombie_Brute_139
+  - first:
+      213: -8741608398924176289
+    second: Zombie_Brute_140
+  - first:
+      213: -9150611212600744260
+    second: Zombie_Brute_141
+  - first:
+      213: -163696470910452659
+    second: Zombie_Brute_142
+  - first:
+      213: 3114631048133496926
+    second: Zombie_Brute_143
+  - first:
+      213: -1685635364212667909
+    second: Zombie_Brute_144
+  - first:
+      213: -3480200995314423708
+    second: Zombie_Brute_145
+  - first:
+      213: 943982740720853502
+    second: Zombie_Brute_146
+  - first:
+      213: 3370190799715110312
+    second: Zombie_Brute_147
+  - first:
+      213: -4510193180793750040
+    second: Zombie_Brute_148
+  - first:
+      213: -7321796182519206762
+    second: Zombie_Brute_149
+  - first:
+      213: 6863792886762637360
+    second: Zombie_Brute_150
+  - first:
+      213: -5438697058941801787
+    second: Zombie_Brute_151
+  - first:
+      213: 2082962816739313338
+    second: Zombie_Brute_152
+  - first:
+      213: 1992343718040728144
+    second: Zombie_Brute_153
+  - first:
+      213: -7571797998611420715
+    second: Zombie_Brute_154
+  - first:
+      213: -1990668754720466478
+    second: Zombie_Brute_155
+  - first:
+      213: -6915071270393100936
+    second: Zombie_Brute_156
+  - first:
+      213: 2354418014817750050
+    second: Zombie_Brute_157
+  - first:
+      213: -3556278710487503350
+    second: Zombie_Brute_158
+  - first:
+      213: 4353792774782157650
+    second: Zombie_Brute_159
+  - first:
+      213: -8237268128125775395
+    second: Zombie_Brute_160
+  - first:
+      213: 3117022920520725759
+    second: Zombie_Brute_161
+  - first:
+      213: -2394899362218197231
+    second: Zombie_Brute_162
+  - first:
+      213: -8870937050876602552
+    second: Zombie_Brute_163
+  - first:
+      213: -2829339234136504803
+    second: Zombie_Brute_164
+  - first:
+      213: 1615349230408606374
+    second: Zombie_Brute_165
+  - first:
+      213: 5599977327591295027
+    second: Zombie_Brute_166
+  - first:
+      213: 5608035966823383708
+    second: Zombie_Brute_167
+  - first:
+      213: 1468548556839242993
+    second: Zombie_Brute_168
+  - first:
+      213: -4366836300844884862
+    second: Zombie_Brute_169
+  - first:
+      213: -5771773313435246968
+    second: Zombie_Brute_170
+  - first:
+      213: 8636560553272689747
+    second: Zombie_Brute_171
+  - first:
+      213: 403061895332643907
+    second: Zombie_Brute_172
+  - first:
+      213: -2046830748323027726
+    second: Zombie_Brute_173
+  - first:
+      213: -2092729204353786501
+    second: Zombie_Brute_174
+  - first:
+      213: 8794940590870194965
+    second: Zombie_Brute_175
+  - first:
+      213: 5130101949943416446
+    second: Zombie_Brute_176
+  - first:
+      213: 6445150955097607476
+    second: Zombie_Brute_177
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Brute_Walk_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc76cee16c3444141abc1edda2dedd84
+      internalID: -314314898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Up_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b09c1edbb4b883b418150032b2d40ec9
+      internalID: -130813990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Up_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92f252a32918d9946bd68027966e0aac
+      internalID: -16264352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Up_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2db9a56936e9274990bb94fa62e5ad4
+      internalID: 997339877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Up_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73dcb8f0ef73aaa4fb74a1fd3a05a4d3
+      internalID: 2001241877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Up_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6746d929bce28914da22d931a4b6933f
+      internalID: -1314287962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Up_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 185e1f32e94c6d049a55ab22c7535d97
+      internalID: -398621766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Up_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8ea7988454e02f4491eefcc0adb0506
+      internalID: 1795644335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Up_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73f84ea16eae6be44a2cfaace14d1241
+      internalID: -798218345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5236c5c6373c2c44abd5c623f2ca5068
+      internalID: -133455041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Up_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a44156f7bf27694a9e38561679d6742
+      internalID: 1961768719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Up_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b32c4433265d08940a4da92a7ea04bfa
+      internalID: -1379464990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Up_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7af59f0714be3ba4580825dab33dc70a
+      internalID: 1725029936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Up_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f11ba7517afa004695c689e8d7aa1ca
+      internalID: -1554479930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Up_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab37b26e12dd6c54594a5843690ba111
+      internalID: -313544148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54b10df90b8fb80428b87501ed9732d6
+      internalID: 214945709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Left_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68f684796c84197438f6b1d4da80c7f9
+      internalID: 150061506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Left_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dd77e1119bd12245875b770caf22e09
+      internalID: -64084307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Left_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0a1f0e645619c341a10e7f17fc8e949
+      internalID: 198371055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Left_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad9b9c4c56e1a8b4c8444bd8048f858a
+      internalID: 198182811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Left_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85bd9eb6035213246a07d8b403e0a1af
+      internalID: -1738918778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Left_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 847a91de764d06a4b90e24c82e2384cd
+      internalID: 853341274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Left_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c120b116da514a43bd874b61b5a599a
+      internalID: -1747358387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Left_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8996377990a42634ebdcfee193e02cb0
+      internalID: -1712079522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c55babea259ce141838111c3370696b
+      internalID: -486181633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Left_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c60ce71b939ae5478bd3fce6e111f16
+      internalID: -1782088412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Left_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bad0e4b7ea44dfb4ca3a70c73802c2c8
+      internalID: -284444114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Left_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b22f4a5ad6f006a48a67e848fef4720b
+      internalID: 680287781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Left_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46a2aa3247258c44b9a78acae0b4c804
+      internalID: 2029415601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Left_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18b635755d410da40ad28c6e1d1804af
+      internalID: 1966793129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 701cbe95ba86b3e469dd6fa80f23bc26
+      internalID: -41852642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Down_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a2d616cf779de4479f4e8c875a53886
+      internalID: 551170064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Down_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6b9f08c353c80747a8dfc73e6d1cb09
+      internalID: 86469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Down_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 613ec5dcae68ace4a922634349ce0a0c
+      internalID: 1312034930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Down_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a57b1707c6214ad4eb6dc26eb761c4ca
+      internalID: -1851121405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Down_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f712c8d066f8dcc4482d04f89d4b8dab
+      internalID: 145084104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Down_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3fe33ddbfe27504dbc7036a690ea8fa
+      internalID: -2003022493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Down_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70ffa43dae416774f852e39251769372
+      internalID: 1330452191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Down_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52f412eef1364a54ebb88db4041a9981
+      internalID: -1121261896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6119ad63ed553d44380096235f5210ba
+      internalID: -85585134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Down_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e48448b110c1c7048962604b999c9cae
+      internalID: 1498735982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Down_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67baf7e4ad6e4f842910d93b83ef5f4c
+      internalID: 1138934198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Down_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 501e042020a1e154aaf739d9c0a0574d
+      internalID: -1248151835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Down_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 838c5fbc675537542be6075b118eb6dd
+      internalID: -2026197755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Down_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30759195dd69d354c91b164c63e22c63
+      internalID: -903517472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48bcf06f04790b64e8b5cdf0e3e848f6
+      internalID: 710041052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Right_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce1640b75c8b90b4abc8c9de5c750f14
+      internalID: -375404522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Right_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a457b762b089ae429cbc984afe36a5e
+      internalID: -371239167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Right_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ba97cbaf836d24449721321a64d6bc0
+      internalID: 248022587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Right_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c58d8508fca90447baaba58b0aad62c
+      internalID: 1031268575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Right_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d7cce2d83a95674c8716b38476af70a
+      internalID: -119174706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Right_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a71b778eb7e74c8449a2fe787eb87bd1
+      internalID: -1494059190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Right_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af4b6c4d6b77d6d4080d44149206bc7c
+      internalID: -1032469235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Walk_Right_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 731428a05a7b1114cba733d3a6fb0419
+      internalID: 606740680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba499bdb5ec8e8847ba7a9e2df73fc99
+      internalID: -2035994612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Right_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 853e04f31c2d9d54bb364f07d71c1afd
+      internalID: 344650939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Right_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 722ca449e037e3b4dbd34ae8f2fd4e84
+      internalID: -1110838157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Right_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ccfa1ed0f5b4cc41a287c03872b04bc
+      internalID: -423750312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Right_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1ed030f39712d24abf178fe9f580016
+      internalID: -975564789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Slash_Right_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a642dc1283a461d4b89ba7789ae1d416
+      internalID: 878509164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 609928fc898821f4d84b1a05faaabe3c
+      internalID: -823155944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33a88a9d06ba3484ab87033546f2105e
+      internalID: 1938037401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76ae241ebad32d541836af27b990fd13
+      internalID: 419827974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33ef8341d058d684984d293810316034
+      internalID: -2075280226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Hurt_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8a85d22bf9b3374db756947244b9602
+      internalID: 1629145671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brute_Hurt_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2f56fa5f5a50674f8e056e17f0e3e69
+      internalID: -260896087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f999269224ba58e478d844f38de5cc64
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Brute_Hurt_0: -823155944
+      Brute_Hurt_1: 1938037401
+      Brute_Hurt_2: 419827974
+      Brute_Hurt_3: -2075280226
+      Brute_Hurt_4: 1629145671
+      Brute_Hurt_5: -260896087
+      Brute_Slash_Down_0: -85585134
+      Brute_Slash_Down_1: 1498735982
+      Brute_Slash_Down_2: 1138934198
+      Brute_Slash_Down_3: -1248151835
+      Brute_Slash_Down_4: -2026197755
+      Brute_Slash_Down_5: -903517472
+      Brute_Slash_Left_0: -486181633
+      Brute_Slash_Left_1: -1782088412
+      Brute_Slash_Left_2: -284444114
+      Brute_Slash_Left_3: 680287781
+      Brute_Slash_Left_4: 2029415601
+      Brute_Slash_Left_5: 1966793129
+      Brute_Slash_Right_0: -2035994612
+      Brute_Slash_Right_1: 344650939
+      Brute_Slash_Right_2: -1110838157
+      Brute_Slash_Right_3: -423750312
+      Brute_Slash_Right_4: -975564789
+      Brute_Slash_Right_5: 878509164
+      Brute_Slash_Up_0: -133455041
+      Brute_Slash_Up_1: 1961768719
+      Brute_Slash_Up_2: -1379464990
+      Brute_Slash_Up_3: 1725029936
+      Brute_Slash_Up_4: -1554479930
+      Brute_Slash_Up_5: -313544148
+      Brute_Walk_Down_0: -41852642
+      Brute_Walk_Down_1: 551170064
+      Brute_Walk_Down_2: 86469
+      Brute_Walk_Down_3: 1312034930
+      Brute_Walk_Down_4: -1851121405
+      Brute_Walk_Down_5: 145084104
+      Brute_Walk_Down_6: -2003022493
+      Brute_Walk_Down_7: 1330452191
+      Brute_Walk_Down_8: -1121261896
+      Brute_Walk_Left_0: 214945709
+      Brute_Walk_Left_1: 150061506
+      Brute_Walk_Left_2: -64084307
+      Brute_Walk_Left_3: 198371055
+      Brute_Walk_Left_4: 198182811
+      Brute_Walk_Left_5: -1738918778
+      Brute_Walk_Left_6: 853341274
+      Brute_Walk_Left_7: -1747358387
+      Brute_Walk_Left_8: -1712079522
+      Brute_Walk_Right_0: 710041052
+      Brute_Walk_Right_1: -375404522
+      Brute_Walk_Right_2: -371239167
+      Brute_Walk_Right_3: 248022587
+      Brute_Walk_Right_4: 1031268575
+      Brute_Walk_Right_5: -119174706
+      Brute_Walk_Right_6: -1494059190
+      Brute_Walk_Right_7: -1032469235
+      Brute_Walk_Right_8: 606740680
+      Brute_Walk_Up_0: -314314898
+      Brute_Walk_Up_1: -130813990
+      Brute_Walk_Up_2: -16264352
+      Brute_Walk_Up_3: 997339877
+      Brute_Walk_Up_4: 2001241877
+      Brute_Walk_Up_5: -1314287962
+      Brute_Walk_Up_6: -398621766
+      Brute_Walk_Up_7: 1795644335
+      Brute_Walk_Up_8: -798218345
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

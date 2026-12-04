@@ -8,6 +8,8 @@ public class GameStateUI : MonoBehaviour
     [SerializeField] private GameObject pausePanel;
     [SerializeField] private GameObject gameOverPanel;
     [SerializeField] private GameObject levelCompletePanel;
+    [Tooltip("Seconds between the player dying and the Game Over panel appearing (real time).")]
+    [SerializeField] private float gameOverDelay = 1.2f;
 
     private bool _isPaused;
 
@@ -40,6 +42,13 @@ public class GameStateUI : MonoBehaviour
 
     private void ShowGameOver()
     {
+        // Let the death animation play before freezing the game behind the panel.
+        StartCoroutine(ShowGameOverAfterDelay());
+    }
+
+    private System.Collections.IEnumerator ShowGameOverAfterDelay()
+    {
+        yield return new WaitForSecondsRealtime(gameOverDelay);
         gameOverPanel.SetActive(true);
         Time.timeScale = 0f;
     }

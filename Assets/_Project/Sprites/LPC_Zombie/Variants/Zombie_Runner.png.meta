@@ -1,0 +1,2195 @@
+fileFormatVersion: 2
+guid: af8e76710b535e04c8b4596befa3660d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -330326774736216064
+    second: Zombie_Runner_0
+  - first:
+      213: 6465868097850340740
+    second: Zombie_Runner_1
+  - first:
+      213: 7108602042377013524
+    second: Zombie_Runner_2
+  - first:
+      213: -7419000355440592976
+    second: Zombie_Runner_3
+  - first:
+      213: -7174393627426319151
+    second: Zombie_Runner_4
+  - first:
+      213: -4529422351662811842
+    second: Zombie_Runner_5
+  - first:
+      213: 6734494127491482093
+    second: Zombie_Runner_6
+  - first:
+      213: -633242234285349325
+    second: Zombie_Runner_7
+  - first:
+      213: 1611028595642864328
+    second: Zombie_Runner_8
+  - first:
+      213: -668376908423963801
+    second: Zombie_Runner_9
+  - first:
+      213: 8070705802982665689
+    second: Zombie_Runner_10
+  - first:
+      213: 8234177864511296548
+    second: Zombie_Runner_11
+  - first:
+      213: -2474022588874578649
+    second: Zombie_Runner_12
+  - first:
+      213: 1631191506015636650
+    second: Zombie_Runner_13
+  - first:
+      213: -4820949231594778709
+    second: Zombie_Runner_14
+  - first:
+      213: -5220272315445874335
+    second: Zombie_Runner_15
+  - first:
+      213: -6709994140648047228
+    second: Zombie_Runner_16
+  - first:
+      213: 4775714382433131077
+    second: Zombie_Runner_17
+  - first:
+      213: 2198624894971864439
+    second: Zombie_Runner_18
+  - first:
+      213: -7399751412130671201
+    second: Zombie_Runner_19
+  - first:
+      213: 1542993582149204415
+    second: Zombie_Runner_20
+  - first:
+      213: 6044419670985277982
+    second: Zombie_Runner_21
+  - first:
+      213: 3131274438393158789
+    second: Zombie_Runner_22
+  - first:
+      213: -3753986139955957235
+    second: Zombie_Runner_23
+  - first:
+      213: 3719411989715924539
+    second: Zombie_Runner_24
+  - first:
+      213: -8594656163366996653
+    second: Zombie_Runner_25
+  - first:
+      213: -4322981307105263408
+    second: Zombie_Runner_26
+  - first:
+      213: -8182562718546259700
+    second: Zombie_Runner_27
+  - first:
+      213: -1552191892501921676
+    second: Zombie_Runner_28
+  - first:
+      213: -8158985166293938031
+    second: Zombie_Runner_29
+  - first:
+      213: -8716042151471998739
+    second: Zombie_Runner_30
+  - first:
+      213: -6857775750681429593
+    second: Zombie_Runner_31
+  - first:
+      213: 6389280768217504965
+    second: Zombie_Runner_32
+  - first:
+      213: -9051956110281457984
+    second: Zombie_Runner_33
+  - first:
+      213: -8122000239387339412
+    second: Zombie_Runner_34
+  - first:
+      213: -5484602796958273467
+    second: Zombie_Runner_35
+  - first:
+      213: 4233447472300182658
+    second: Zombie_Runner_36
+  - first:
+      213: 5544692184219379803
+    second: Zombie_Runner_37
+  - first:
+      213: 772791724047385806
+    second: Zombie_Runner_38
+  - first:
+      213: -2137702498704515773
+    second: Zombie_Runner_39
+  - first:
+      213: 4278431715492194781
+    second: Zombie_Runner_40
+  - first:
+      213: -7716643204253028895
+    second: Zombie_Runner_41
+  - first:
+      213: 4103947050501023904
+    second: Zombie_Runner_42
+  - first:
+      213: -660607138747160543
+    second: Zombie_Runner_43
+  - first:
+      213: -274244707520793681
+    second: Zombie_Runner_44
+  - first:
+      213: 7752052604480475170
+    second: Zombie_Runner_45
+  - first:
+      213: 792065799122333531
+    second: Zombie_Runner_46
+  - first:
+      213: -4031553524119571319
+    second: Zombie_Runner_47
+  - first:
+      213: -4729131470671810532
+    second: Zombie_Runner_48
+  - first:
+      213: -7185924696715050536
+    second: Zombie_Runner_49
+  - first:
+      213: 4240810141057389071
+    second: Zombie_Runner_50
+  - first:
+      213: -7460149605989656611
+    second: Zombie_Runner_51
+  - first:
+      213: -9164641763030315848
+    second: Zombie_Runner_52
+  - first:
+      213: -2462697727660916052
+    second: Zombie_Runner_53
+  - first:
+      213: 7215979870074534214
+    second: Zombie_Runner_54
+  - first:
+      213: -2831748830552030220
+    second: Zombie_Runner_55
+  - first:
+      213: -4866487844256372800
+    second: Zombie_Runner_56
+  - first:
+      213: -4722905764251651786
+    second: Zombie_Runner_57
+  - first:
+      213: -12413244992048015
+    second: Zombie_Runner_58
+  - first:
+      213: 2186864944502281130
+    second: Zombie_Runner_59
+  - first:
+      213: 1037598609484257200
+    second: Zombie_Runner_60
+  - first:
+      213: 2044846384062265000
+    second: Zombie_Runner_61
+  - first:
+      213: -709937991580038377
+    second: Zombie_Runner_62
+  - first:
+      213: -2014393546013233963
+    second: Zombie_Runner_63
+  - first:
+      213: -5799493230955433701
+    second: Zombie_Runner_64
+  - first:
+      213: 266079804044504225
+    second: Zombie_Runner_65
+  - first:
+      213: -232203033209087717
+    second: Zombie_Runner_66
+  - first:
+      213: 3925775552022900414
+    second: Zombie_Runner_67
+  - first:
+      213: 558938781338110810
+    second: Zombie_Runner_68
+  - first:
+      213: 8084336126499159160
+    second: Zombie_Runner_69
+  - first:
+      213: -4468026580307436888
+    second: Zombie_Runner_70
+  - first:
+      213: -1219438454023311548
+    second: Zombie_Runner_71
+  - first:
+      213: 7206028992781027823
+    second: Zombie_Runner_72
+  - first:
+      213: 3857927810348912111
+    second: Zombie_Runner_73
+  - first:
+      213: -8856203222426516680
+    second: Zombie_Runner_74
+  - first:
+      213: -2935939585564500832
+    second: Zombie_Runner_75
+  - first:
+      213: -3334979338045984141
+    second: Zombie_Runner_76
+  - first:
+      213: 2665456517920895822
+    second: Zombie_Runner_77
+  - first:
+      213: -755571326020114774
+    second: Zombie_Runner_78
+  - first:
+      213: 8448132061151665988
+    second: Zombie_Runner_79
+  - first:
+      213: 4139398104420717332
+    second: Zombie_Runner_80
+  - first:
+      213: -6865310246604531781
+    second: Zombie_Runner_81
+  - first:
+      213: -2204857979902632246
+    second: Zombie_Runner_82
+  - first:
+      213: -1296611420792990976
+    second: Zombie_Runner_83
+  - first:
+      213: 5040240555105749044
+    second: Zombie_Runner_84
+  - first:
+      213: -9168512181044904337
+    second: Zombie_Runner_85
+  - first:
+      213: 6869485903354962073
+    second: Zombie_Runner_86
+  - first:
+      213: -7690451141811816086
+    second: Zombie_Runner_87
+  - first:
+      213: 1065477437210568644
+    second: Zombie_Runner_88
+  - first:
+      213: -4765228802133022471
+    second: Zombie_Runner_89
+  - first:
+      213: -5943895292081287844
+    second: Zombie_Runner_90
+  - first:
+      213: -7723771135536609754
+    second: Zombie_Runner_91
+  - first:
+      213: 3402481482918768888
+    second: Zombie_Runner_92
+  - first:
+      213: 8125485845849540594
+    second: Zombie_Runner_93
+  - first:
+      213: 4548791933128500017
+    second: Zombie_Runner_94
+  - first:
+      213: -9158792473248765481
+    second: Zombie_Runner_95
+  - first:
+      213: 4281505432215262118
+    second: Zombie_Runner_96
+  - first:
+      213: 1138399062726910963
+    second: Zombie_Runner_97
+  - first:
+      213: -7026381699188086373
+    second: Zombie_Runner_98
+  - first:
+      213: 6520798485877767069
+    second: Zombie_Runner_99
+  - first:
+      213: 2435947592259053772
+    second: Zombie_Runner_100
+  - first:
+      213: -8952930709025628625
+    second: Zombie_Runner_101
+  - first:
+      213: 8737662027730731888
+    second: Zombie_Runner_102
+  - first:
+      213: -8818796350350838685
+    second: Zombie_Runner_103
+  - first:
+      213: 8501518699797752939
+    second: Zombie_Runner_104
+  - first:
+      213: -4700151720109008601
+    second: Zombie_Runner_105
+  - first:
+      213: -1870163894647801414
+    second: Zombie_Runner_106
+  - first:
+      213: -2796047641789381088
+    second: Zombie_Runner_107
+  - first:
+      213: -1828189659646415632
+    second: Zombie_Runner_108
+  - first:
+      213: -1649990084171997700
+    second: Zombie_Runner_109
+  - first:
+      213: 6222976273297624646
+    second: Zombie_Runner_110
+  - first:
+      213: -340916170477336591
+    second: Zombie_Runner_111
+  - first:
+      213: -5221526946996233444
+    second: Zombie_Runner_112
+  - first:
+      213: 1073293010814378235
+    second: Zombie_Runner_113
+  - first:
+      213: 1662773776616980314
+    second: Zombie_Runner_114
+  - first:
+      213: -2677186366469052863
+    second: Zombie_Runner_115
+  - first:
+      213: 709158187990794190
+    second: Zombie_Runner_116
+  - first:
+      213: -6009299842826470085
+    second: Zombie_Runner_117
+  - first:
+      213: 6724833349580009641
+    second: Zombie_Runner_118
+  - first:
+      213: 4197627254516112893
+    second: Zombie_Runner_119
+  - first:
+      213: 7117460525112140436
+    second: Zombie_Runner_120
+  - first:
+      213: 7597482938690045627
+    second: Zombie_Runner_121
+  - first:
+      213: -3124818655173836829
+    second: Zombie_Runner_122
+  - first:
+      213: 8063436184841996605
+    second: Zombie_Runner_123
+  - first:
+      213: 8410563458806726244
+    second: Zombie_Runner_124
+  - first:
+      213: 3075594149372275728
+    second: Zombie_Runner_125
+  - first:
+      213: 3414673099376451895
+    second: Zombie_Runner_126
+  - first:
+      213: -295416943661923886
+    second: Zombie_Runner_127
+  - first:
+      213: 6677143762558402284
+    second: Zombie_Runner_128
+  - first:
+      213: -3236658585124447428
+    second: Zombie_Runner_129
+  - first:
+      213: 3253309882885767944
+    second: Zombie_Runner_130
+  - first:
+      213: -6949577359210852991
+    second: Zombie_Runner_131
+  - first:
+      213: 1571856729811209741
+    second: Zombie_Runner_132
+  - first:
+      213: 3075240558118540713
+    second: Zombie_Runner_133
+  - first:
+      213: 2231174066145541430
+    second: Zombie_Runner_134
+  - first:
+      213: -9028806739335901375
+    second: Zombie_Runner_135
+  - first:
+      213: 470945114383012060
+    second: Zombie_Runner_136
+  - first:
+      213: 4778010644335732050
+    second: Zombie_Runner_137
+  - first:
+      213: -432094398001850651
+    second: Zombie_Runner_138
+  - first:
+      213: 8134605800508831952
+    second: Zombie_Runner_139
+  - first:
+      213: -8755522361367245158
+    second: Zombie_Runner_140
+  - first:
+      213: 6374454792100220796
+    second: Zombie_Runner_141
+  - first:
+      213: 6653686815685985123
+    second: Zombie_Runner_142
+  - first:
+      213: -8373161381335786404
+    second: Zombie_Runner_143
+  - first:
+      213: -8681077008247474188
+    second: Zombie_Runner_144
+  - first:
+      213: 3910761081204123996
+    second: Zombie_Runner_145
+  - first:
+      213: -7240717384333714647
+    second: Zombie_Runner_146
+  - first:
+      213: -5908936222130733959
+    second: Zombie_Runner_147
+  - first:
+      213: -5282737635709399566
+    second: Zombie_Runner_148
+  - first:
+      213: -8834644614852353955
+    second: Zombie_Runner_149
+  - first:
+      213: 5493544697309381709
+    second: Zombie_Runner_150
+  - first:
+      213: -2176411311313979754
+    second: Zombie_Runner_151
+  - first:
+      213: 5784361152283789074
+    second: Zombie_Runner_152
+  - first:
+      213: -7457646623103241386
+    second: Zombie_Runner_153
+  - first:
+      213: -7149262807537284511
+    second: Zombie_Runner_154
+  - first:
+      213: 6147892575393132912
+    second: Zombie_Runner_155
+  - first:
+      213: 7505562846598512094
+    second: Zombie_Runner_156
+  - first:
+      213: 3778023209281324298
+    second: Zombie_Runner_157
+  - first:
+      213: -3264219185588587049
+    second: Zombie_Runner_158
+  - first:
+      213: -5975496295654073888
+    second: Zombie_Runner_159
+  - first:
+      213: -6281207731395640180
+    second: Zombie_Runner_160
+  - first:
+      213: -715779195312498062
+    second: Zombie_Runner_161
+  - first:
+      213: -996575148421688181
+    second: Zombie_Runner_162
+  - first:
+      213: 4604634416774557847
+    second: Zombie_Runner_163
+  - first:
+      213: -4111443368202106988
+    second: Zombie_Runner_164
+  - first:
+      213: -4228455498230404432
+    second: Zombie_Runner_165
+  - first:
+      213: -2215201668406224261
+    second: Zombie_Runner_166
+  - first:
+      213: 7528717384674386783
+    second: Zombie_Runner_167
+  - first:
+      213: 3185127732633483471
+    second: Zombie_Runner_168
+  - first:
+      213: -6075365576628575659
+    second: Zombie_Runner_169
+  - first:
+      213: 1014180914917148757
+    second: Zombie_Runner_170
+  - first:
+      213: -5537160819948429254
+    second: Zombie_Runner_171
+  - first:
+      213: 1404063890129452304
+    second: Zombie_Runner_172
+  - first:
+      213: 728999446603320035
+    second: Zombie_Runner_173
+  - first:
+      213: -7428919704552794335
+    second: Zombie_Runner_174
+  - first:
+      213: 6431012582479827614
+    second: Zombie_Runner_175
+  - first:
+      213: 8396462700813796165
+    second: Zombie_Runner_176
+  - first:
+      213: -454038946175933528
+    second: Zombie_Runner_177
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Runner_Walk_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5830172ce9997fe4da6237b5d4d0803b
+      internalID: 610408235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Up_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efb72ee1ad6097f469e18627836b1322
+      internalID: 114418154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Up_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 818d9909c377f1e4799b19b26bd53425
+      internalID: -1858321295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Up_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7501fce33a716a14b8c81f0075dfe86a
+      internalID: 1467079440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Up_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 339d028f0642c1640ab7f8cb5c6bce90
+      internalID: -558133398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Up_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd5114140052677479b7fa21da71a4e7
+      internalID: 1976025191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Up_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3db9e47c51f26a04685ab692ef57a6d9
+      internalID: 608079090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Up_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e4c6688ce2157e449f2bd2a0dfc9646
+      internalID: -1545201169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Up_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9254803a8ebf2641bf0c6e4cf7f9f16
+      internalID: -1268339895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46064da3b45e515448df207d84426245
+      internalID: 49628451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Up_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b972a25b3bce12c448e0d0f21066a1f6
+      internalID: 998157849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Up_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bfe3b359fe1d944e9e05aac63441fbb
+      internalID: -168071586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Up_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b82021d54a0f52b40852e5914783974f
+      internalID: 1032786583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Up_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83bb83c25d00e144cbe0955be8a85722
+      internalID: -1340679009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Up_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d28d4ba5a16c9364dbfd489a04d680bd
+      internalID: 451851842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3040e6704d41b941b3fed25cd2559af
+      internalID: 931489400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Left_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb7342c5c7038d24793e5b9d19532058
+      internalID: 731624042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Left_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c720d398f64a40f44a1e32c406d2b1e8
+      internalID: -2095049625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Left_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efaad309e71385442a8d86ec97c393ed
+      internalID: -54299349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Left_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dd533a323e07e2408168f2000ccf207
+      internalID: -599600305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Left_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 749d71ef7690acd46aaafe47ec5efa3d
+      internalID: -1001814228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Left_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36d43a2b35477e14fbb3a23ee4832f50
+      internalID: 275165169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Left_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb2c9b743f44b6143a27f3d7762816eb
+      internalID: -1007511177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Left_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95bcaa53217191d449a292f3f3ee4d1c
+      internalID: -652765556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97483148f79b00d489005b184b92b1a8
+      internalID: -1976275018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Left_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33b35e249260d5648babdda0c68e92c0
+      internalID: -941779094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Left_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 724d2ad92c530e34196951d559cf48e9
+      internalID: 1523631217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Left_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c92f3275845eaec49bf104f7645578f3
+      internalID: -2022188081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Left_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74ed583f0f7077540bd83f8ceb2d6925
+      internalID: -2068488851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Left_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d62801ab14406740bce7dccf4b10d47
+      internalID: -1486232663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0933994b6933cb64a9ef5d004208c616
+      internalID: -193321056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Down_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5031843f50b7daf49b65c1e3c385d41f
+      internalID: 261143893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Down_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2c9227a072c8a242bc03d64ce6ea3af
+      internalID: 622241620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Down_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da8e484a23f129345aaf095ff05ad4be
+      internalID: 2078807645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Down_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89bffbc7e7ecdd34880d0f9e7585015f
+      internalID: -1813896551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Down_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13c0762bb693ac042b6f99f58a99eb70
+      internalID: 874947988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Down_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0014eac3b2b036346b9c17413f71dcc4
+      internalID: 1794079798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Down_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d54815b1071276f479bd210400993655
+      internalID: -1163974342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Down_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff9c30b0289a2254dac8a2c3fcc78944
+      internalID: -224732641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3d0e957ec667fb4c98d94349d64f7fd
+      internalID: -498993577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Down_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34dc2547eaac6bf43ac7ce1b69b6985b
+      internalID: -2140213240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Down_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 018a777d181bf5d40bb61820c474bf77
+      internalID: -1556445819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Down_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7abdf2b3d9819e34fb4e2d80e5c1b99f
+      internalID: 720406403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Down_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf60cf0f75a5e9742bf1636f73a7b090
+      internalID: 441778821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Down_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a7e84aeeac22c447ad03821eeeefce1
+      internalID: 1187179926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d88ecacd268efdd4f9e7c906da786e86
+      internalID: -1899589187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Right_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efe7fd04e94c966498b497e9057196ba
+      internalID: 791448973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Right_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ec4a752d33a16c4790dbca3b2137ca5
+      internalID: -1017930747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Right_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f862b4755513eb4f9a0d320869c8896
+      internalID: -2117167538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Right_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 833e3ffd021b3ba4cace49a8cc7f597a
+      internalID: -1002481816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Right_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16a5bde53bc31ac48b3bac70d712676e
+      internalID: 1716129179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Right_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 322d9b3ba4fe0ac4dbef9e2ef198f9a2
+      internalID: -1431735397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Right_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c83c5ee6658bae24bb96baf20fdc0971
+      internalID: -259879083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Walk_Right_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae63f277f2266e1409b22620a4b865a9
+      internalID: -641796881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13b228bd26e842d4db0b9b5e6d705d5d
+      internalID: -2109690240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Right_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f25c554fa43c8ef4f998ce928c54de1b
+      internalID: 1516578506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Right_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d457ab48a0315b945a88923d0eb7c250
+      internalID: -1700380838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Right_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b7e40c59dbd8224baea62836eb72c0c
+      internalID: 783946422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Right_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ae341498520e9445b3e682873567af0
+      internalID: -594446668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Slash_Right_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4fe9146c4a076b469f6b687c5d1faf3
+      internalID: 175199944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c94dba8b4e88c8249ba920020ee7acf1
+      internalID: 65571325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a3b2a3aae595124783e1ac3cb44622b
+      internalID: -874313392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f21904f356a5478438b4e2fee6e0515d
+      internalID: 590995975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e0eb5f36463873418b88b36628d9d42
+      internalID: 1589872783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Hurt_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a77b52793222a734f8005b32825f9ae5
+      internalID: -995744638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Runner_Hurt_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d3527f62e636364392686387e033f08
+      internalID: 268458558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4cbcfddf892dc664986dc268165b1ccc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Runner_Hurt_0: 65571325
+      Runner_Hurt_1: -874313392
+      Runner_Hurt_2: 590995975
+      Runner_Hurt_3: 1589872783
+      Runner_Hurt_4: -995744638
+      Runner_Hurt_5: 268458558
+      Runner_Slash_Down_0: -498993577
+      Runner_Slash_Down_1: -2140213240
+      Runner_Slash_Down_2: -1556445819
+      Runner_Slash_Down_3: 720406403
+      Runner_Slash_Down_4: 441778821
+      Runner_Slash_Down_5: 1187179926
+      Runner_Slash_Left_0: -1976275018
+      Runner_Slash_Left_1: -941779094
+      Runner_Slash_Left_2: 1523631217
+      Runner_Slash_Left_3: -2022188081
+      Runner_Slash_Left_4: -2068488851
+      Runner_Slash_Left_5: -1486232663
+      Runner_Slash_Right_0: -2109690240
+      Runner_Slash_Right_1: 1516578506
+      Runner_Slash_Right_2: -1700380838
+      Runner_Slash_Right_3: 783946422
+      Runner_Slash_Right_4: -594446668
+      Runner_Slash_Right_5: 175199944
+      Runner_Slash_Up_0: 49628451
+      Runner_Slash_Up_1: 998157849
+      Runner_Slash_Up_2: -168071586
+      Runner_Slash_Up_3: 1032786583
+      Runner_Slash_Up_4: -1340679009
+      Runner_Slash_Up_5: 451851842
+      Runner_Walk_Down_0: -193321056
+      Runner_Walk_Down_1: 261143893
+      Runner_Walk_Down_2: 622241620
+      Runner_Walk_Down_3: 2078807645
+      Runner_Walk_Down_4: -1813896551
+      Runner_Walk_Down_5: 874947988
+      Runner_Walk_Down_6: 1794079798
+      Runner_Walk_Down_7: -1163974342
+      Runner_Walk_Down_8: -224732641
+      Runner_Walk_Left_0: 931489400
+      Runner_Walk_Left_1: 731624042
+      Runner_Walk_Left_2: -2095049625
+      Runner_Walk_Left_3: -54299349
+      Runner_Walk_Left_4: -599600305
+      Runner_Walk_Left_5: -1001814228
+      Runner_Walk_Left_6: 275165169
+      Runner_Walk_Left_7: -1007511177
+      Runner_Walk_Left_8: -652765556
+      Runner_Walk_Right_0: -1899589187
+      Runner_Walk_Right_1: 791448973
+      Runner_Walk_Right_2: -1017930747
+      Runner_Walk_Right_3: -2117167538
+      Runner_Walk_Right_4: -1002481816
+      Runner_Walk_Right_5: 1716129179
+      Runner_Walk_Right_6: -1431735397
+      Runner_Walk_Right_7: -259879083
+      Runner_Walk_Right_8: -641796881
+      Runner_Walk_Up_0: 610408235
+      Runner_Walk_Up_1: 114418154
+      Runner_Walk_Up_2: -1858321295
+      Runner_Walk_Up_3: 1467079440
+      Runner_Walk_Up_4: -558133398
+      Runner_Walk_Up_5: 1976025191
+      Runner_Walk_Up_6: 608079090
+      Runner_Walk_Up_7: -1545201169
+      Runner_Walk_Up_8: -1268339895
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

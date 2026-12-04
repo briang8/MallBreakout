@@ -53,8 +53,10 @@ Gameplay objects (Player, Enemies, Interactables) never reference each other dir
 
 ## Known Limitations
 - Continue Game resumes at the start of the most recently unlocked level, not exact mid-level position — by design, since world-state isn't persisted
-- Player/enemy sprites are side-view art; vertical-only movement doesn't rotate facing (no true 8-directional sprite set used)
 
 ## Asset Sources
+- Environment tiles: [Kauzz Free Tiles](https://kauzz.itch.io/ft1). The license forbids redistributing the raw sprite sheets, so the PNGs are left out of this repo. Their `.meta` files are included, which keeps the slicing and import settings. To open the project, download the pack and copy its PNGs into `Assets/_Project/Sprites/Kauzz/`.
+- Zombies: "[LPC] Zombie" by Benjamin K. Smith, commissioned by castelonia, based on the male LPC base by Stephen Challener (Redshrike) and the thrust and shoot animations by Johannes Sjölund (wulax). Licensed CC-BY-SA 3.0 / GPL 3.0. https://opengameart.org/content/lpc-zombie
+- Player: made with the [Universal LPC Spritesheet Character Generator](https://liberatedpixelcup.github.io/Universal-LPC-Spritesheet-Character-Generator/). Per-layer authors and licenses are in `Assets/_Project/Sprites/LPC_Player/credits_LPC_Player.txt`.
 - itch.io
 - Unity Asset Store

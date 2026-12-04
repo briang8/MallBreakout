@@ -8,11 +8,17 @@ public class AttackState : IEnemyState
     public void Enter(EnemyBase enemy)
     {
         _timer = 0f;
+        enemy.SetMoveSpeed(0f);
+        enemy.FacePlayer();
     }
 
     public void Update(EnemyBase enemy)
     {
-        if (enemy.PlayerTarget == null) return;
+        if (enemy.PlayerTarget == null || enemy.PlayerIsDead)
+        {
+            enemy.ChangeState(new IdleState());
+            return;
+        }
 
         float distance = Vector2.Distance(enemy.transform.position, enemy.PlayerTarget.position);
         if (distance > enemy.AttackRange)
@@ -20,6 +26,9 @@ public class AttackState : IEnemyState
             enemy.ChangeState(new ChaseState());
             return;
         }
+
+        // Keep turning toward the player so swings always land in the right direction.
+        enemy.FacePlayer();
 
         _timer -= Time.deltaTime;
         if (_timer <= 0f)

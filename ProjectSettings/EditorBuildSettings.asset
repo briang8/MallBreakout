@@ -12,6 +12,9 @@ EditorBuildSettings:
     path: Assets/_Project/Scenes/MainMenu.unity
     guid: 64667651f43835d40a2f64ba9c994994
   - enabled: 1
+    path: Assets/_Project/Scenes/MallCorridor.unity
+    guid: 026ade9171ed8154d9586aa2f6c92356
+  - enabled: 1
     path: Assets/_Project/Scenes/Level1_Supermarket.unity
     guid: 8add6800f74644245a94d171dd060a84
   - enabled: 1

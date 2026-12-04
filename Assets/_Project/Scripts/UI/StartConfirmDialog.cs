@@ -6,7 +6,8 @@ public class StartConfirmDialog : MonoBehaviour
     public void OnConfirmYes()
     {
         SaveManager.Instance.ResetProgress();
-        LevelManager.Instance.LoadLevel(1);
+        // A fresh run starts in the mall corridor, outside the Supermarket.
+        LevelManager.Instance.LoadHubAt(1);
     }
 
     public void OnConfirmNo()

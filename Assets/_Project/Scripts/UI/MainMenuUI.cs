@@ -24,18 +24,14 @@ public class MainMenuUI : MonoBehaviour
         }
         else
         {
-            LevelManager.Instance.LoadLevel(1);
+            LevelManager.Instance.LoadHubAt(1);
         }
     }
 
     public void OnContinueGameClicked()
     {
-        int lastUnlocked = 1;
-        foreach (var level in SaveManager.Instance.CurrentSave.levels)
-        {
-            if (level.isUnlocked) lastUnlocked = level.levelIndex;
-        }
-        LevelManager.Instance.LoadLevel(lastUnlocked);
+        // Back into the mall corridor, standing outside the next store to clear.
+        LevelManager.Instance.LoadHubAt(LevelManager.Instance.LastUnlockedLevel());
     }
 
     public void OnLevelSelectionClicked()

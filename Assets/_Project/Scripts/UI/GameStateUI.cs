@@ -75,13 +75,16 @@ public class GameStateUI : MonoBehaviour
     public void OnMainMenuClicked()
     {
         Time.timeScale = 1f;
-        UnityEngine.SceneManagement.SceneManager.LoadScene("MainMenu");
+        if (LevelManager.Instance != null) LevelManager.Instance.LoadMainMenu();
+        else UnityEngine.SceneManagement.SceneManager.LoadScene(LevelManager.MainMenuScene);
     }
 
+    // "Back to Mall" on the level-complete panel: return to the corridor outside the store just cleared,
+    // where the next store's door is now unlocked.
     public void OnNextLevelClicked()
     {
         Time.timeScale = 1f;
-        if (LevelManager.Instance != null) LevelManager.Instance.LoadNextLevel();
-        else Debug.LogWarning("No LevelManager: start from the Bootstrap scene to move between levels.");
+        if (LevelManager.Instance != null) LevelManager.Instance.LoadHub();
+        else UnityEngine.SceneManagement.SceneManager.LoadScene(LevelManager.HubScene);
     }
 }

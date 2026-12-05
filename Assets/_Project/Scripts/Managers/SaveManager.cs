@@ -26,23 +26,36 @@ public class SaveManager : MonoBehaviour
         Load();
     }
 
+    // Browser builds keep the save in PlayerPrefs, which the browser stores in IndexedDB.
+    // A file under persistentDataPath isn't reliably kept between visits there.
+    private const string WebSaveKey = "MallBreakout.Save";
+
     public void Save()
     {
         string json = JsonConvert.SerializeObject(CurrentSave, Formatting.Indented);
+#if UNITY_WEBGL && !UNITY_EDITOR
+        PlayerPrefs.SetString(WebSaveKey, json);
+        PlayerPrefs.Save();
+#else
         File.WriteAllText(SavePath, json);
+#endif
     }
 
     public void Load()
     {
-        if (File.Exists(SavePath))
+        string json = null;
+#if UNITY_WEBGL && !UNITY_EDITOR
+        if (PlayerPrefs.HasKey(WebSaveKey)) json = PlayerPrefs.GetString(WebSaveKey);
+#else
+        if (File.Exists(SavePath)) json = File.ReadAllText(SavePath);
+#endif
+        SaveData loaded = null;
+        if (!string.IsNullOrEmpty(json))
         {
-            string json = File.ReadAllText(SavePath);
-            CurrentSave = JsonConvert.DeserializeObject<SaveData>(json);
+            try { loaded = JsonConvert.DeserializeObject<SaveData>(json); }
+            catch (JsonException) { loaded = null; } // corrupted save: start fresh
         }
-        else
-        {
-            CurrentSave = CreateNewSave();
-        }
+        CurrentSave = loaded ?? CreateNewSave();
     }
 
     // Builds a fresh save with level 1 unlocked and everything else locked.

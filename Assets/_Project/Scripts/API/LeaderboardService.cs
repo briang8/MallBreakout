@@ -12,7 +12,10 @@ public class LeaderboardService : MonoBehaviour
     public static LeaderboardService Instance { get; private set; }
 
     private const string BinId = "6a64d2abda38895dfe8e9791";
-    private const string ApiKey = "$2a$10$HuDQEBr8h1k5N7Hd2c.4eufvcb4guT1FI39PvnClRtxwlDaKHP1nO";
+    private const string ApiKey = "$2a$10$XQl2V6M2S7Z9AYij/nInsuBlG3uhu5cB68wK89P/RvjxaNsagowhi";
+    // Restricted jsonbin access key (bins: read + update only), not the account master key,
+    // because anything shipped in a client build can be read by players.
+    private const string KeyHeader = "X-Access-Key";
     private const string BaseUrl = "https://api.jsonbin.io/v3/b/";
 
     private void Awake()
@@ -63,7 +66,7 @@ public class LeaderboardService : MonoBehaviour
         request.uploadHandler = new UploadHandlerRaw(bodyRaw);
         request.downloadHandler = new DownloadHandlerBuffer();
         request.SetRequestHeader("Content-Type", "application/json");
-        request.SetRequestHeader("X-Master-Key", ApiKey);
+        request.SetRequestHeader(KeyHeader, ApiKey);
 
         yield return request.SendWebRequest();
 
@@ -86,7 +89,7 @@ public class LeaderboardService : MonoBehaviour
     private IEnumerator FetchLeaderboardRoutine(System.Action<LeaderboardData, bool> onComplete)
     {
         UnityWebRequest request = UnityWebRequest.Get(BaseUrl + BinId + "/latest");
-        request.SetRequestHeader("X-Master-Key", ApiKey);
+        request.SetRequestHeader(KeyHeader, ApiKey);
 
         yield return request.SendWebRequest();
 

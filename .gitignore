@@ -109,3 +109,7 @@ InitTestScene*.unity*
 # Kauzz Free Tiles: the license forbids redistributing the raw sprites (https://kauzz.itch.io/ft1).
 # The PNGs stay local; their .meta files are committed so slicing/import settings are kept.
 /Assets/_Project/Sprites/Kauzz/*.png
+
+# Written by the Performance Testing package on every build
+/Assets/Resources/PerformanceTestRun*
+/Assets/Resources.meta

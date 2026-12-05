@@ -5,7 +5,6 @@ public class DefensiveState : IEnemyState
     public void Enter(EnemyBase enemy)
     {
         enemy.SetMoveSpeed(0f);
-        Debug.Log(enemy.name + " is guarding");
     }
 
     public void Update(EnemyBase enemy)

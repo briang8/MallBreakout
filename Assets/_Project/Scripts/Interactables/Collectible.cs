@@ -20,7 +20,6 @@ public class Collectible : MonoBehaviour, ICollectable
 
     public void Collect(GameObject collector)
     {
-        Debug.Log(itemId + " collected");
         PlayerInventory inv = collector.GetComponent<PlayerInventory>();
         inv?.AddItem(itemId);
         OnCollected?.Invoke(itemId);

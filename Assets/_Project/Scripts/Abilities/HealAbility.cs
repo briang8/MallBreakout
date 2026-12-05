@@ -7,7 +7,6 @@ public class HealAbility : MonoBehaviour, IAbility
 
     public void Activate(GameObject user)
     {
-        Debug.Log("Healing!");
         PlayerHealth health = user.GetComponent<PlayerHealth>();
         health?.Heal(healAmount);
     }

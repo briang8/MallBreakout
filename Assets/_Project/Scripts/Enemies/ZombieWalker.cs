@@ -12,7 +12,6 @@ public class ZombieWalker : EnemyBase, IAttackable
 
     public void PerformAttack(GameObject target)
     {
-        Debug.Log(gameObject.name + " attacks " + target.name);
         DealDamage(target);
     }
 }

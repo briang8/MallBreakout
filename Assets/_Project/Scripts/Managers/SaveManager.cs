@@ -30,7 +30,6 @@ public class SaveManager : MonoBehaviour
     {
         string json = JsonConvert.SerializeObject(CurrentSave, Formatting.Indented);
         File.WriteAllText(SavePath, json);
-        Debug.Log("Game saved to: " + SavePath);
     }
 
     public void Load()
@@ -39,12 +38,10 @@ public class SaveManager : MonoBehaviour
         {
             string json = File.ReadAllText(SavePath);
             CurrentSave = JsonConvert.DeserializeObject<SaveData>(json);
-            Debug.Log("Save loaded from: " + SavePath);
         }
         else
         {
             CurrentSave = CreateNewSave();
-            Debug.Log("No save file found, created new save data");
         }
     }
 

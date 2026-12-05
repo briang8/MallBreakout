@@ -16,7 +16,6 @@ public class Door : MonoBehaviour, IInteractable
 
         if (requiresKey && !InventoryHasKey())
         {
-            Debug.Log("Door is locked, requires: " + requiredKeyId);
             OnLockedInteract?.Invoke(this);
             return;
         }

@@ -72,7 +72,6 @@ public class LevelManager : MonoBehaviour
     {
         if (!IsUnlocked(levelIndex))
         {
-            Debug.Log("Level " + levelIndex + " is locked, cannot load");
             return;
         }
 
@@ -100,7 +99,6 @@ public class LevelManager : MonoBehaviour
     public void CompleteCurrentLevel()
     {
         SaveManager.Instance.MarkLevelCompleted(CurrentLevelIndex);
-        Debug.Log("Level " + CurrentLevelIndex + " marked completed");
         OnLevelCompleted?.Invoke();
     }
 
@@ -122,13 +120,5 @@ public class LevelManager : MonoBehaviour
         Time.timeScale = 1f;
         if (ScreenFader.Instance != null) ScreenFader.Instance.FadeToScene(sceneName);
         else SceneManager.LoadScene(sceneName);
-    }
-
-    private void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.L))
-        {
-            CompleteCurrentLevel();
-        }
     }
 }

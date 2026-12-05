@@ -11,7 +11,6 @@ public class PlayerInventory : MonoBehaviour
     public void AddItem(string itemId)
     {
         _items.Add(itemId);
-        Debug.Log("Inventory now contains: " + string.Join(", ", _items));
         OnItemAdded?.Invoke(itemId);
     }
 

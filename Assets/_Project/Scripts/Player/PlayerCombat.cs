@@ -126,12 +126,5 @@ public class PlayerCombat : MonoBehaviour
         UpdateBoost();
 
         if (Input.GetMouseButtonDown(0) && !ClickIsForUi()) Attack();
-
-        // temporary test
-        if (Input.GetKeyDown(KeyCode.T))
-        {
-            EnemyBase nearest = NearestEnemyFinder.FindNearest(transform.position, EnemyBase.ActiveEnemies);
-            if (nearest != null) Debug.Log("Nearest enemy: " + nearest.name);
-        }
     }
 }

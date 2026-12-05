@@ -96,10 +96,6 @@ public class LevelObjectiveTracker : MonoBehaviour
 
     private void CheckObjectives()
     {
-        Debug.Log("Progress: " + _enemiesDefeated + "/" + requiredEnemies + " enemies, " +
-                   _collectiblesCollected + "/" + requiredCollectibles + " collectibles, chests opened: " +
-                   _chestsOpened + "/" + requiredChests);
-
         bool enemiesComplete = _enemiesDefeated >= requiredEnemies;
         bool collectiblesComplete = _collectiblesCollected >= requiredCollectibles;
         bool chestComplete = _chestsOpened >= requiredChests;
@@ -110,7 +106,6 @@ public class LevelObjectiveTracker : MonoBehaviour
         {
             _completed = true;
             if (exitDoor != null) exitDoor.SetLocked(false);
-            Debug.Log("Objectives complete, exit unlocked");
             OnObjectivesCompleted?.Invoke(this);
         }
     }

@@ -9,7 +9,6 @@ public class DashAbility : MonoBehaviour, IAbility
 
     public void Activate(GameObject user)
     {
-        Debug.Log("Dashing!");
         Rigidbody2D rb = user.GetComponent<Rigidbody2D>();
         PlayerMovement movement = user.GetComponent<PlayerMovement>();
 

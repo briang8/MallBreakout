@@ -69,7 +69,6 @@ public class LeaderboardService : MonoBehaviour
 
         if (request.result == UnityWebRequest.Result.Success)
         {
-            Debug.Log("Leaderboard updated successfully");
             onComplete?.Invoke(true);
         }
         else
